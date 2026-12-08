@@ -17,28 +17,9 @@
       background-size: 24px 24px;
       touch-action: none;
     }
-    /* Niveau de détail (LOD) : masque les photos quand on dézoome loin pour garder un texte ultra net */
     #viewport.lod-far img { display: none !important; }
     #viewport.lod-far .avatar-fallback { display: flex !important; }
 
-    .person-card {
-      position: absolute;
-      transition: box-shadow 0.15s ease, border-color 0.15s ease;
-      user-select: none;
-    }
-    .person-card:hover {
-      z-index: 40 !important;
-      box-shadow: 0 12px 24px -6px rgba(15, 23, 42, 0.16);
-    }
-    .person-card .quick-add-bar {
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.15s ease;
-    }
-    .person-card:hover .quick-add-bar {
-      opacity: 1;
-      pointer-events: auto;
-    }
     .organic-node {
       position: absolute;
       transform: translate(-50%, -50%);
@@ -51,7 +32,7 @@
       cursor: pointer;
       user-select: none;
       white-space: nowrap;
-      transition: box-shadow 0.15s ease, border-color 0.15s ease;
+      transition: box-shadow 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
     }
     .organic-node:hover {
       z-index: 50 !important;
@@ -85,13 +66,33 @@
       text-transform: uppercase;
       font-size: 10.5px;
     }
+    .expand-badge {
+      position: absolute;
+      transform: translate(-50%, -50%);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 24px;
+      height: 22px;
+      padding: 0 6px;
+      border-radius: 7px;
+      font-size: 10.5px;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.14);
+      transition: transform 0.12s ease, background-color 0.12s ease;
+      z-index: 35;
+    }
+    .expand-badge:hover {
+      transform: translate(-50%, -50%) scale(1.12);
+    }
     .custom-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
     .custom-scroll::-webkit-scrollbar-track { background: transparent; }
     .custom-scroll::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
     .custom-scroll::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
   </style>
 </head>
-<body class="flex flex-col h-dvh w-screen overflow-hidden select-none">
+<body class="flex flex-col h-screen w-screen overflow-hidden select-none">
 
   <!-- BARRE SUPÉRIEURE ADAPTATIVE -->
   <header class="min-h-14 bg-white/95 backdrop-blur border-b border-slate-200 px-2.5 sm:px-4 py-1.5 flex flex-wrap sm:flex-nowrap items-center justify-between gap-2 z-30 shrink-0">
@@ -125,15 +126,18 @@
       <button id="btn-view-organic" onclick="setViewMode('organic')" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold transition flex items-center gap-1 bg-orange-600 text-white shadow-sm">
         <span>🕸️</span><span>Réseau</span>
       </button>
+      <button id="btn-view-hourglass" onclick="setViewMode('hourglass')" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold transition flex items-center gap-1 text-slate-600 hover:bg-white">
+        <span>⏳</span><span>Sablier</span>
+      </button>
       <button id="btn-view-radial" onclick="setViewMode('radial')" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold transition flex items-center gap-1 text-slate-600 hover:bg-white">
         <span>🎡</span><span>Roue 360°</span>
       </button>
     </div>
 
-    <!-- Sélecteur du centre de la Roue 360° -->
+    <!-- Sélecteur du centre de la Roue 360° / Sablier -->
     <div id="radial-center-wrap" class="hidden items-center gap-1.5 bg-orange-50 border border-orange-200 rounded-xl px-2 py-1 shrink-0">
-      <span class="text-[11px] font-bold text-orange-700 hidden sm:inline">🎯 Centre :</span>
-      <select id="radial-center-select" onchange="setRadialCenter(this.value)" title="Choisir la personne au centre de la roue" class="text-[11px] sm:text-xs font-semibold text-slate-800 bg-transparent outline-none max-w-[130px] sm:max-w-[180px] truncate cursor-pointer"></select>
+      <span class="text-[11px] font-bold text-orange-700 hidden sm:inline">🎯 Focus :</span>
+      <select id="radial-center-select" onchange="setRadialCenter(this.value)" title="Choisir la personne en focus" class="text-[11px] sm:text-xs font-semibold text-slate-800 bg-transparent outline-none max-w-[130px] sm:max-w-[180px] truncate cursor-pointer"></select>
     </div>
 
     <!-- Contrôles d'affichage & Import/Export -->
@@ -191,6 +195,14 @@
       <div id="nodes-layer" class="absolute" style="left:0;top:0;"></div>
     </div>
 
+    <!-- BANDEAU INFO VUE SABLIER -->
+    <div id="hourglass-banner" class="hidden absolute top-3 left-3 bg-white/95 backdrop-blur border border-orange-200 rounded-2xl px-3 py-2 shadow-sm text-[11px] text-slate-700 z-20 max-w-sm">
+      <div class="font-bold text-orange-800 flex items-center gap-1.5">
+        <span>⏳</span><span>Vue Sablier sans croisement</span>
+      </div>
+      <div class="text-[10.5px] text-slate-500 mt-0.5">Cliquez sur un carré <span class="px-1 py-0.2 rounded bg-orange-100 text-orange-800 font-bold">+N</span> pour déplier une branche latérale (les branches opposées se replient automatiquement).</div>
+    </div>
+
     <!-- MINI-FICHE FLOTTANTE / BOTTOM-SHEET ADAPTATIVE AVEC ÉDITION DIRECTE -->
     <aside id="inspector-panel" class="hidden fixed sm:absolute bottom-14 sm:bottom-auto sm:top-3 left-2 right-2 sm:left-auto sm:right-3 sm:w-80 max-h-[65vh] sm:max-h-[calc(100vh-110px)] overflow-y-auto custom-scroll bg-white/95 backdrop-blur border border-slate-200 rounded-2xl shadow-xl p-3.5 z-30">
       <div class="flex items-start justify-between gap-2">
@@ -228,7 +240,6 @@
           </div>
         </div>
 
-        <!-- Naissance & Décès rapprochés avec support des dates approximatives -->
         <div class="bg-slate-50/90 p-2 rounded-xl border border-slate-200/80 space-y-1.5">
           <div class="grid grid-cols-2 gap-1.5">
             <div>
@@ -261,7 +272,6 @@
           <input id="insp-occu" type="text" placeholder="Métier / profession" oninput="quickUpdateSelected('occu', this.value)" class="mt-0.5 w-full px-2 py-1 rounded-lg border border-slate-200 text-xs focus:border-orange-400 outline-none" />
         </div>
 
-        <!-- Diagnostic des éléments manquants -->
         <div id="insp-missing-box" class="hidden bg-amber-50/80 border border-amber-200/80 rounded-xl p-2 space-y-1">
           <div class="text-[10px] font-bold text-amber-800 uppercase flex items-center justify-between">
             <span>⚠️ Éléments manquants</span>
@@ -270,14 +280,12 @@
           <div id="insp-missing-list" class="flex flex-wrap gap-1 pt-0.5"></div>
         </div>
 
-        <!-- Unions : Mariages & Divorces rapides -->
         <div id="insp-unions-box" class="hidden bg-orange-50/60 border border-orange-200/80 rounded-xl p-2 space-y-1.5">
           <div class="text-[10px] font-bold text-orange-800 uppercase">💍 Unions &amp; Séparations</div>
           <div id="insp-unions-list" class="space-y-1.5"></div>
         </div>
       </div>
 
-      <!-- Ajout rapide de proches -->
       <div id="insp-quick-add-section" class="mt-2.5 pt-2.5 border-t border-slate-100">
         <div class="text-[10px] font-semibold text-slate-400 uppercase mb-1.5">Ajouter un proche</div>
         <div class="grid grid-cols-4 gap-1 text-[11px] font-semibold">
@@ -288,7 +296,6 @@
         </div>
       </div>
 
-      <!-- Actions principales -->
       <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center gap-1.5">
         <button id="insp-full-fiche-btn" onclick="openFullFiche(selectedPersonId, !isReadOnlyMode)" class="flex-1 py-2 px-2.5 rounded-xl bg-orange-600 hover:bg-orange-700 text-white text-xs font-semibold shadow-sm transition">
           ✏️ Fiche complète &amp; preuves
@@ -305,19 +312,14 @@
       </div>
     </aside>
 
-    <!-- MENU CONTEXTUEL D'AJOUT -->
-    <div id="quick-add-popover" class="hidden fixed bg-white border border-slate-200 rounded-xl shadow-xl py-1.5 w-44 z-50 text-xs font-semibold">
-      <button onclick="triggerPopoverAdd('father')" class="w-full text-left px-3 py-1.5 hover:bg-sky-50 text-sky-700">+ Ajouter un père</button>
-      <button onclick="triggerPopoverAdd('mother')" class="w-full text-left px-3 py-1.5 hover:bg-rose-50 text-rose-700">+ Ajouter une mère</button>
-      <button onclick="triggerPopoverAdd('spouse')" class="w-full text-left px-3 py-1.5 hover:bg-amber-50 text-amber-700">+ Ajouter un conjoint</button>
-      <button onclick="triggerPopoverAdd('child')" class="w-full text-left px-3 py-1.5 hover:bg-emerald-50 text-emerald-700">+ Ajouter un enfant</button>
-    </div>
-
     <!-- MENU CONTEXTUEL CLIC DROIT / APPUI LONG -->
     <div id="node-context-menu" class="hidden fixed bg-white border border-slate-200 rounded-xl shadow-xl py-1.5 w-60 z-50 text-xs">
       <div id="ctx-person-title" class="px-3 py-1.5 font-bold text-slate-900 border-b border-slate-100 truncate">Membre</div>
       <button onclick="openFullFiche(ctxTargetId, true); hideNodeContextMenu();" class="w-full text-left px-3 py-2 hover:bg-slate-50 text-slate-700 font-medium flex items-center gap-2">
         <span>✏️</span><span>Modifier la fiche &amp; frise</span>
+      </button>
+      <button onclick="setRadialCenter(ctxTargetId); setViewMode('hourglass'); hideNodeContextMenu();" class="w-full text-left px-3 py-2 hover:bg-orange-50 text-orange-700 font-medium flex items-center gap-2">
+        <span>⏳</span><span>Centrer le Sablier sur lui/elle</span>
       </button>
       <button onclick="setAsRoot(ctxTargetId); hideNodeContextMenu();" class="w-full text-left px-3 py-2 hover:bg-amber-50 text-amber-800 font-medium flex items-center gap-2">
         <span>🎯</span><span>Définir comme centre (Vous)</span>
@@ -350,9 +352,9 @@
     <div id="toast-box" class="hidden fixed bottom-16 left-1/2 -translate-x-1/2 bg-slate-900 text-white text-xs font-semibold px-4 py-2.5 rounded-full shadow-lg z-50 transition whitespace-nowrap"></div>
   </main>
 
-  <!-- MODALE FICHE COMPLÈTE (LECTURE & ÉDITION) -->
+  <!-- MODALE FICHE COMPLÈTE -->
   <div id="fiche-modal" class="hidden fixed inset-0 bg-slate-900/50 backdrop-blur-xs z-50 flex items-end sm:items-center justify-center p-0 sm:p-4" onmousedown="modalOverlayDownTarget=event.target" onclick="if(event.target===this && modalOverlayDownTarget===this) closeFullFiche()">
-    <div class="bg-white w-full max-w-5xl h-[94dvh] sm:h-auto sm:max-h-[92vh] rounded-t-3xl sm:rounded-3xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden select-text">
+    <div class="bg-white w-full max-w-5xl h-[94vh] sm:h-auto sm:max-h-[92vh] rounded-t-3xl sm:rounded-3xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden select-text">
       <div class="px-4 sm:px-6 py-3.5 bg-gradient-to-r from-slate-50 to-orange-50/40 border-b border-slate-200 flex items-start justify-between gap-2 shrink-0">
         <div class="flex items-start gap-3 min-w-0 flex-1">
           <div id="modal-avatar" class="w-12 h-12 rounded-2xl bg-orange-100 text-orange-700 flex items-center justify-center font-extrabold text-base shrink-0 overflow-hidden mt-0.5">?</div>
@@ -375,9 +377,9 @@
     </div>
   </div>
 
-  <!-- MODALE PROPOSITION DE MODIFICATIONS (MODE LECTURE SEULE / FAMILLE) -->
+  <!-- MODALE PROPOSITION DE MODIFICATIONS -->
   <div id="suggest-modal" class="hidden fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-[62] flex items-end sm:items-center justify-center p-0 sm:p-4" onmousedown="modalOverlayDownTarget=event.target" onclick="if(event.target===this && modalOverlayDownTarget===this) closeSuggestModal()">
-    <div class="bg-white w-full max-w-2xl max-h-[92dvh] rounded-t-3xl sm:rounded-3xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden text-xs select-text">
+    <div class="bg-white w-full max-w-2xl max-h-[92vh] rounded-t-3xl sm:rounded-3xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden text-xs select-text">
       <div class="px-5 py-3.5 bg-amber-50 border-b border-amber-200 flex items-center justify-between">
         <div>
           <h3 class="text-sm sm:text-base font-extrabold text-amber-950">💡 Suggérer des modifications (Mode Supposition)</h3>
@@ -387,13 +389,10 @@
       </div>
       <div class="p-4 sm:p-5 overflow-y-auto custom-scroll space-y-4">
         <div class="bg-slate-50 p-3 rounded-2xl border border-slate-200">
-          <label class="block text-[10.5px] font-bold text-slate-600 uppercase mb-1">Votre prénom / nom (pour identifier l'auteur)</label>
+          <label class="block text-[10.5px] font-bold text-slate-600 uppercase mb-1">Votre prénom / nom</label>
           <input id="sug-author" type="text" placeholder="Ex: Tante Claire, Cousin Marc..." class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white font-medium" />
         </div>
 
-        <p class="text-[11px] text-slate-500">Modifiez n'importe quelle information ou ajoutez un proche, un déménagement, un métier ou une preuve. Rien ne modifie l'arbre directement : chaque point est envoyé en supposition pour validation.</p>
-
-        <!-- 1. IDENTITÉ & ÉTAT CIVIL -->
         <div class="space-y-2.5 bg-slate-50/70 p-3.5 rounded-2xl border border-slate-200">
           <div class="text-[10.5px] font-extrabold uppercase text-slate-600">🪪 Identité &amp; État civil</div>
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
@@ -440,21 +439,19 @@
           </div>
 
           <div>
-            <label class="block text-[10px] font-semibold text-slate-500 mb-1">📝 Note biographique / Anecdote</label>
+            <label class="block text-[10px] font-semibold text-slate-500 mb-1">📝 Note biographique</label>
             <textarea id="sug-note" rows="2" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white"></textarea>
           </div>
         </div>
 
-        <!-- 2. UNIONS & SÉPARATIONS EXISTANTES -->
         <div id="sug-unions-section" class="hidden space-y-2 bg-orange-50/60 p-3.5 rounded-2xl border border-orange-200">
           <div class="text-[10.5px] font-extrabold uppercase text-orange-900">💍 Unions &amp; Séparations</div>
           <div id="sug-unions-list" class="space-y-2"></div>
         </div>
 
-        <!-- 3. PROPOSER UN NOUVEL ÉVÉNEMENT DE VIE (DÉMÉNAGEMENT, MÉTIER, ÉTAPE) -->
         <div class="space-y-2 bg-indigo-50/60 p-3.5 rounded-2xl border border-indigo-200">
           <div class="flex items-center justify-between gap-2">
-            <span class="text-[10.5px] font-extrabold uppercase text-indigo-950">⏳ Proposer un déménagement, un métier ou une étape</span>
+            <span class="text-[10.5px] font-extrabold uppercase text-indigo-950">⏳ Proposer un déménagement ou métier</span>
             <div class="flex gap-1">
               <button type="button" onclick="addSuggestDraftEvent('move')" class="px-2 py-1 rounded-lg bg-white hover:bg-indigo-100 border border-indigo-200 text-indigo-800 font-bold text-[10.5px]">+ Déménagement</button>
               <button type="button" onclick="addSuggestDraftEvent('job')" class="px-2 py-1 rounded-lg bg-white hover:bg-indigo-100 border border-indigo-200 text-indigo-800 font-bold text-[10.5px]">+ Métier / Étape</button>
@@ -463,7 +460,6 @@
           <div id="sug-events-list" class="space-y-1.5"></div>
         </div>
 
-        <!-- 4. PROPOSER L'AJOUT D'UN PROCHE (FRÈRE/SŒUR, PARENT, CONJOINT, ENFANT) -->
         <div class="space-y-2 bg-emerald-50/60 p-3.5 rounded-2xl border border-emerald-200">
           <div class="flex flex-wrap items-center justify-between gap-1.5">
             <span class="text-[10.5px] font-extrabold uppercase text-emerald-950">👨‍👩‍👧‍👦 Proposer un proche manquant</span>
@@ -478,7 +474,6 @@
           <div id="sug-relatives-list" class="space-y-2"></div>
         </div>
 
-        <!-- 5. PHOTO PORTRAIT & PIÈCES JUSTIFICATIVES / PHOTOS / VIDÉOS -->
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 bg-amber-50/70 p-3 rounded-2xl border border-amber-200">
           <div>
             <label class="block text-[10px] font-bold text-amber-900 mb-1">📷 Proposer une photo portrait</label>
@@ -489,7 +484,7 @@
             <div id="sug-portrait-preview" class="mt-1.5 text-[10.5px] text-emerald-700 font-semibold"></div>
           </div>
           <div>
-            <label class="block text-[10px] font-bold text-amber-900 mb-1">📜 Ajouter une preuve / acte / photo / vidéo</label>
+            <label class="block text-[10px] font-bold text-amber-900 mb-1">📜 Ajouter une preuve / acte</label>
             <label class="flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-white hover:bg-amber-100 border border-amber-300 text-amber-900 font-semibold cursor-pointer">
               <span>Choisir fichier(s)</span>
               <input type="file" accept="image/*,video/*" multiple onchange="handleSuggestDocsUpload(event)" class="hidden" />
@@ -499,8 +494,8 @@
         </div>
 
         <div>
-          <label class="block text-[10px] font-semibold text-slate-500 mb-1">💬 Précision ou source (facultatif)</label>
-          <input id="sug-comment" type="text" placeholder="Ex: Vu sur le livret de famille, souvenir familial..." class="w-full px-3 py-2 rounded-xl border border-slate-200" />
+          <label class="block text-[10px] font-semibold text-slate-500 mb-1">💬 Précision ou source</label>
+          <input id="sug-comment" type="text" placeholder="Ex: Vu sur le livret de famille..." class="w-full px-3 py-2 rounded-xl border border-slate-200" />
         </div>
       </div>
       <div class="px-5 py-3 bg-slate-50 border-t border-slate-200 flex justify-end gap-2">
@@ -510,13 +505,13 @@
     </div>
   </div>
 
-  <!-- MODALE NOTIFICATIONS & VALIDATION DES SUGGESTIONS (PROPRIÉTAIRE) -->
+  <!-- MODALE VALIDATION DES SUGGESTIONS -->
   <div id="suggestions-review-modal" class="hidden fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-[64] flex items-end sm:items-center justify-center p-0 sm:p-4" onmousedown="modalOverlayDownTarget=event.target" onclick="if(event.target===this && modalOverlayDownTarget===this) closeSuggestionsReviewModal()">
-    <div class="bg-white w-full max-w-2xl max-h-[90dvh] rounded-t-3xl sm:rounded-3xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden text-xs select-text">
+    <div class="bg-white w-full max-w-2xl max-h-[90vh] rounded-t-3xl sm:rounded-3xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden text-xs select-text">
       <div class="px-5 py-3.5 bg-gradient-to-r from-amber-50 to-orange-50 border-b border-amber-200 flex items-center justify-between">
         <div>
           <h3 class="text-sm sm:text-base font-extrabold text-slate-900">🔔 Suggestions reçues de la famille</h3>
-          <p class="text-[11px] text-slate-600">Acceptez ou refusez chaque modification ou pièce proposée individuellement.</p>
+          <p class="text-[11px] text-slate-600">Acceptez ou refusez chaque modification proposée.</p>
         </div>
         <button onclick="closeSuggestionsReviewModal()" class="w-8 h-8 rounded-xl bg-white hover:bg-slate-100 text-slate-600 font-bold">✕</button>
       </div>
@@ -524,9 +519,9 @@
     </div>
   </div>
 
-  <!-- MODALE APERÇU DOCUMENT / ACTE / VIDÉO AVEC ZOOM -->
+  <!-- MODALE APERÇU DOCUMENT -->
   <div id="doc-preview-modal" class="hidden fixed inset-0 bg-slate-900/85 z-[60] flex items-center justify-center p-2 sm:p-4" onmousedown="modalOverlayDownTarget=event.target" onclick="if(event.target===this && modalOverlayDownTarget===this) closeDocPreview()">
-    <div class="bg-white max-w-4xl w-full h-[88dvh] rounded-2xl overflow-hidden shadow-2xl flex flex-col">
+    <div class="bg-white max-w-4xl w-full h-[88vh] rounded-2xl overflow-hidden shadow-2xl flex flex-col">
       <div class="px-4 py-2.5 bg-slate-900 text-white flex items-center justify-between gap-2 shrink-0">
         <div id="doc-preview-title" class="text-xs sm:text-sm font-bold truncate">Document</div>
         <div class="flex items-center gap-1.5 shrink-0">
@@ -545,7 +540,7 @@
     </div>
   </div>
 
-  <!-- MODALE DE CONFIRMATION PERSONNALISÉE -->
+  <!-- MODALE DE CONFIRMATION -->
   <div id="confirm-modal" class="hidden fixed inset-0 bg-slate-900/50 z-[70] flex items-center justify-center p-4">
     <div class="bg-white max-w-sm w-full rounded-2xl p-5 shadow-2xl border border-slate-200 space-y-4">
       <h3 id="confirm-title" class="text-sm font-bold text-slate-900">Confirmation</h3>
@@ -557,9 +552,9 @@
     </div>
   </div>
 
-  <!-- MODALE PARTAGE & SYNCHRONISATION MULTI-APPAREILS -->
+  <!-- MODALE PARTAGE -->
   <div id="share-modal" class="hidden fixed inset-0 bg-slate-900/50 backdrop-blur-xs z-[65] flex items-center justify-center p-4" onmousedown="modalOverlayDownTarget=event.target" onclick="if(event.target===this && modalOverlayDownTarget===this) closeShareModal()">
-    <div class="bg-white max-w-lg w-full rounded-3xl p-5 sm:p-6 shadow-2xl border border-slate-200 space-y-4 text-xs select-text">
+    <div class="bg-white max-w-lg w-full max-h-[92vh] overflow-y-auto custom-scroll rounded-3xl p-5 sm:p-6 shadow-2xl border border-slate-200 space-y-4 text-xs select-text">
       <div class="flex items-center justify-between">
         <div>
           <h3 class="text-base font-extrabold text-slate-900">☁️ Synchronisation &amp; Partage Famille</h3>
@@ -568,16 +563,57 @@
         <button onclick="closeShareModal()" class="w-8 h-8 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold">✕</button>
       </div>
 
-      <!-- État de connexion nuage -->
       <div id="cloud-status-box" class="p-3 rounded-2xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-2">
-        <span id="cloud-status-text" class="font-semibold text-slate-700">Connexion au nuage en cours...</span>
+        <span id="cloud-status-text" class="font-semibold text-slate-700">Mode local prêt</span>
         <button onclick="forceCloudSyncNow()" class="px-2.5 py-1 rounded-lg bg-slate-900 text-white font-semibold text-[11px] shrink-0">Synchroniser</button>
       </div>
 
-      <!-- Configuration Firebase pour GitHub Pages -->
+      <!-- CONFIGURATION GITHUB (2E FICHIER SUR LE DÉPÔT + BOÎTE À SUGGESTIONS SÉPARÉE) -->
+      <details id="github-config-details" open class="p-3.5 rounded-2xl bg-slate-900 text-white space-y-2.5">
+        <summary class="font-bold text-amber-400 cursor-pointer flex items-center justify-between">
+          <span>🐙 Synchronisation GitHub (Arbre + Boîte à suggestions)</span>
+        </summary>
+        <p class="text-[11px] text-slate-300 leading-relaxed">
+          Vos modifications mettent à jour <code class="bg-slate-800 px-1 rounded text-amber-300">arbre-familial.json</code> sur votre dépôt. Pour que la famille puisse envoyer des suggestions <strong>sans jamais toucher à votre code ni modifier l'arbre directement</strong>, renseignez ci-dessous un 2e dépôt dédié aux suggestions (Option B).
+        </p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+          <div>
+            <label class="block text-[10px] font-semibold text-slate-400 uppercase mb-1">Dépôt principal (utilisateur/depot)</label>
+            <input id="gh-repo-input" type="text" placeholder="ex: monpseudo/mon-arbre" class="w-full px-2.5 py-1.5 rounded-xl bg-slate-800 border border-slate-700 text-white text-[11px] font-mono" />
+          </div>
+          <div>
+            <label class="block text-[10px] font-semibold text-slate-400 uppercase mb-1">Nom du fichier arbre</label>
+            <input id="gh-path-input" type="text" value="arbre-familial.json" placeholder="arbre-familial.json" class="w-full px-2.5 py-1.5 rounded-xl bg-slate-800 border border-slate-700 text-white text-[11px] font-mono" />
+          </div>
+        </div>
+        <div id="gh-token-wrap">
+          <label class="block text-[10px] font-semibold text-slate-400 uppercase mb-1">Votre jeton privé (écriture sur l'arbre)</label>
+          <input id="gh-token-input" type="password" placeholder="github_pat_... (reste privé sur vos appareils)" class="w-full px-2.5 py-1.5 rounded-xl bg-slate-800 border border-slate-700 text-white text-[11px] font-mono" />
+        </div>
+
+        <div id="gh-sug-box" class="pt-2 border-t border-slate-700/80 space-y-2">
+          <div class="text-[10.5px] font-bold text-emerald-300">📥 Option B — Boîte à suggestions Famille (2e dépôt séparé, 100 % sécurisé)</div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <div>
+              <label class="block text-[10px] font-semibold text-slate-400 uppercase mb-1">Dépôt suggestions (utilisateur/depot-sug)</label>
+              <input id="gh-sug-repo-input" type="text" placeholder="ex: monpseudo/arbre-suggestions" class="w-full px-2.5 py-1.5 rounded-xl bg-slate-800 border border-slate-700 text-white text-[11px] font-mono" />
+            </div>
+            <div>
+              <label class="block text-[10px] font-semibold text-slate-400 uppercase mb-1">Jeton limité au dépôt suggestions</label>
+              <input id="gh-sug-token-input" type="password" placeholder="github_pat_... (uniquement sur ce 2e dépôt)" class="w-full px-2.5 py-1.5 rounded-xl bg-slate-800 border border-slate-700 text-white text-[11px] font-mono" />
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+          <button onclick="saveGitHubSyncConfig()" class="px-3 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-[11px]">Enregistrer &amp; Synchroniser</button>
+          <button onclick="clearGitHubSyncConfig()" class="px-2.5 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-semibold text-[11px]">Déconnecter</button>
+        </div>
+      </details>
+
       <details id="firebase-config-details" class="p-3 rounded-2xl bg-sky-50/70 border border-sky-200 space-y-2">
-        <summary class="font-bold text-sky-900 cursor-pointer">🔑 Configurer votre base Firebase (pour GitHub Pages)</summary>
-        <p class="text-[11px] text-sky-800/90 mt-1.5">Collez ici l'objet <code class="bg-white px-1 rounded border">firebaseConfig</code> de votre projet Firebase gratuit pour activer la synchronisation téléphone ↔ ordinateur sur votre site GitHub Pages :</p>
+        <summary class="font-bold text-sky-900 cursor-pointer">🔑 Configurer votre base Firebase (optionnel)</summary>
+        <p class="text-[11px] text-sky-800/90 mt-1.5">Collez ici l'objet <code class="bg-white px-1 rounded border">firebaseConfig</code> de votre projet Firebase :</p>
         <textarea id="firebase-config-input" rows="4" placeholder='{"apiKey":"...","authDomain":"...","projectId":"...","storageBucket":"...","messagingSenderId":"...","appId":"..."}' class="w-full p-2 rounded-xl border border-sky-200 bg-white font-mono text-[10.5px] text-slate-800"></textarea>
         <div class="flex items-center justify-between gap-2">
           <button onclick="saveCustomFirebaseConfig()" class="px-3 py-1.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-semibold text-[11px]">Enregistrer &amp; Connecter</button>
@@ -585,43 +621,29 @@
         </div>
       </details>
 
-      <!-- Lien 1 : Famille (Lecture seule) -->
       <div class="p-3.5 rounded-2xl bg-emerald-50/70 border border-emerald-200 space-y-2">
         <div class="font-bold text-emerald-900 flex items-center gap-1.5">
-          <span>👁️</span><span>1. Lien Famille (Lecture seule uniquement)</span>
+          <span>👁️</span><span>1. Lien Famille (Lecture seule + Suggestions uniquement)</span>
         </div>
-        <p class="text-[11px] text-emerald-800/90">Vos proches voient tout l'arbre, les photos et les frises en temps réel, mais ne peuvent rien modifier ni supprimer.</p>
         <div class="flex gap-1.5">
           <input id="share-readonly-url" type="text" readonly class="flex-1 px-2.5 py-2 rounded-xl border border-emerald-200 bg-white text-[11px] font-mono text-slate-700" />
-          <button onclick="copyInputValue('share-readonly-url', 'Lien famille (lecture seule) copié !')" class="px-3 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold shrink-0">Copier</button>
+          <button onclick="copyInputValue('share-readonly-url', 'Lien famille copié !')" class="px-3 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold shrink-0">Copier</button>
         </div>
       </div>
 
-      <!-- Lien 2 : Vos appareils (Édition ordinateur + téléphone) -->
       <div id="share-edit-section" class="p-3.5 rounded-2xl bg-orange-50/70 border border-orange-200 space-y-2">
         <div class="font-bold text-orange-900 flex items-center gap-1.5">
           <span>📱💻</span><span>2. Votre lien privé (Édition Téléphone &amp; Ordi)</span>
         </div>
-        <p class="text-[11px] text-orange-800/90">Ouvrez ce lien secret sur votre téléphone pour modifier le même arbre depuis vos deux appareils.</p>
         <div class="flex gap-1.5">
           <input id="share-edit-url" type="text" readonly class="flex-1 px-2.5 py-2 rounded-xl border border-orange-200 bg-white text-[11px] font-mono text-slate-700" />
-          <button onclick="copyInputValue('share-edit-url', 'Lien privé d’édition copié !')" class="px-3 py-2 rounded-xl bg-orange-600 hover:bg-orange-700 text-white font-semibold shrink-0">Copier</button>
+          <button onclick="copyInputValue('share-edit-url', 'Lien privé copié !')" class="px-3 py-2 rounded-xl bg-orange-600 hover:bg-orange-700 text-white font-semibold shrink-0">Copier</button>
         </div>
       </div>
-
-      <!-- Guide hébergement rapide -->
-      <details id="share-guide-details" class="bg-slate-50 rounded-2xl p-3 border border-slate-200">
-        <summary class="font-bold text-slate-800 cursor-pointer">🌐 Étapes pour synchroniser Téléphone &amp; Ordinateur</summary>
-        <ol class="mt-2 space-y-1.5 text-[11px] text-slate-600 list-decimal pl-4">
-          <li>Collez votre configuration <strong>Firebase</strong> ci-dessus (ou dans la constante <code class="bg-white px-1 py-0.5 rounded border">DEFAULT_FIREBASE_CONFIG</code> de <code class="bg-white px-1 py-0.5 rounded border">index.html</code> sur GitHub).</li>
-          <li>Importez votre fichier <strong>.ged</strong> sur l'ordinateur : il est envoyé automatiquement dans le nuage.</li>
-          <li>Copiez le <strong>Lien privé (#2)</strong> et ouvrez-le sur votre téléphone pour modifier le même arbre en temps réel, et envoyez le <strong>Lien Famille (#1)</strong> à vos proches !</li>
-        </ol>
-      </details>
     </div>
   </div>
 
-  <!-- MODALE D'ACCUEIL FAMILLE : QUI ÊTES-VOUS ? (1ÈRE OUVERTURE LIEN LECTURE SEULE) -->
+  <!-- MODALE D'ACCUEIL FAMILLE -->
   <div id="visitor-welcome-modal" class="hidden fixed inset-0 bg-slate-900/65 backdrop-blur-xs z-[75] flex items-center justify-center p-4">
     <div class="bg-white max-w-md w-full rounded-3xl p-6 shadow-2xl border border-slate-200 space-y-4 text-xs select-text">
       <div class="flex items-center gap-3">
@@ -636,13 +658,13 @@
 
       <div class="space-y-3 pt-1">
         <div>
-          <label class="block text-[10.5px] font-bold text-slate-600 uppercase mb-1">Qui êtes-vous ? (Sélectionnez votre fiche pour adapter les liens de parenté)</label>
+          <label class="block text-[10.5px] font-bold text-slate-600 uppercase mb-1">Qui êtes-vous ?</label>
           <select id="visitor-person-select" onchange="handleVisitorSelectChange(this.value)" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-orange-500 outline-none bg-white text-xs sm:text-sm font-semibold text-slate-800">
             <option value="">-- Choisissez votre nom dans l’arbre --</option>
           </select>
         </div>
         <div>
-          <label class="block text-[10.5px] font-bold text-slate-600 uppercase mb-1">Votre prénom / nom affiché (si absent de la liste ou pour vos suggestions)</label>
+          <label class="block text-[10.5px] font-bold text-slate-600 uppercase mb-1">Votre prénom / nom affiché</label>
           <input id="visitor-name-input" type="text" placeholder="Ex: Tante Claire, Cousin Marc..." onkeydown="if(event.key==='Enter') confirmVisitorIdentity()" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 focus:border-orange-500 outline-none font-medium text-xs text-slate-900 bg-slate-50" />
         </div>
       </div>
@@ -658,7 +680,6 @@ import { initializeApp, getApps } from "https://www.gstatic.com/firebasejs/11.6.
 import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
 import { getFirestore, doc, setDoc, onSnapshot, collection, addDoc, deleteDoc, query } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
-// Optionnel : collez ici votre objet firebaseConfig entre les accolades pour qu'il soit actif automatiquement sur GitHub Pages
 const DEFAULT_FIREBASE_CONFIG = null;
 
 function resolveFirebaseConfig() {
@@ -709,12 +730,8 @@ window.HeriTreeCloud = {
     if (this.unsubscribe) { this.unsubscribe(); this.unsubscribe = null; }
     const ref = doc(this.db, 'artifacts', this.appId, 'public', 'data', 'heritree_trees', treeKey);
     this.unsubscribe = onSnapshot(ref, (snap) => {
-      if (snap.exists()) {
-        onRemoteData(snap.data());
-      }
-    }, (err) => {
-      console.warn('Erreur synchronisation nuage :', err);
-    });
+      if (snap.exists()) onRemoteData(snap.data());
+    }, (err) => console.warn('Erreur synchronisation nuage :', err));
   },
 
   async pushTree(treeKey, payload) {
@@ -731,9 +748,7 @@ window.HeriTreeCloud = {
       const items = [];
       snap.forEach(d => items.push({ id: d.id, ...d.data() }));
       onList(items);
-    }, (err) => {
-      console.warn('Erreur lecture suggestions :', err);
-    });
+    }, (err) => console.warn('Erreur lecture suggestions :', err));
   },
 
   async addSuggestion(treeKey, sug) {
@@ -1034,7 +1049,7 @@ const STORAGE_KEY = 'heritree_studio_v5';
 let treeData = {
   rootId: 'I1',
   ownerRootId: 'I1',
-  descendantRootId: 'I15',
+  radialRootId: 'I1',
   manualSiblingOrder: {},
   manualCoupleOrder: {},
   pendingSuggestions: [],
@@ -1042,34 +1057,316 @@ let treeData = {
   families: {}
 };
 
-let viewMode = 'hourglass';
-let cardOrientation = 'horizontal';
-let showCollaterals = true;
+let viewMode = 'organic';
 let selectedPersonId = null;
 let fichePersonId = null;
 let ficheEditMode = false;
-let popoverTargetId = null;
 let ctxTargetId = null;
 let lastRenderedIds = new Set();
 let lastLayoutBounds = null;
+let hourglassExpandedBranches = new Set();
 
-// Cache de calcul pour performances instantanées
 let relCache = new Map();
 let organicLayoutCache = { sig: '', layout: null };
 let saveDebounceTimer = null;
 
-// Caméra Pan & Zoom
 let cam = { x: 0, y: 0, scale: 0.92 };
 let isDragging = false;
 let dragStart = { x: 0, y: 0 };
 let confirmCallback = null;
 let modalOverlayDownTarget = null;
 
-// Mode lecture seule, synchronisation nuage & suggestions
 let isReadOnlyMode = false;
 let currentSyncId = '';
 let remoteSuggestions = [];
 let isApplyingRemote = false;
+
+// ============================================================================
+// SYNCHRONISATION DIRECTE AVEC GITHUB (ARBRE + BOÎTE À SUGGESTIONS SÉPARÉE)
+// ============================================================================
+const GH_CFG_KEY = 'heritree_github_sync_cfg';
+let ghConfig = { repo: '', path: 'arbre-familial.json', token: '', sugRepo: '', sugToken: '' };
+let ghLastSha = '';
+let ghSugLastSha = '';
+let ghPollTimer = null;
+
+function utf8ToBase64(str) {
+  const bytes = new TextEncoder().encode(str);
+  let bin = '';
+  for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+  return btoa(bin);
+}
+
+function base64ToUtf8(b64) {
+  const bin = atob(String(b64 || '').replace(/\s/g, ''));
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return new TextDecoder().decode(bytes);
+}
+
+function loadGitHubConfig() {
+  const params = new URLSearchParams(window.location.search);
+  const repoParam = params.get('ghrepo');
+  const pathParam = params.get('ghfile');
+  const tokParam = params.get('ghtoken');
+  const sugRepoParam = params.get('ghsugrepo');
+  const sugTokParam = params.get('ghsugtoken');
+  try {
+    const saved = JSON.parse(localStorage.getItem(GH_CFG_KEY) || '{}');
+    ghConfig = {
+      repo: repoParam || saved.repo || '',
+      path: pathParam || saved.path || 'arbre-familial.json',
+      token: tokParam || saved.token || '',
+      sugRepo: sugRepoParam || saved.sugRepo || '',
+      sugToken: sugTokParam || saved.sugToken || ''
+    };
+    if (repoParam || pathParam || tokParam || sugRepoParam || sugTokParam) {
+      localStorage.setItem(GH_CFG_KEY, JSON.stringify(ghConfig));
+    }
+  } catch (e) {}
+}
+
+async function fetchFromGitHubFile(silent = false) {
+  if (!ghConfig.repo || !ghConfig.path) return false;
+  const active = document.activeElement;
+  const isTyping = active && (active.tagName === 'INPUT' || active.tagName === 'TEXTAREA' || active.tagName === 'SELECT');
+  if (isTyping || (Date.now() - (window._lastLocalPushAt || 0) < 4000)) return false;
+
+  const cleanRepo = ghConfig.repo.trim().replace(/^https?:\/\/github\.com\//i, '').replace(/\/$/, '');
+  const cleanPath = ghConfig.path.trim().replace(/^\/+/, '');
+  const apiUrl = `https://api.github.com/repos/${cleanRepo}/contents/${encodeURIComponent(cleanPath).replace(/%2F/g, '/')}?t=${Date.now()}`;
+  const headers = { 'Accept': 'application/vnd.github+json' };
+  if (ghConfig.token) headers['Authorization'] = `Bearer ${ghConfig.token.trim()}`;
+
+  try {
+    const res = await fetch(apiUrl, { headers });
+    if (res.status === 404) {
+      if (!isReadOnlyMode && ghConfig.token) await pushToGitHubFile('Initialisation du fichier arbre-familial.json');
+      return false;
+    }
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const meta = await res.json();
+    if (!meta.content || meta.sha === ghLastSha) return true;
+
+    const rawJson = base64ToUtf8(meta.content);
+    const parsed = JSON.parse(rawJson);
+    if (!parsed || !parsed.individuals) return false;
+
+    ghLastSha = meta.sha;
+    isApplyingRemote = true;
+    treeData = parsed;
+    normalizeTree();
+    rebuildLinks();
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(treeData)); } catch (e) {}
+    renderTree({ force: true });
+    if (selectedPersonId && IND()[selectedPersonId]) selectPerson(selectedPersonId);
+    if (fichePersonId && !document.getElementById('fiche-modal').classList.contains('hidden')) renderFicheBody();
+    refreshSuggestionsBadge();
+    updateCloudStatusLabel();
+    if (!silent) showToast('Arbre chargé depuis GitHub !');
+    return true;
+  } catch (e) {
+    console.warn('Lecture GitHub :', e);
+    return false;
+  } finally {
+    isApplyingRemote = false;
+  }
+}
+
+async function fetchSuggestionsFromGitHub() {
+  if (!ghConfig.sugRepo) return [];
+  const cleanRepo = ghConfig.sugRepo.trim().replace(/^https?:\/\/github\.com\//i, '').replace(/\/$/, '');
+  const apiUrl = `https://api.github.com/repos/${cleanRepo}/contents/suggestions-famille.json?t=${Date.now()}`;
+  const headers = { 'Accept': 'application/vnd.github+json' };
+  const tok = ghConfig.sugToken || ghConfig.token;
+  if (tok) headers['Authorization'] = `Bearer ${tok.trim()}`;
+  try {
+    const res = await fetch(apiUrl, { headers });
+    if (!res.ok) return [];
+    const meta = await res.json();
+    ghSugLastSha = meta.sha || '';
+    const parsed = JSON.parse(base64ToUtf8(meta.content || ''));
+    const list = Array.isArray(parsed?.suggestions) ? parsed.suggestions : [];
+    if (!isReadOnlyMode) {
+      remoteSuggestions = list;
+      refreshSuggestionsBadge();
+    }
+    return list;
+  } catch (e) {
+    return [];
+  }
+}
+
+async function pushSuggestionToGitHubBox(newItems) {
+  if (!ghConfig.sugRepo || !ghConfig.sugToken) return false;
+  const cleanRepo = ghConfig.sugRepo.trim().replace(/^https?:\/\/github\.com\//i, '').replace(/\/$/, '');
+  const apiUrl = `https://api.github.com/repos/${cleanRepo}/contents/suggestions-famille.json`;
+  const headers = {
+    'Accept': 'application/vnd.github+json',
+    'Authorization': `Bearer ${ghConfig.sugToken.trim()}`,
+    'Content-Type': 'application/json'
+  };
+  try {
+    let existingList = [];
+    let sha = '';
+    const getRes = await fetch(`${apiUrl}?t=${Date.now()}`, { headers });
+    if (getRes.ok) {
+      const meta = await getRes.json();
+      sha = meta.sha || '';
+      const parsed = JSON.parse(base64ToUtf8(meta.content || ''));
+      if (Array.isArray(parsed?.suggestions)) existingList = parsed.suggestions;
+    }
+    const merged = [...existingList, ...newItems];
+    const body = {
+      message: `Nouvelle suggestion familiale (${newItems.length})`,
+      content: utf8ToBase64(JSON.stringify({ suggestions: merged }, null, 2))
+    };
+    if (sha) body.sha = sha;
+    const putRes = await fetch(apiUrl, { method: 'PUT', headers, body: JSON.stringify(body) });
+    if (putRes.status === 409) return await pushSuggestionToGitHubBox(newItems);
+    return putRes.ok;
+  } catch (e) {
+    console.warn('Envoi suggestion GitHub :', e);
+    return false;
+  }
+}
+
+async function removeSuggestionFromGitHubBox(sugId) {
+  if (!ghConfig.sugRepo || !(ghConfig.sugToken || ghConfig.token)) return false;
+  const cleanRepo = ghConfig.sugRepo.trim().replace(/^https?:\/\/github\.com\//i, '').replace(/\/$/, '');
+  const apiUrl = `https://api.github.com/repos/${cleanRepo}/contents/suggestions-famille.json`;
+  const tok = (ghConfig.sugToken || ghConfig.token).trim();
+  const headers = {
+    'Accept': 'application/vnd.github+json',
+    'Authorization': `Bearer ${tok}`,
+    'Content-Type': 'application/json'
+  };
+  try {
+    const getRes = await fetch(`${apiUrl}?t=${Date.now()}`, { headers });
+    if (!getRes.ok) return false;
+    const meta = await getRes.json();
+    const parsed = JSON.parse(base64ToUtf8(meta.content || ''));
+    const filtered = (Array.isArray(parsed?.suggestions) ? parsed.suggestions : []).filter(x => x.id !== sugId);
+    const putRes = await fetch(apiUrl, {
+      method: 'PUT',
+      headers,
+      body: JSON.stringify({
+        message: `Traitement suggestion ${sugId}`,
+        content: utf8ToBase64(JSON.stringify({ suggestions: filtered }, null, 2)),
+        sha: meta.sha
+      })
+    });
+    return putRes.ok;
+  } catch (e) {
+    return false;
+  }
+}
+
+async function pushToGitHubFile(commitMessage = 'Mise à jour de l’arbre généalogique') {
+  if (!ghConfig.repo || !ghConfig.path || !ghConfig.token) return false;
+  const cleanRepo = ghConfig.repo.trim().replace(/^https?:\/\/github\.com\//i, '').replace(/\/$/, '');
+  const cleanPath = ghConfig.path.trim().replace(/^\/+/, '');
+  const apiUrl = `https://api.github.com/repos/${cleanRepo}/contents/${encodeURIComponent(cleanPath).replace(/%2F/g, '/')}`;
+  const headers = {
+    'Accept': 'application/vnd.github+json',
+    'Authorization': `Bearer ${ghConfig.token.trim()}`,
+    'Content-Type': 'application/json'
+  };
+
+  window._lastLocalPushAt = Date.now();
+  try {
+    let sha = ghLastSha;
+    if (!sha) {
+      const check = await fetch(`${apiUrl}?t=${Date.now()}`, { headers });
+      if (check.ok) {
+        const existing = await check.json();
+        sha = existing.sha || '';
+      }
+    }
+
+    const body = {
+      message: commitMessage,
+      content: utf8ToBase64(JSON.stringify(treeData, null, 2))
+    };
+    if (sha) body.sha = sha;
+
+    const putRes = await fetch(apiUrl, {
+      method: 'PUT',
+      headers,
+      body: JSON.stringify(body)
+    });
+
+    if (putRes.status === 409) {
+      ghLastSha = '';
+      return await pushToGitHubFile(commitMessage);
+    }
+    if (!putRes.ok) {
+      const errData = await putRes.json().catch(() => ({}));
+      throw new Error(errData.message || `Erreur GitHub ${putRes.status}`);
+    }
+    const savedMeta = await putRes.json();
+    ghLastSha = savedMeta?.content?.sha || '';
+    updateCloudStatusLabel();
+    return true;
+  } catch (e) {
+    console.warn('Écriture GitHub :', e);
+    showToast(`Erreur GitHub : ${e.message}`);
+    return false;
+  }
+}
+
+function updateCloudStatusLabel() {
+  const statusEl = document.getElementById('cloud-status-text');
+  if (!statusEl) return;
+  if (ghConfig.repo && ghConfig.path) {
+    statusEl.textContent = ghConfig.token
+      ? `🐙 Connecté à GitHub (${ghConfig.repo}/${ghConfig.path})`
+      : `🐙 Lecture en ligne GitHub (${ghConfig.repo}/${ghConfig.path})`;
+  }
+}
+
+async function saveGitHubSyncConfig() {
+  const repo = (document.getElementById('gh-repo-input')?.value || '').trim();
+  const path = (document.getElementById('gh-path-input')?.value || 'arbre-familial.json').trim() || 'arbre-familial.json';
+  const token = (document.getElementById('gh-token-input')?.value || '').trim();
+  const sugRepo = (document.getElementById('gh-sug-repo-input')?.value || '').trim();
+  const sugToken = (document.getElementById('gh-sug-token-input')?.value || '').trim();
+  if (!repo) { showToast('Indiquez votre dépôt GitHub (utilisateur/depot).'); return; }
+  ghConfig = { repo, path, token, sugRepo, sugToken };
+  ghLastSha = '';
+  try { localStorage.setItem(GH_CFG_KEY, JSON.stringify(ghConfig)); } catch (e) {}
+  updateCloudStatusLabel();
+  if (token) {
+    const ok = await pushToGitHubFile('Création / Mise à jour de l’arbre familial HériTree');
+    if (ok) showToast(`Fichier ${path} synchronisé sur GitHub !`);
+  } else {
+    await fetchFromGitHubFile(false);
+  }
+  if (sugRepo) await fetchSuggestionsFromGitHub();
+  startGitHubPolling();
+  openShareModal();
+}
+
+function clearGitHubSyncConfig() {
+  ghConfig = { repo: '', path: 'arbre-familial.json', token: '', sugRepo: '', sugToken: '' };
+  ghLastSha = '';
+  try { localStorage.removeItem(GH_CFG_KEY); } catch (e) {}
+  document.getElementById('gh-repo-input').value = '';
+  document.getElementById('gh-token-input').value = '';
+  if (document.getElementById('gh-sug-repo-input')) document.getElementById('gh-sug-repo-input').value = '';
+  if (document.getElementById('gh-sug-token-input')) document.getElementById('gh-sug-token-input').value = '';
+  if (ghPollTimer) { clearInterval(ghPollTimer); ghPollTimer = null; }
+  showToast('Synchronisation GitHub déconnectée.');
+}
+
+function startGitHubPolling() {
+  if (ghPollTimer) clearInterval(ghPollTimer);
+  if (!ghConfig.repo || !ghConfig.path) return;
+  ghPollTimer = setInterval(async () => {
+    await fetchFromGitHubFile(true);
+    if (!isReadOnlyMode && ghConfig.sugRepo) await fetchSuggestionsFromGitHub();
+  }, 15000);
+}
 
 const IND = () => treeData.individuals || {};
 const FAM = () => treeData.families || {};
@@ -1112,7 +1409,7 @@ function resolveConfirm(ans) {
 }
 
 // ============================================================================
-// STOCKAGE LOCAL & SYNCHRONISATION NUAGE FIREBASE
+// STOCKAGE LOCAL & SYNCHRONISATION NUAGE
 // ============================================================================
 function ensureSyncId() {
   if (currentSyncId) return currentSyncId;
@@ -1126,12 +1423,8 @@ function ensureSyncId() {
     isReadOnlyMode = false;
     currentSyncId = editParam;
   } else {
-    try {
-      currentSyncId = localStorage.getItem('heritree_sync_id') || '';
-    } catch (e) {}
-    if (!currentSyncId) {
-      currentSyncId = 'TREE_' + Math.random().toString(36).slice(2, 10).toUpperCase();
-    }
+    try { currentSyncId = localStorage.getItem('heritree_sync_id') || ''; } catch (e) {}
+    if (!currentSyncId) currentSyncId = 'TREE_' + Math.random().toString(36).slice(2, 10).toUpperCase();
   }
   try { localStorage.setItem('heritree_sync_id', currentSyncId); } catch (e) {}
   return currentSyncId;
@@ -1145,10 +1438,10 @@ function applyReadOnlyUI() {
   document.getElementById('btn-reset-demo')?.classList.toggle('hidden', isReadOnlyMode);
   document.getElementById('reset-demo-divider')?.classList.toggle('hidden', isReadOnlyMode);
 
-  // Masquer le lien privé d'édition et la config technique en mode Famille (lecture seule)
   document.getElementById('share-edit-section')?.classList.toggle('hidden', isReadOnlyMode);
   document.getElementById('firebase-config-details')?.classList.toggle('hidden', isReadOnlyMode);
-  document.getElementById('share-guide-details')?.classList.toggle('hidden', isReadOnlyMode);
+  document.getElementById('gh-token-wrap')?.classList.toggle('hidden', isReadOnlyMode);
+  document.getElementById('gh-sug-box')?.classList.toggle('hidden', isReadOnlyMode);
 
   document.getElementById('insp-edit-btn')?.classList.toggle('hidden', isReadOnlyMode);
   document.getElementById('insp-edit-fields')?.classList.toggle('hidden', isReadOnlyMode);
@@ -1156,9 +1449,7 @@ function applyReadOnlyUI() {
   document.getElementById('insp-readonly-summary')?.classList.toggle('hidden', !isReadOnlyMode);
 
   const fullBtn = document.getElementById('insp-full-fiche-btn');
-  if (fullBtn) {
-    fullBtn.textContent = isReadOnlyMode ? '👁️ Fiche complète & frise' : '✏️ Fiche complète & preuves';
-  }
+  if (fullBtn) fullBtn.textContent = isReadOnlyMode ? '👁️ Fiche complète & frise' : '✏️ Fiche complète & preuves';
   const sugBtn = document.getElementById('insp-suggest-btn');
   if (sugBtn) sugBtn.classList.toggle('hidden', !isReadOnlyMode);
 
@@ -1184,7 +1475,6 @@ function checkVisitorWelcomePrompt() {
     relCache.clear();
     renderTree();
   }
-
   if (existing.trim() || (existingPid && IND()[existingPid])) return;
 
   const sel = document.getElementById('visitor-person-select');
@@ -1195,7 +1485,6 @@ function checkVisitorWelcomePrompt() {
       `<option value="__OTHER__">👤 Je ne suis pas encore dans l’arbre</option>`;
   }
   document.getElementById('visitor-welcome-modal')?.classList.remove('hidden');
-  setTimeout(() => document.getElementById('visitor-person-select')?.focus(), 80);
 }
 
 function handleVisitorSelectChange(val) {
@@ -1220,17 +1509,13 @@ function confirmVisitorIdentity() {
     treeData.rootId = selectedPid;
     treeData.radialRootId = selectedPid;
     relCache.clear();
-    try {
-      localStorage.setItem(`heritree_visitor_pid_${ensureSyncId()}`, selectedPid);
-    } catch (e) {}
+    try { localStorage.setItem(`heritree_visitor_pid_${ensureSyncId()}`, selectedPid); } catch (e) {}
     renderTree({ force: true });
     fitView();
     if (selectedPersonId) selectPerson(selectedPersonId);
   }
-
   if (!val) {
     showToast('Veuillez sélectionner votre fiche ou indiquer votre nom.');
-    (sel && !sel.value ? sel : input)?.focus();
     return;
   }
   try {
@@ -1238,7 +1523,7 @@ function confirmVisitorIdentity() {
     localStorage.setItem('heritree_sug_author', val);
   } catch (e) {}
   document.getElementById('visitor-welcome-modal')?.classList.add('hidden');
-  showToast(`Bienvenue ${val} ! Les liens de parenté sont adaptés à vous.`);
+  showToast(`Bienvenue ${val} !`);
 }
 
 function saveTreeToStorage() {
@@ -1247,13 +1532,12 @@ function saveTreeToStorage() {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(treeData));
     const ind = document.getElementById('save-indicator');
     if (ind) {
-      ind.textContent = '✓ Enregistré';
+      ind.textContent = ghConfig.repo && ghConfig.token ? '✓ Enregistré + GitHub' : '✓ Enregistré';
       ind.classList.remove('hidden');
     }
-  } catch (e) {
-    console.warn('Erreur sauvegarde locale :', e);
-  }
+  } catch (e) {}
   pushTreeToCloud();
+  if (ghConfig.repo && ghConfig.token) pushToGitHubFile('Mise à jour de l’arbre familial');
 }
 
 function scheduleSaveTree() {
@@ -1264,7 +1548,6 @@ function scheduleSaveTree() {
   saveDebounceTimer = setTimeout(() => {
     const active = document.activeElement;
     if (active && (active.tagName === 'INPUT' || active.tagName === 'TEXTAREA')) {
-      // Attend que l'utilisateur quitte le champ (blur) ou fasse une pause plus longue
       scheduleSaveTree();
       return;
     }
@@ -1272,7 +1555,6 @@ function scheduleSaveTree() {
   }, 1200);
 }
 
-// Sauvegarde immédiate dès qu'on quitte un champ texte (perte de focus)
 document.addEventListener('focusout', (e) => {
   if (isReadOnlyMode || isApplyingRemote) return;
   const tag = e.target?.tagName;
@@ -1307,14 +1589,15 @@ async function initCloudSync() {
   const statusEl = document.getElementById('cloud-status-text');
   const ok = await window.HeriTreeCloud?.init();
   if (!ok) {
-    if (statusEl) statusEl.textContent = '⚪ Mode local (configurez Firebase ci-dessous pour synchroniser)';
+    if (statusEl && !(ghConfig.repo && ghConfig.path)) {
+      statusEl.textContent = '⚪ Mode local (configurez GitHub ci-dessous pour synchroniser)';
+    }
     return;
   }
   if (statusEl) statusEl.textContent = '🟢 Connecté au nuage Firebase';
 
   window.HeriTreeCloud.subscribeTree(key, (remote) => {
     if (!remote || !remote.payload) return;
-    // Ignore les échos de nos propres sauvegardes récentes ou si un champ est en cours d'édition
     const active = document.activeElement;
     const isTyping = active && (active.tagName === 'INPUT' || active.tagName === 'TEXTAREA' || active.tagName === 'SELECT');
     if (isTyping || (Date.now() - (window._lastLocalPushAt || 0) < 3500)) return;
@@ -1330,9 +1613,7 @@ async function initCloudSync() {
       fitView();
       if (selectedPersonId && IND()[selectedPersonId]) selectPerson(selectedPersonId);
       if (fichePersonId && !document.getElementById('fiche-modal').classList.contains('hidden')) renderFicheBody();
-    } catch (e) {
-      console.warn('Erreur lecture nuage :', e);
-    } finally {
+    } catch (e) {} finally {
       isApplyingRemote = false;
     }
   });
@@ -1350,29 +1631,40 @@ async function pushTreeToCloud() {
   const key = ensureSyncId();
   window._lastLocalPushAt = Date.now();
   try {
-    await window.HeriTreeCloud.pushTree(key, {
-      payload: JSON.stringify(treeData),
-      updatedAt: Date.now()
-    });
-  } catch (e) {
-    console.warn('Erreur envoi nuage :', e);
-  }
+    await window.HeriTreeCloud.pushTree(key, { payload: JSON.stringify(treeData), updatedAt: Date.now() });
+  } catch (e) {}
 }
 
 async function forceCloudSyncNow() {
   await pushTreeToCloud();
+  if (ghConfig.repo && ghConfig.token) {
+    await pushToGitHubFile('Synchronisation manuelle HériTree');
+  } else if (ghConfig.repo) {
+    await fetchFromGitHubFile(false);
+  }
+  if (!isReadOnlyMode && ghConfig.sugRepo) await fetchSuggestionsFromGitHub();
   showToast('Synchronisation effectuée !');
 }
 
 function openShareModal() {
   const key = ensureSyncId();
   const baseUrl = window.location.origin + window.location.pathname;
-  document.getElementById('share-readonly-url').value = `${baseUrl}?share=${encodeURIComponent(key)}`;
+  const ghReadQuery = (ghConfig.repo && ghConfig.path)
+    ? `&ghrepo=${encodeURIComponent(ghConfig.repo)}&ghfile=${encodeURIComponent(ghConfig.path)}${(ghConfig.sugRepo && ghConfig.sugToken) ? `&ghsugrepo=${encodeURIComponent(ghConfig.sugRepo)}&ghsugtoken=${encodeURIComponent(ghConfig.sugToken)}` : ''}`
+    : '';
+  const ghEditQuery = (ghConfig.repo && ghConfig.path)
+    ? `${ghReadQuery}${ghConfig.token ? `&ghtoken=${encodeURIComponent(ghConfig.token)}` : ''}`
+    : '';
+  document.getElementById('share-readonly-url').value = `${baseUrl}?share=${encodeURIComponent(key)}${ghReadQuery}`;
   const editInput = document.getElementById('share-edit-url');
-  if (editInput) {
-    editInput.value = isReadOnlyMode ? '' : `${baseUrl}?edit=${encodeURIComponent(key)}`;
-  }
+  if (editInput) editInput.value = isReadOnlyMode ? '' : `${baseUrl}?edit=${encodeURIComponent(key)}${ghEditQuery}`;
   applyReadOnlyUI();
+  if (document.getElementById('gh-repo-input')) document.getElementById('gh-repo-input').value = ghConfig.repo || '';
+  if (document.getElementById('gh-path-input')) document.getElementById('gh-path-input').value = ghConfig.path || 'arbre-familial.json';
+  if (document.getElementById('gh-token-input')) document.getElementById('gh-token-input').value = ghConfig.token || '';
+  if (document.getElementById('gh-sug-repo-input')) document.getElementById('gh-sug-repo-input').value = ghConfig.sugRepo || '';
+  if (document.getElementById('gh-sug-token-input')) document.getElementById('gh-sug-token-input').value = ghConfig.sugToken || '';
+  updateCloudStatusLabel();
   try {
     const saved = localStorage.getItem('heritree_custom_firebase_cfg');
     if (saved) document.getElementById('firebase-config-input').value = saved;
@@ -1425,10 +1717,7 @@ function refreshSuggestionsBadge() {
   const btn = document.getElementById('btn-suggestions-notif');
   const badge = document.getElementById('suggestions-badge-count');
   if (!btn || !badge) return;
-  if (isReadOnlyMode) {
-    btn.classList.add('hidden');
-    return;
-  }
+  if (isReadOnlyMode) { btn.classList.add('hidden'); return; }
   const count = getAllPendingSuggestions().length;
   badge.textContent = String(count);
   btn.classList.toggle('hidden', count === 0);
@@ -1436,7 +1725,7 @@ function refreshSuggestionsBadge() {
 }
 
 // ============================================================================
-// SUGGESTIONS DE MODIFICATIONS (MODE LECTURE SEULE -> NOTIFICATIONS)
+// SUGGESTIONS DE MODIFICATIONS
 // ============================================================================
 let suggestTargetId = null;
 let suggestDraftPortrait = '';
@@ -1472,7 +1761,6 @@ function openSuggestModal(pid) {
   if (pPrev) pPrev.innerHTML = '';
   if (dPrev) dPrev.innerHTML = '';
 
-  // Unions existantes à corriger en supposition
   const spouses = getSpousesOf(targetId);
   const uSec = document.getElementById('sug-unions-section');
   const uList = document.getElementById('sug-unions-list');
@@ -1519,12 +1807,7 @@ function openSuggestModal(pid) {
 }
 
 function addSuggestDraftEvent(type = 'move') {
-  suggestDraftEvents.push({
-    type,
-    label: type === 'job' ? 'Changement de profession' : 'Déménagement',
-    date: '',
-    place: ''
-  });
+  suggestDraftEvents.push({ type, label: type === 'job' ? 'Changement de profession' : 'Déménagement', date: '', place: '' });
   renderSuggestDraftEvents();
 }
 
@@ -1532,12 +1815,12 @@ function renderSuggestDraftEvents() {
   const el = document.getElementById('sug-events-list');
   if (!el) return;
   if (!suggestDraftEvents.length) {
-    el.innerHTML = `<div class="text-[10.5px] text-indigo-800/70">Cliquez sur « + Déménagement » ou « + Métier / Étape » pour suggérer un événement sur sa frise.</div>`;
+    el.innerHTML = `<div class="text-[10.5px] text-indigo-800/70">Cliquez sur « + Déménagement » ou « + Métier / Étape » pour suggérer un événement.</div>`;
     return;
   }
   el.innerHTML = suggestDraftEvents.map((ev, i) => `
     <div class="flex flex-wrap items-center gap-1.5 bg-white p-2 rounded-xl border border-indigo-200">
-      <input type="text" value="${ea(ev.label)}" placeholder="Intitulé (ex: Installation à Lyon)" oninput="suggestDraftEvents[${i}].label=this.value" class="flex-1 min-w-[130px] px-2 py-1 rounded-lg border border-slate-200 font-semibold" />
+      <input type="text" value="${ea(ev.label)}" placeholder="Intitulé" oninput="suggestDraftEvents[${i}].label=this.value" class="flex-1 min-w-[130px] px-2 py-1 rounded-lg border border-slate-200 font-semibold" />
       <input type="text" value="${ea(ev.date)}" placeholder="Date / Année" oninput="suggestDraftEvents[${i}].date=this.value" class="w-24 px-2 py-1 rounded-lg border border-slate-200" />
       <input type="text" value="${ea(ev.place)}" placeholder="Lieu" oninput="suggestDraftEvents[${i}].place=this.value" class="w-32 px-2 py-1 rounded-lg border border-slate-200" />
       <button type="button" onclick="suggestDraftEvents.splice(${i},1);renderSuggestDraftEvents()" class="px-2 py-1 rounded-lg bg-rose-100 text-rose-700 font-bold">✕</button>
@@ -1549,29 +1832,16 @@ function addSuggestDraftRelative(relation) {
   const p = IND()[suggestTargetId];
   const defaultSurname = (relation === 'sibling' || relation === 'child' || relation === 'father') ? (p?.surname || '') : '';
   const defaultSex = relation === 'father' ? 'M' : (relation === 'mother' ? 'F' : 'U');
-  suggestDraftRelatives.push({
-    relation,
-    given: '',
-    surname: defaultSurname,
-    sex: defaultSex,
-    birthDate: '',
-    birthPlace: ''
-  });
+  suggestDraftRelatives.push({ relation, given: '', surname: defaultSurname, sex: defaultSex, birthDate: '', birthPlace: '' });
   renderSuggestDraftRelatives();
 }
 
 function renderSuggestDraftRelatives() {
   const el = document.getElementById('sug-relatives-list');
   if (!el) return;
-  const labels = {
-    sibling: 'Frère / Sœur',
-    child: 'Enfant',
-    spouse: 'Conjoint(e)',
-    father: 'Père',
-    mother: 'Mère'
-  };
+  const labels = { sibling: 'Frère / Sœur', child: 'Enfant', spouse: 'Conjoint(e)', father: 'Père', mother: 'Mère' };
   if (!suggestDraftRelatives.length) {
-    el.innerHTML = `<div class="text-[10.5px] text-emerald-800/70">Utilisez les boutons ci-dessus pour proposer l'ajout d'un frère, d'une sœur, d'un enfant, d'un conjoint ou d'un parent.</div>`;
+    el.innerHTML = `<div class="text-[10.5px] text-emerald-800/70">Proposez un frère, une sœur, un enfant, un conjoint ou un parent.</div>`;
     return;
   }
   el.innerHTML = suggestDraftRelatives.map((rel, i) => `
@@ -1623,9 +1893,7 @@ async function handleSuggestPortraitUpload(event) {
   if (!file) return;
   suggestDraftPortrait = await compressImageDataUrl(file, 260, 0.82);
   const pPrev = document.getElementById('sug-portrait-preview');
-  if (pPrev) {
-    pPrev.innerHTML = `<div class="flex items-center gap-2 mt-1"><img src="${ea(suggestDraftPortrait)}" class="w-10 h-10 rounded-full object-cover border border-amber-300" /><span>✓ Photo prête à envoyer</span></div>`;
-  }
+  if (pPrev) pPrev.innerHTML = `<div class="flex items-center gap-2 mt-1"><img src="${ea(suggestDraftPortrait)}" class="w-10 h-10 rounded-full object-cover border border-amber-300" /><span>✓ Photo prête</span></div>`;
 }
 
 async function handleSuggestDocsUpload(event) {
@@ -1635,37 +1903,15 @@ async function handleSuggestDocsUpload(event) {
     const meta = parseProofMetadataFromFilename(file.name);
     const isVideo = file.type.startsWith('video/');
     if (isVideo) {
-      const dataUrl = await new Promise(res => {
-        const r = new FileReader();
-        r.onload = ev => res(ev.target.result);
-        r.readAsDataURL(file);
-      });
-      suggestDraftDocs.push({
-        id: 'DOC_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
-        title: meta.title,
-        category: 'Vidéo d’archive',
-        date: meta.date,
-        note: '',
-        mediaType: 'video',
-        dataUrl
-      });
+      const dataUrl = await new Promise(res => { const r = new FileReader(); r.onload = ev => res(ev.target.result); r.readAsDataURL(file); });
+      suggestDraftDocs.push({ id: 'DOC_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6), title: meta.title, category: 'Vidéo d’archive', date: meta.date, note: '', mediaType: 'video', dataUrl });
     } else {
       const dataUrl = await compressImageDataUrl(file, 900, 0.78);
-      suggestDraftDocs.push({
-        id: 'DOC_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
-        title: meta.title,
-        category: meta.category,
-        date: meta.date,
-        note: '',
-        mediaType: 'image',
-        dataUrl
-      });
+      suggestDraftDocs.push({ id: 'DOC_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6), title: meta.title, category: meta.category, date: meta.date, note: '', mediaType: 'image', dataUrl });
     }
   }
   const dPrev = document.getElementById('sug-docs-preview');
-  if (dPrev) {
-    dPrev.textContent = `✓ ${suggestDraftDocs.length} pièce(s) justificative(s) prête(s)`;
-  }
+  if (dPrev) dPrev.textContent = `✓ ${suggestDraftDocs.length} pièce(s) prête(s)`;
 }
 
 async function submitModificationSuggestions() {
@@ -1689,105 +1935,40 @@ async function submitModificationSuggestions() {
   ];
 
   const diffs = candidates.filter(c => c.oldVal !== c.newVal);
-
-  // Vérification des modifications sur les unions existantes
-  document.querySelectorAll('#sug-unions-list [data-sug-fam]').forEach(row => {
-    const famId = row.getAttribute('data-sug-fam');
-    const fam = FAM()[famId];
-    if (!fam) return;
-    const spId = fam.husb === p.id ? fam.wife : fam.husb;
-    const spName = fullName(IND()[spId]);
-    const nType = row.querySelector('.sug-u-type')?.value || 'marriage';
-    const nMDate = row.querySelector('.sug-u-mdate')?.value.trim() || '';
-    const nMPlace = row.querySelector('.sug-u-mplace')?.value.trim() || '';
-    const nDDate = row.querySelector('.sug-u-ddate')?.value.trim() || '';
-    const nDPlace = row.querySelector('.sug-u-dplace')?.value.trim() || '';
-
-    if ((fam.unionType || 'marriage') !== nType) {
-      diffs.push({ field: 'union', famId, unionPath: 'unionType', label: `Type d'union (${spName})`, oldVal: fam.unionType || 'marriage', newVal: nType });
-    }
-    if ((fam.marr?.date || '') !== nMDate) {
-      diffs.push({ field: 'union', famId, unionPath: 'marr.date', label: `Date d'union (${spName})`, oldVal: fam.marr?.date || '', newVal: nMDate });
-    }
-    if ((fam.marr?.place || '') !== nMPlace) {
-      diffs.push({ field: 'union', famId, unionPath: 'marr.place', label: `Lieu d'union (${spName})`, oldVal: fam.marr?.place || '', newVal: nMPlace });
-    }
-    if ((fam.div?.date || '') !== nDDate) {
-      diffs.push({ field: 'union', famId, unionPath: 'div.date', label: `Date de séparation (${spName})`, oldVal: fam.div?.date || '', newVal: nDDate });
-    }
-    if ((fam.div?.place || '') !== nDPlace) {
-      diffs.push({ field: 'union', famId, unionPath: 'div.place', label: `Lieu de séparation (${spName})`, oldVal: fam.div?.place || '', newVal: nDPlace });
-    }
-  });
-
-  // Nouveaux événements de vie (déménagement, métier, étape)
-  suggestDraftEvents.forEach(ev => {
-    if (!ev.label.trim() && !ev.date.trim() && !ev.place.trim()) return;
-    const desc = [ev.label.trim(), ev.date.trim(), ev.place.trim()].filter(Boolean).join(' • ');
-    diffs.push({
-      field: 'event',
-      label: ev.type === 'job' ? 'Nouveau métier / étape' : 'Nouveau déménagement',
-      oldVal: '(Nouvel événement sur la frise)',
-      newVal: desc,
-      eventPayload: {
-        type: ev.type,
-        label: ev.label.trim() || (ev.type === 'job' ? 'Profession' : 'Déménagement'),
-        date: ev.date.trim(),
-        place: ev.place.trim()
-      }
-    });
-  });
-
-  // Nouveaux proches proposés (frère, sœur, enfant, conjoint, parent)
-  const relLabels = { sibling: 'Frère / Sœur', child: 'Enfant', spouse: 'Conjoint(e)', father: 'Père', mother: 'Mère' };
-  suggestDraftRelatives.forEach(rel => {
-    if (!rel.given.trim() && !rel.surname.trim()) return;
-    const fullRelName = [rel.given.trim(), rel.surname.trim().toUpperCase()].filter(Boolean).join(' ');
-    const details = [fullRelName, rel.birthDate ? `° ${rel.birthDate.trim()}` : '', rel.birthPlace ? `(${rel.birthPlace.trim()})` : ''].filter(Boolean).join(' ');
-    diffs.push({
-      field: 'relative',
-      label: `Ajout d'un proche : ${relLabels[rel.relation] || 'Membre'}`,
-      oldVal: '(Non présent dans l’arbre)',
-      newVal: details,
-      relativePayload: {
-        relation: rel.relation,
-        given: rel.given.trim() || 'Prénom',
-        surname: rel.surname.trim(),
-        sex: rel.sex || 'U',
-        birthDate: rel.birthDate.trim(),
-        birthPlace: rel.birthPlace.trim()
-      }
-    });
-  });
-
   if (suggestDraftPortrait) {
-    diffs.push({
-      field: 'photo',
-      label: 'Photo portrait',
-      oldVal: p.photo ? '(Photo existante)' : '(Aucune photo)',
-      newVal: 'Nouvelle photo portrait proposée',
-      mediaDataUrl: suggestDraftPortrait
-    });
+    diffs.push({ field: 'photo', label: 'Photo portrait', oldVal: '(Actuelle)', newVal: 'Nouvelle photo proposée', mediaDataUrl: suggestDraftPortrait });
   }
   suggestDraftDocs.forEach(docItem => {
+    diffs.push({ field: 'document', label: `Pièce : ${docItem.title}`, oldVal: '(Nouvelle)', newVal: docItem.title, mediaDataUrl: docItem.dataUrl, docPayload: docItem });
+  });
+  suggestDraftEvents.filter(ev => ev.label || ev.date || ev.place).forEach(ev => {
     diffs.push({
-      field: 'document',
-      label: `Pièce justificative : ${docItem.title}`,
-      oldVal: '(Nouvelle pièce)',
-      newVal: `${docItem.title} (${docItem.category})`,
-      mediaDataUrl: docItem.dataUrl,
-      docPayload: docItem
+      field: 'event',
+      label: `Étape : ${ev.label || 'Événement'}`,
+      oldVal: '(Nouvelle)',
+      newVal: [ev.label, ev.date, ev.place].filter(Boolean).join(' • '),
+      eventPayload: ev
+    });
+  });
+  suggestDraftRelatives.filter(rel => (rel.given || '').trim() || (rel.surname || '').trim()).forEach(rel => {
+    const relLabels = { sibling: 'Frère/Sœur', child: 'Enfant', spouse: 'Conjoint(e)', father: 'Père', mother: 'Mère' };
+    diffs.push({
+      field: 'relative',
+      label: `Proche (+ ${relLabels[rel.relation] || 'Proche'})`,
+      oldVal: '(Absent)',
+      newVal: `${rel.given || ''} ${(rel.surname || '').toUpperCase()}`.trim(),
+      relPayload: rel
     });
   });
 
   if (!diffs.length) {
-    showToast('Aucune modification, événement, proche ou photo ajouté.');
+    showToast('Aucune modification ajoutée.');
     return;
   }
 
   const key = ensureSyncId();
   if (!Array.isArray(treeData.pendingSuggestions)) treeData.pendingSuggestions = [];
-
+  const createdItems = [];
   for (const d of diffs) {
     const item = {
       id: 'SUG_' + Date.now() + '_' + Math.random().toString(36).slice(2, 7),
@@ -1796,26 +1977,28 @@ async function submitModificationSuggestions() {
       author,
       comment,
       field: d.field,
-      famId: d.famId || '',
-      unionPath: d.unionPath || '',
       label: d.label,
       oldVal: d.oldVal,
       newVal: d.newVal,
       mediaDataUrl: d.mediaDataUrl || '',
       docPayload: d.docPayload || null,
       eventPayload: d.eventPayload || null,
-      relativePayload: d.relativePayload || null,
+      relPayload: d.relPayload || null,
       createdAt: Date.now()
     };
     treeData.pendingSuggestions.push(item);
-    if (window.HeriTreeCloud?.enabled) {
-      await window.HeriTreeCloud.addSuggestion(key, item);
-    }
+    createdItems.push(item);
+    if (window.HeriTreeCloud?.enabled) await window.HeriTreeCloud.addSuggestion(key, item);
   }
-
   try { localStorage.setItem(STORAGE_KEY, JSON.stringify(treeData)); } catch (e) {}
+  if (ghConfig.sugRepo && ghConfig.sugToken) {
+    const sent = await pushSuggestionToGitHubBox(createdItems);
+    if (!sent) showToast('Enregistré localement (vérifiez le jeton suggestions).');
+  } else if (ghConfig.repo && ghConfig.token) {
+    await pushToGitHubFile(`Suggestion de ${author} sur ${fullName(p)}`);
+  }
   closeSuggestModal();
-  showToast(`${diffs.length} supposition(s) envoyée(s) pour validation !`);
+  showToast(`${diffs.length} supposition(s) envoyée(s) !`);
 }
 
 function openSuggestionsReviewModal() {
@@ -1848,80 +2031,50 @@ function renderSuggestionsReviewList() {
           <button onclick="rejectSuggestion('${ea(s.id)}')" class="px-2.5 py-1 rounded-xl bg-rose-100 hover:bg-rose-200 text-rose-700 font-bold text-[11px]">❌ Refuser</button>
         </div>
       </div>
-      ${s.mediaDataUrl ? `
-        <div class="flex items-center gap-3 p-2 rounded-xl bg-white border border-emerald-200">
-          <img src="${ea(s.mediaDataUrl)}" onclick="openDocPreview('${ea(s.label)}', '${ea(s.mediaDataUrl)}', 'image')" class="w-16 h-16 rounded-xl object-cover cursor-pointer border border-slate-200" />
-          <div class="text-[11px]">
-            <div class="font-bold text-emerald-900">${escapeHtml(s.newVal)}</div>
-            <button type="button" onclick="openDocPreview('${ea(s.label)}', '${ea(s.mediaDataUrl)}', 'image')" class="text-orange-600 font-semibold hover:underline mt-0.5">🔍 Agrandir la photo</button>
-          </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-[11px]">
+        <div class="p-2 rounded-xl bg-white border border-slate-200">
+          <span class="block text-[9.5px] font-bold uppercase text-slate-400">Valeur actuelle</span>
+          <span class="text-slate-600 line-through">${escapeHtml(s.oldVal || '(Vide)')}</span>
         </div>
-      ` : `
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-[11px]">
-          <div class="p-2 rounded-xl bg-white border border-slate-200">
-            <span class="block text-[9.5px] font-bold uppercase text-slate-400">Valeur actuelle</span>
-            <span class="text-slate-600 line-through">${escapeHtml(s.oldVal || '(Vide)')}</span>
-          </div>
-          <div class="p-2 rounded-xl bg-emerald-50/80 border border-emerald-200">
-            <span class="block text-[9.5px] font-bold uppercase text-emerald-700">Modification proposée</span>
-            <span class="font-bold text-emerald-950">${escapeHtml(s.newVal || '(Vide)')}</span>
-          </div>
+        <div class="p-2 rounded-xl bg-emerald-50/80 border border-emerald-200">
+          <span class="block text-[9.5px] font-bold uppercase text-emerald-700">Modification proposée</span>
+          <span class="font-bold text-emerald-950">${escapeHtml(s.newVal || '(Vide)')}</span>
         </div>
-      `}
-      ${s.comment ? `<div class="text-[11px] text-slate-600 italic">💬 « ${escapeHtml(s.comment)} »</div>` : ''}
+      </div>
     </div>
   `).join('');
 }
 
 async function acceptSuggestion(sugId) {
-  const list = getAllPendingSuggestions();
-  const s = list.find(x => x.id === sugId);
+  const s = getAllPendingSuggestions().find(x => x.id === sugId);
   if (!s) return;
   const p = IND()[s.personId];
   if (p) {
-    if (s.field === 'photo' && s.mediaDataUrl) {
-      p.photo = s.mediaDataUrl;
-      renderTree();
-    } else if (s.field === 'document' && s.docPayload) {
-      if (!Array.isArray(p.documents)) p.documents = [];
-      p.documents.push(s.docPayload);
-    } else if (s.field === 'event' && s.eventPayload) {
-      if (!Array.isArray(p.events)) p.events = [];
-      p.events.push(s.eventPayload);
-    } else if (s.field === 'union' && s.famId && s.unionPath) {
-      updateUnionField(s.famId, s.unionPath, s.newVal);
-    } else if (s.field === 'relative' && s.relativePayload) {
-      const rp = s.relativePayload;
-      const beforeIds = new Set(Object.keys(IND()));
-      quickAddRelative(p.id, rp.relation);
-      const createdId = Object.keys(IND()).find(id => !beforeIds.has(id));
-      if (createdId && IND()[createdId]) {
-        const np = IND()[createdId];
-        np.given = rp.given || np.given;
-        np.surname = rp.surname || np.surname;
-        if (rp.sex && rp.sex !== 'U') np.sex = rp.sex;
-        if (rp.birthDate) np.birt.date = rp.birthDate;
-        if (rp.birthPlace) np.birt.place = rp.birthPlace;
-        rebuildLinks();
-        renderTree({ force: true });
+    if (s.field === 'photo' && s.mediaDataUrl) p.photo = s.mediaDataUrl;
+    else if (s.field === 'document' && s.docPayload) { if (!Array.isArray(p.documents)) p.documents = []; p.documents.push(s.docPayload); }
+    else if (s.field === 'event' && s.eventPayload) { if (!Array.isArray(p.events)) p.events = []; p.events.push(s.eventPayload); }
+    else if (s.field === 'relative' && s.relPayload) {
+      const r = s.relPayload;
+      quickAddRelative(p.id, r.relation);
+      const created = IND()[selectedPersonId];
+      if (created) {
+        created.given = r.given || created.given;
+        created.surname = r.surname || created.surname;
+        if (r.sex) created.sex = r.sex;
+        if (r.birthDate) created.birt.date = r.birthDate;
+        if (r.birthPlace) created.birt.place = r.birthPlace;
       }
-    } else if (s.field.includes('.')) {
-      const [obj, key] = s.field.split('.');
-      if (!p[obj]) p[obj] = {};
-      p[obj][key] = s.newVal;
-      if (obj === 'deat' && s.newVal) p.deat.status = true;
-    } else {
-      p[s.field] = s.newVal;
     }
+    else if (s.field.includes('.')) { const [obj, k] = s.field.split('.'); if (!p[obj]) p[obj] = {}; p[obj][k] = s.newVal; }
+    else p[s.field] = s.newVal;
     patchPersonDom(p.id);
-    if (selectedPersonId === p.id) selectPerson(p.id);
-    if (fichePersonId === p.id && !document.getElementById('fiche-modal').classList.contains('hidden')) renderFicheBody();
+    renderTree({ force: true });
   }
   await removeSuggestionEverywhere(sugId);
   saveTreeToStorage();
   renderSuggestionsReviewList();
   refreshSuggestionsBadge();
-  showToast('Supposition acceptée et appliquée !');
+  showToast('Supposition appliquée !');
 }
 
 async function rejectSuggestion(sugId) {
@@ -1933,14 +2086,10 @@ async function rejectSuggestion(sugId) {
 }
 
 async function removeSuggestionEverywhere(sugId) {
-  if (Array.isArray(treeData.pendingSuggestions)) {
-    treeData.pendingSuggestions = treeData.pendingSuggestions.filter(x => x.id !== sugId);
-  }
+  if (Array.isArray(treeData.pendingSuggestions)) treeData.pendingSuggestions = treeData.pendingSuggestions.filter(x => x.id !== sugId);
   remoteSuggestions = remoteSuggestions.filter(x => x.id !== sugId);
-  const key = ensureSyncId();
-  if (window.HeriTreeCloud?.enabled) {
-    await window.HeriTreeCloud.removeSuggestion(key, sugId);
-  }
+  if (window.HeriTreeCloud?.enabled) await window.HeriTreeCloud.removeSuggestion(ensureSyncId(), sugId);
+  if (ghConfig.sugRepo) await removeSuggestionFromGitHubBox(sugId);
 }
 
 // ============================================================================
@@ -1970,39 +2119,19 @@ function parseGedcom(text) {
     const val = (m[4] || '').trim();
 
     if (level === 0) {
-      curIndi = null;
-      curFam = null;
-      curObje = null;
-      curTag = '';
-      inlineObje = null;
-      curLifeEvent = null;
+      curIndi = null; curFam = null; curObje = null; curTag = ''; inlineObje = null; curLifeEvent = null;
       if (tag === 'INDI' && pointer) {
         curIndi = {
-          id: pointer,
-          given: '',
-          surname: '',
-          sex: 'U',
+          id: pointer, given: '', surname: '', sex: 'U',
           birt: { date: '', place: '' },
           deat: { status: false, date: '', place: '', cause: '' },
-          occu: '',
-          note: '',
-          photo: '',
-          mediaRefs: [],
-          documents: [],
-          events: [],
-          famc: '',
-          fams: []
+          occu: '', note: '', photo: '', mediaRefs: [], documents: [], events: [], famc: '', fams: []
         };
         individuals[pointer] = curIndi;
       } else if (tag === 'FAM' && pointer) {
         curFam = {
-          id: pointer,
-          husb: '',
-          wife: '',
-          children: [],
-          unionType: 'marriage',
-          marr: { date: '', place: '' },
-          div: { date: '', place: '' }
+          id: pointer, husb: '', wife: '', children: [],
+          unionType: 'marriage', marr: { date: '', place: '' }, div: { date: '', place: '' }
         };
         families[pointer] = curFam;
       } else if (tag === 'OBJE' && pointer) {
@@ -2023,17 +2152,11 @@ function parseGedcom(text) {
 
     if (curIndi) {
       if (level === 1) {
-        curTag = tag;
-        inlineObje = null;
-        curLifeEvent = null;
+        curTag = tag; inlineObje = null; curLifeEvent = null;
         if (tag === 'NAME') {
           const nm = val.match(/^(.*?)\s*\/([^/]*)\//);
-          if (nm) {
-            curIndi.given = nm[1].trim();
-            curIndi.surname = nm[2].trim();
-          } else {
-            curIndi.given = val;
-          }
+          if (nm) { curIndi.given = nm[1].trim(); curIndi.surname = nm[2].trim(); }
+          else { curIndi.given = val; }
         } else if (tag === 'SEX') {
           curIndi.sex = ['M', 'F'].includes(val.toUpperCase()) ? val.toUpperCase() : 'U';
         } else if (tag === 'OCCU') {
@@ -2056,12 +2179,8 @@ function parseGedcom(text) {
         } else if (tag === 'DEAT') {
           curIndi.deat.status = true;
         } else if (tag === 'OBJE') {
-          if (val.startsWith('@')) {
-            curIndi.mediaRefs.push(val.replace(/@/g, ''));
-          } else {
-            inlineObje = { file: '', title: '', form: '', note: '' };
-            curIndi.mediaRefs.push(inlineObje);
-          }
+          if (val.startsWith('@')) curIndi.mediaRefs.push(val.replace(/@/g, ''));
+          else { inlineObje = { file: '', title: '', form: '', note: '' }; curIndi.mediaRefs.push(inlineObje); }
         }
       } else if (level >= 2) {
         if (curTag === 'BIRT') {
@@ -2116,7 +2235,6 @@ function parseGedcom(text) {
     }
   }
 
-  // Résolution des médias GEDCOM (OBJE) et nettoyage des événements redondants sans date ni lieu
   Object.values(individuals).forEach(indi => {
     indi.events = (indi.events || []).filter(ev => !(ev.type === 'job' && ev.label === indi.occu && !ev.date && !ev.place));
     (indi.mediaRefs || []).forEach((ref, idx) => {
@@ -2137,7 +2255,7 @@ function parseGedcom(text) {
         title: mObj.title || meta.title,
         category: isVideo ? 'Vidéo d’archive' : meta.category,
         date: meta.date,
-        note: mObj.note || (isWebOrData ? '' : `Fichier référencé dans le GEDCOM : ${fileStr} (cliquez sur « Rattacher le fichier » pour charger l’image ou la vidéo depuis votre appareil).`),
+        note: mObj.note || (isWebOrData ? '' : `Fichier référencé : ${fileStr}`),
         mediaType: isVideo ? 'video' : 'image',
         dataUrl: isWebOrData ? fileStr : ''
       });
@@ -2148,6 +2266,7 @@ function parseGedcom(text) {
   const allIds = Object.keys(individuals);
   return {
     rootId: individuals['I1'] ? 'I1' : (allIds[0] || ''),
+    ownerRootId: individuals['I1'] ? 'I1' : (allIds[0] || ''),
     radialRootId: individuals['I1'] ? 'I1' : (allIds[0] || ''),
     manualSiblingOrder: {},
     manualCoupleOrder: {},
@@ -2168,14 +2287,7 @@ function pushChunkedGedcomTag(out, level, tag, value) {
 }
 
 function generateGedcom() {
-  const out = [
-    '0 HEAD',
-    '1 SOUR HériTree',
-    '1 GEDC',
-    '2 VERS 5.5.1',
-    '1 CHAR UTF-8'
-  ];
-
+  const out = ['0 HEAD', '1 SOUR HériTree', '1 GEDC', '2 VERS 5.5.1', '1 CHAR UTF-8'];
   Object.values(IND()).forEach(p => {
     out.push(`0 @${p.id}@ INDI`);
     out.push(`1 NAME ${p.given || ''} /${p.surname || ''}/`);
@@ -2192,43 +2304,27 @@ function generateGedcom() {
       if (p.deat.cause) out.push(`2 CAUS ${p.deat.cause}`);
     }
     if (p.occu) out.push(`1 OCCU ${p.occu}`);
-
-    // Export complet de tous les événements du parcours de vie (déménagements, métiers datés, étapes)
     (p.events || []).forEach(ev => {
       if (!ev.label && !ev.date && !ev.place) return;
-      if (ev.type === 'move') {
-        out.push(`1 RESI ${ev.label || 'Déménagement'}`);
-      } else if (ev.type === 'job') {
-        out.push(`1 OCCU ${ev.label || 'Profession'}`);
-      } else {
-        out.push(`1 EVEN ${ev.label || 'Étape marquante'}`);
-      }
+      out.push(`1 ${ev.type === 'move' ? 'RESI' : (ev.type === 'job' ? 'OCCU' : 'EVEN')} ${ev.label || 'Étape'}`);
       if (ev.label) out.push(`2 TYPE ${ev.label}`);
       if (ev.date) out.push(`2 DATE ${ev.date}`);
       if (ev.place) out.push(`2 PLAC ${ev.place}`);
     });
-
-    // Export de la photo portrait (OBJE)
     if (p.photo) {
       out.push('1 OBJE');
       pushChunkedGedcomTag(out, 2, 'FILE', p.photo);
-      out.push('2 FORM jpg');
-      out.push('2 TITL Portrait principal');
+      out.push('2 FORM jpg', '2 TITL Portrait principal');
     }
-
-    // Export de toutes les pièces justificatives, photos et vidéos (OBJE)
     (p.documents || []).forEach(docItem => {
       out.push('1 OBJE');
-      if (docItem.dataUrl) {
-        pushChunkedGedcomTag(out, 2, 'FILE', docItem.dataUrl);
-      }
+      if (docItem.dataUrl) pushChunkedGedcomTag(out, 2, 'FILE', docItem.dataUrl);
       const isVid = docItem.mediaType === 'video' || String(docItem.dataUrl || '').startsWith('data:video/');
       out.push(`2 FORM ${isVid ? 'mp4' : 'jpg'}`);
       const fullTitle = [docItem.title, docItem.category, docItem.date].filter(Boolean).join(' - ');
       if (fullTitle) out.push(`2 TITL ${fullTitle}`);
       if (docItem.note) out.push(`2 NOTE ${docItem.note.replace(/\n/g, ' ')}`);
     });
-
     if (p.famc) out.push(`1 FAMC @${p.famc}@`);
     (p.fams || []).forEach(fid => out.push(`1 FAMS @${fid}@`));
     if (p.note) {
@@ -2256,7 +2352,6 @@ function generateGedcom() {
       if (f.div.place) out.push(`2 PLAC ${f.div.place}`);
     }
   });
-
   out.push('0 TRLR');
   return out.join('\n');
 }
@@ -2273,12 +2368,8 @@ function normalizeTree() {
     let rawSurname = String(p.surname || '').replace(/\//g, ' ').replace(/\s+/g, ' ').trim();
     if (!rawSurname && p.name) {
       const nm = String(p.name).match(/^(.*?)\s*\/([^/]*)\//);
-      if (nm) {
-        rawGiven = rawGiven || nm[1].trim();
-        rawSurname = nm[2].trim();
-      } else if (!rawGiven) {
-        rawGiven = String(p.name).replace(/\//g, ' ').trim();
-      }
+      if (nm) { rawGiven = rawGiven || nm[1].trim(); rawSurname = nm[2].trim(); }
+      else if (!rawGiven) { rawGiven = String(p.name).replace(/\//g, ' ').trim(); }
     }
     p.given = rawGiven;
     p.surname = rawSurname;
@@ -2298,15 +2389,9 @@ function normalizeTree() {
   });
 
   const ids = Object.keys(treeData.individuals);
-  if (!treeData.rootId || !treeData.individuals[treeData.rootId]) {
-    treeData.rootId = ids[0] || '';
-  }
-  if (!treeData.ownerRootId || !treeData.individuals[treeData.ownerRootId]) {
-    treeData.ownerRootId = treeData.rootId;
-  }
-  if (!treeData.radialRootId || !treeData.individuals[treeData.radialRootId]) {
-    treeData.radialRootId = treeData.rootId;
-  }
+  if (!treeData.rootId || !treeData.individuals[treeData.rootId]) treeData.rootId = ids[0] || '';
+  if (!treeData.ownerRootId || !treeData.individuals[treeData.ownerRootId]) treeData.ownerRootId = treeData.rootId;
+  if (!treeData.radialRootId || !treeData.individuals[treeData.radialRootId]) treeData.radialRootId = treeData.rootId;
 }
 
 function rebuildLinks() {
@@ -2327,9 +2412,7 @@ function rebuildLinks() {
 
     if (f.husb && !inds[f.husb].fams.includes(f.id)) inds[f.husb].fams.push(f.id);
     if (f.wife && !inds[f.wife].fams.includes(f.id)) inds[f.wife].fams.push(f.id);
-    f.children.forEach(cid => {
-      inds[cid].famc = f.id;
-    });
+    f.children.forEach(cid => { inds[cid].famc = f.id; });
   });
 }
 
@@ -2463,34 +2546,14 @@ function computeRelationshipToRoot(targetId) {
     }
     if (up === 1 && down === 2) return isF ? 'nièce' : 'neveu';
     if (up === 1 && down === 3) return isF ? 'petite-nièce' : 'petit-neveu';
-    if (up === 1 && down >= 4) {
-      const prefix = 'arrière-'.repeat(down - 3);
-      return isF ? `${prefix}petite-nièce` : `${prefix}petit-neveu`;
-    }
     if (up === 2 && down === 2) return isF ? 'cousine germaine' : 'cousin germain';
     if (up === 3 && down === 3) return isF ? 'cousine issue de germains' : 'cousin issu de germains';
-    if (up === down && up >= 4) {
-      return isF ? `cousine au ${up - 1}e degré` : `cousin au ${up - 1}e degré`;
-    }
-    if (up > down && down >= 2) {
-      const rem = up - down;
-      const base = down === 2 ? (isF ? 'cousine germaine' : 'cousin germain') : (isF ? `cousine au ${down - 1}e degré` : `cousin au ${down - 1}e degré`);
-      const anc = rem === 1 ? 'du parent' : (rem === 2 ? 'du grand-parent' : `de l’arrière-grand-parent`);
-      return `${base} ${anc}`;
-    }
-    if (down > up && up >= 2) {
-      const rem = down - up;
-      const baseCousin = up === 2 ? 'cousin germain' : `cousin au ${up - 1}e degré`;
-      const desc = rem === 1 ? (isF ? 'fille du' : 'fils du') : (isF ? 'petite-fille du' : 'petit-fils du');
-      return `${desc} ${baseCousin}`;
-    }
+    if (up === down && up >= 4) return isF ? `cousine au ${up - 1}e degré` : `cousin au ${up - 1}e degré`;
     return null;
   }
 
   function describeExactPath(path) {
     if (!path.length) return 'Vous';
-
-    // Découpe le chemin en segments consanguins (P* C*) séparés par des alliances (S)
     const segments = [];
     let i = 0;
     while (i < path.length) {
@@ -2499,8 +2562,7 @@ function computeRelationshipToRoot(targetId) {
         segments.push({ kind: 'S', toId: cur.toId });
         i++;
       } else {
-        let up = 0;
-        let down = 0;
+        let up = 0, down = 0;
         while (i < path.length && path[i].type === 'P') { up++; i++; }
         while (i < path.length && path[i].type === 'C') { down++; i++; }
         const lastStep = path[i - 1];
@@ -2508,7 +2570,6 @@ function computeRelationshipToRoot(targetId) {
       }
     }
 
-    // Cas directs optimisés en français courant
     if (segments.length === 1 && segments[0].kind === 'B') {
       const direct = compressBloodChunk(segments[0].up, segments[0].down, IND()[targetId]?.sex);
       if (direct) return direct.charAt(0).toUpperCase() + direct.slice(1);
@@ -2527,7 +2588,6 @@ function computeRelationshipToRoot(targetId) {
       if (segments[0].up === 1 && segments[0].down === 1) return isF ? 'Belle-sœur' : 'Beau-frère';
     }
 
-    // Construction d'une chaîne précise de proche en proche (ex: "Père de l'oncle du père du cousin germain")
     const parts = [];
     for (let s = 0; s < segments.length; s++) {
       const seg = segments[s];
@@ -2537,17 +2597,14 @@ function computeRelationshipToRoot(targetId) {
         parts.push(sex === 'F' ? 'conjointe' : (sex === 'M' ? 'conjoint' : 'conjoint(e)'));
       } else {
         const chunkLabel = compressBloodChunk(seg.up, seg.down, sex);
-        if (chunkLabel) {
-          parts.push(chunkLabel);
-        } else {
-          // Décomposition pas à pas si un segment complexe comporte plusieurs changements
+        if (chunkLabel) parts.push(chunkLabel);
+        else {
           for (let u = 0; u < seg.up; u++) parts.push('parent');
           for (let d = 0; d < seg.down; d++) parts.push(d === seg.down - 1 ? singleStepFrench('C', sex) : 'enfant');
         }
       }
     }
 
-    // Assemblage du plus éloigné vers "vous" (ex: [père, oncle, cousin] -> "Cousin de l'oncle du père")
     let phrase = parts[parts.length - 1];
     for (let k = parts.length - 2; k >= 0; k--) {
       const prev = parts[k];
@@ -2556,7 +2613,6 @@ function computeRelationshipToRoot(targetId) {
       const article = startsWithVowel ? 'de l’' : (isFem ? 'de la ' : 'du ');
       phrase += ` ${article}${prev}`;
     }
-
     return phrase.charAt(0).toUpperCase() + phrase.slice(1);
   }
 
@@ -2567,7 +2623,6 @@ function computeRelationshipToRoot(targetId) {
       relCache.set(targetId, label);
       return label;
     }
-
     const p = IND()[cur.id];
     if (!p) continue;
     const { father, mother } = getParentsOf(cur.id);
@@ -2593,7 +2648,6 @@ function computeRelationshipToRoot(targetId) {
       });
     });
   }
-
   relCache.set(targetId, 'Branche non reliée');
   return 'Branche non reliée';
 }
@@ -2620,131 +2674,55 @@ function quickAddRelative(baseId, relation) {
     let famId = base.famc;
     if (!famId || !FAM()[famId]) {
       famId = nextFamId();
-      FAM()[famId] = {
-        id: famId,
-        husb: '',
-        wife: '',
-        children: [baseId],
-        unionType: 'marriage',
-        marr: { date: '', place: '' },
-        div: { date: '', place: '' }
-      };
+      FAM()[famId] = { id: famId, husb: '', wife: '', children: [baseId], unionType: 'marriage', marr: { date: '', place: '' }, div: { date: '', place: '' } };
       base.famc = famId;
     }
     const fam = FAM()[famId];
-    if (isFather && fam.husb && IND()[fam.husb]) {
-      showToast('Un père est déjà enregistré.');
-      return;
-    }
-    if (!isFather && fam.wife && IND()[fam.wife]) {
-      showToast('Une mère est déjà enregistrée.');
-      return;
-    }
+    if (isFather && fam.husb && IND()[fam.husb]) { showToast('Un père est déjà enregistré.'); return; }
+    if (!isFather && fam.wife && IND()[fam.wife]) { showToast('Une mère est déjà enregistrée.'); return; }
     IND()[newId] = {
-      id: newId,
-      given: isFather ? 'Nouveau père' : 'Nouvelle mère',
-      surname: isFather ? (base.surname || '') : '',
-      sex: isFather ? 'M' : 'F',
-      birt: { date: '', place: '' },
-      deat: { status: false, date: '', place: '', cause: '' },
-      occu: '',
-      note: '',
-      photo: '',
-      documents: [],
-      events: [],
-      famc: '',
-      fams: [famId]
+      id: newId, given: isFather ? 'Nouveau père' : 'Nouvelle mère', surname: isFather ? (base.surname || '') : '',
+      sex: isFather ? 'M' : 'F', birt: { date: '', place: '' }, deat: { status: false, date: '', place: '', cause: '' },
+      occu: '', note: '', photo: '', documents: [], events: [], famc: '', fams: [famId]
     };
-    if (isFather) fam.husb = newId;
-    else fam.wife = newId;
+    if (isFather) fam.husb = newId; else fam.wife = newId;
   } else if (relation === 'spouse') {
     const famId = nextFamId();
     const spSex = base.sex === 'M' ? 'F' : (base.sex === 'F' ? 'M' : 'U');
     IND()[newId] = {
-      id: newId,
-      given: 'Conjoint(e)',
-      surname: '',
-      sex: spSex,
-      birt: { date: '', place: '' },
-      deat: { status: false, date: '', place: '', cause: '' },
-      occu: '',
-      note: '',
-      photo: '',
-      documents: [],
-      events: [],
-      famc: '',
-      fams: [famId]
+      id: newId, given: 'Conjoint(e)', surname: '', sex: spSex,
+      birt: { date: '', place: '' }, deat: { status: false, date: '', place: '', cause: '' },
+      occu: '', note: '', photo: '', documents: [], events: [], famc: '', fams: [famId]
     };
     FAM()[famId] = {
-      id: famId,
-      husb: base.sex === 'F' ? newId : baseId,
-      wife: base.sex === 'F' ? baseId : newId,
-      children: [],
-      unionType: 'marriage',
-      marr: { date: '', place: '' },
-      div: { date: '', place: '' }
+      id: famId, husb: base.sex === 'F' ? newId : baseId, wife: base.sex === 'F' ? baseId : newId,
+      children: [], unionType: 'marriage', marr: { date: '', place: '' }, div: { date: '', place: '' }
     };
   } else if (relation === 'child') {
     let famId = (base.fams || [])[0];
     if (!famId || !FAM()[famId]) {
       famId = nextFamId();
-      FAM()[famId] = {
-        id: famId,
-        husb: base.sex === 'F' ? '' : baseId,
-        wife: base.sex === 'F' ? baseId : '',
-        children: [],
-        unionType: 'marriage',
-        marr: { date: '', place: '' },
-        div: { date: '', place: '' }
-      };
+      FAM()[famId] = { id: famId, husb: base.sex === 'F' ? '' : baseId, wife: base.sex === 'F' ? baseId : '', children: [], unionType: 'marriage', marr: { date: '', place: '' }, div: { date: '', place: '' } };
     }
     const fam = FAM()[famId];
     const fatherSurname = fam.husb && IND()[fam.husb] ? IND()[fam.husb].surname : base.surname;
     IND()[newId] = {
-      id: newId,
-      given: 'Nouvel enfant',
-      surname: fatherSurname || '',
-      sex: 'U',
-      birt: { date: '', place: '' },
-      deat: { status: false, date: '', place: '', cause: '' },
-      occu: '',
-      note: '',
-      photo: '',
-      documents: [],
-      events: [],
-      famc: famId,
-      fams: []
+      id: newId, given: 'Nouvel enfant', surname: fatherSurname || '', sex: 'U',
+      birt: { date: '', place: '' }, deat: { status: false, date: '', place: '', cause: '' },
+      occu: '', note: '', photo: '', documents: [], events: [], famc: famId, fams: []
     };
     fam.children.push(newId);
   } else if (relation === 'sibling') {
     let famId = base.famc;
     if (!famId || !FAM()[famId]) {
       famId = nextFamId();
-      FAM()[famId] = {
-        id: famId,
-        husb: '',
-        wife: '',
-        children: [baseId],
-        unionType: 'marriage',
-        marr: { date: '', place: '' },
-        div: { date: '', place: '' }
-      };
+      FAM()[famId] = { id: famId, husb: '', wife: '', children: [baseId], unionType: 'marriage', marr: { date: '', place: '' }, div: { date: '', place: '' } };
       base.famc = famId;
     }
     IND()[newId] = {
-      id: newId,
-      given: 'Frère / Sœur',
-      surname: base.surname || '',
-      sex: 'U',
-      birt: { date: '', place: '' },
-      deat: { status: false, date: '', place: '', cause: '' },
-      occu: '',
-      note: '',
-      photo: '',
-      documents: [],
-      events: [],
-      famc: famId,
-      fams: []
+      id: newId, given: 'Frère / Sœur', surname: base.surname || '', sex: 'U',
+      birt: { date: '', place: '' }, deat: { status: false, date: '', place: '', cause: '' },
+      occu: '', note: '', photo: '', documents: [], events: [], famc: famId, fams: []
     };
     FAM()[famId].children.push(newId);
   }
@@ -2753,9 +2731,7 @@ function quickAddRelative(baseId, relation) {
   scheduleSaveTree();
   renderTree({ force: true });
   selectPerson(newId);
-  if (fichePersonId && !document.getElementById('fiche-modal').classList.contains('hidden')) {
-    renderFicheBody();
-  }
+  if (fichePersonId && !document.getElementById('fiche-modal').classList.contains('hidden')) renderFicheBody();
   showToast('Nouveau proche ajouté !');
 }
 
@@ -2766,15 +2742,7 @@ function linkExistingParent(childId, role, parentId) {
   if (!famId || !FAM()[famId]) {
     if (!parentId) return;
     famId = nextFamId();
-    FAM()[famId] = {
-      id: famId,
-      husb: '',
-      wife: '',
-      children: [childId],
-      unionType: 'marriage',
-      marr: { date: '', place: '' },
-      div: { date: '', place: '' }
-    };
+    FAM()[famId] = { id: famId, husb: '', wife: '', children: [childId], unionType: 'marriage', marr: { date: '', place: '' }, div: { date: '', place: '' } };
     child.famc = famId;
   }
   if (role === 'father') FAM()[famId].husb = parentId || '';
@@ -2799,16 +2767,9 @@ function unlinkSibling(pid, sibId) {
 
 async function deletePersonById(pid) {
   if (isReadOnlyMode || !pid || !IND()[pid]) return;
-  const total = Object.keys(IND()).length;
-  if (total <= 1) {
-    showToast('Impossible de supprimer la dernière personne de l’arbre.');
-    return;
-  }
+  if (Object.keys(IND()).length <= 1) { showToast('Impossible de supprimer la dernière personne.'); return; }
   const target = IND()[pid];
-  const ok = await askConfirm(
-    `Supprimer ${fullName(target)} ?`,
-    'Cette personne sera retirée de l’arbre et de ses liens familiaux.'
-  );
+  const ok = await askConfirm(`Supprimer ${fullName(target)} ?`, 'Cette personne sera retirée de l’arbre et de ses liens familiaux.');
   if (!ok) return;
 
   Object.values(FAM()).forEach(f => {
@@ -2830,7 +2791,7 @@ async function deletePersonById(pid) {
 }
 
 // ============================================================================
-// MISE À JOUR DOM CIBLÉE & MOTEUR DE RENDU (RÉSEAU & ROUE 360°)
+// MISE À JOUR DOM CIBLÉE & MOTEUR DE RENDU (RÉSEAU, SABLIER, ROUE 360°)
 // ============================================================================
 function updateSelectionHighlight() {
   document.querySelectorAll('[data-node-id]').forEach(el => {
@@ -2870,8 +2831,9 @@ function syncRadialCenterSelect() {
 function setRadialCenter(pid) {
   if (!pid || !IND()[pid]) return;
   treeData.radialRootId = pid;
+  hourglassExpandedBranches.clear();
   scheduleSaveTree();
-  if (viewMode === 'radial') {
+  if (viewMode === 'radial' || viewMode === 'hourglass') {
     renderTree({ force: true });
     fitView();
   }
@@ -2883,6 +2845,8 @@ function renderTree(opts = {}) {
     const totalCount = Object.keys(IND()).length;
     if (viewMode === 'radial') {
       renderRadialWheel();
+    } else if (viewMode === 'hourglass') {
+      renderHourglassGraph();
     } else {
       renderOrganicGraph(opts);
     }
@@ -2895,7 +2859,7 @@ function renderTree(opts = {}) {
 }
 
 // ============================================================================
-// VUE ROUE 360° (DISQUE DÉCOUPÉ, 2 PARENTS DIRECTS, TEXTE RADIAL -90°/+90°)
+// VUE ROUE 360°
 // ============================================================================
 function renderRadialWheel() {
   const svg = document.getElementById('svg-links');
@@ -2908,7 +2872,6 @@ function renderRadialWheel() {
   const centerPerson = IND()[centerId];
   if (!centerPerson) return;
 
-  // Calcul de la profondeur maximale disponible jusqu'à 8 générations
   function maxAncestorDepth(pid, depth = 0) {
     if (!pid || !IND()[pid] || depth >= 8) return depth;
     const { father, mother } = getParentsOf(pid);
@@ -2927,15 +2890,13 @@ function renderRadialWheel() {
   lastRenderedIds.add(centerId);
 
   const svgNS = 'http://www.w3.org/2000/svg';
-
-  function polarToCart(r, deg) {
+  const polarToCart = (r, deg) => {
     const rad = (deg * Math.PI) / 180;
     return { x: r * Math.cos(rad), y: r * Math.sin(rad) };
-  }
+  };
 
   function sectorPath(rIn, rOut, a0, a1) {
-    const sweep = a1 - a0;
-    const largeArc = sweep > 180 ? 1 : 0;
+    const largeArc = (a1 - a0) > 180 ? 1 : 0;
     const p1 = polarToCart(rOut, a0);
     const p2 = polarToCart(rOut, a1);
     const p3 = polarToCart(rIn, a1);
@@ -2946,10 +2907,8 @@ function renderRadialWheel() {
   function fitRadialText(str, maxLengthPx, fontSize) {
     const clean = String(str || '').trim();
     if (!clean) return '';
-    const charW = fontSize * 0.56;
-    const maxChars = Math.max(4, Math.floor(maxLengthPx / charW));
-    if (clean.length <= maxChars) return clean;
-    return clean.slice(0, Math.max(3, maxChars - 1)).trim() + '…';
+    const maxChars = Math.max(4, Math.floor(maxLengthPx / (fontSize * 0.56)));
+    return clean.length <= maxChars ? clean : clean.slice(0, Math.max(3, maxChars - 1)).trim() + '…';
   }
 
   function drawAncestorSector(pid, gen, a0, a1) {
@@ -2973,25 +2932,20 @@ function renderRadialWheel() {
     path.ondblclick = (e) => { e.stopPropagation(); setRadialCenter(pid); };
     svg.appendChild(path);
 
-    // Orientation tangentielle (le long de l'arc du secteur, perpendiculaire au rayon), bornée entre -90° et +90°
     const midA = (a0 + a1) / 2;
     const rMid = (rIn + rOut) / 2;
     const pos = polarToCart(rMid, midA);
 
-    // La tangente au cercle en midA a pour angle (midA + 90°) ; on ramène l'angle dans [-90°, +90°] pour une lecture à l'endroit
     let rot = (((midA + 90) % 360) + 360) % 360;
     if (rot > 90 && rot < 270) rot -= 180;
     else if (rot >= 270) rot -= 360;
 
-    // Calcul de l'espace disponible le long de l'arc (longueur) et dans l'épaisseur de l'anneau (hauteur)
-    const arcRad = ((a1 - a0) * Math.PI) / 180;
-    const arcLen = rMid * arcRad;
+    const arcLen = rMid * (((a1 - a0) * Math.PI) / 180);
     const usableArcLen = Math.max(24, arcLen - 10);
     const fontSize = Math.max(7, Math.min(gen <= 2 ? 12.5 : (gen <= 4 ? 10.5 : 8.5), (ringStep - 12) * 0.42, usableArcLen * 0.24));
 
     const firstGiven = (p.given || '').trim().split(/\s+/)[0] || '';
-    const surname = dispSurname(p);
-    const fullLabel = `${firstGiven} ${surname}`.trim();
+    const fullLabel = `${firstGiven} ${dispSurname(p)}`.trim();
 
     const text = document.createElementNS(svgNS, 'text');
     text.setAttribute('x', pos.x.toFixed(1));
@@ -3012,12 +2966,10 @@ function renderRadialWheel() {
     if (mother) drawAncestorSector(mother, gen + 1, mid, a1);
   }
 
-  // Anneau 1 démarre immédiatement avec les 2 parents directs (Père à gauche 90°..270°, Mère à droite -90°..90°)
   const { father, mother } = getParentsOf(centerId);
   if (father) drawAncestorSector(father, 1, 90, 270);
   if (mother) drawAncestorSector(mother, 1, -90, 90);
 
-  // Disque central (Personne sélectionnée au cœur de la roue)
   const centerEl = document.createElement('div');
   centerEl.setAttribute('data-node-id', centerId);
   centerEl.style.left = '0px';
@@ -3034,7 +2986,45 @@ function renderRadialWheel() {
 }
 
 // ============================================================================
-// VUE RÉSEAU (COURBES DE BÉZIER FLUİDES & 0 CROISEMENT)
+// VUE SABLIER FAÇON MYHERITAGE (0 CROISEMENT + BRANCHES REPLIABLES)
+// ============================================================================
+function toggleHourglassBranch(branchKey, oppositeKeys = []) {
+  if (hourglassExpandedBranches.has(branchKey)) {
+    hourglassExpandedBranches.delete(branchKey);
+  } else {
+    oppositeKeys.forEach(k => hourglassExpandedBranches.delete(k));
+    hourglassExpandedBranches.add(branchKey);
+  }
+  renderTree({ force: true });
+}
+
+function renderHourglassGraph() {
+  const svg = document.getElementById('svg-links');
+  const layer = document.getElementById('nodes-layer');
+  svg.innerHTML = '';
+  layer.innerHTML = '';
+  lastRenderedIds = new Set();
+
+  const centerId = (treeData.radialRootId && IND()[treeData.radialRootId]) ? treeData.radialRootId : treeData.rootId;
+  if (!centerId || !IND()[centerId]) return;
+
+  const widthOf = (id) => {
+    const p = IND()[id];
+    const len = fullName(p).length;
+    return Math.min(220, Math.max(145, 72 + len * 6.2));
+  };
+
+  const layout = window.HeriTreeNetwork.hourglassLayout(
+    { persons: IND(), families: FAM() },
+    centerId,
+    { widthOf, expandedBranches: hourglassExpandedBranches }
+  );
+
+  renderLayoutNodesAndLinks(layout, widthOf, true);
+}
+
+// ============================================================================
+// VUE RÉSEAU (PLACEMENT ORGANIQUE & COURBES DE BÉZIER)
 // ============================================================================
 function renderOrganicGraph(opts = {}) {
   const svg = document.getElementById('svg-links');
@@ -3058,7 +3048,6 @@ function renderOrganicGraph(opts = {}) {
     return Math.min(230, Math.max(150, 74 + len * 6.5));
   };
 
-  // Utilise toujours la même racine structurelle (ownerRootId) pour garantir un agencement 100% identique en mode édition et lecture seule
   const layoutRootId = (treeData.ownerRootId && persons[treeData.ownerRootId]) ? treeData.ownerRootId : treeData.rootId;
 
   const structSig = JSON.stringify({
@@ -3075,6 +3064,12 @@ function renderOrganicGraph(opts = {}) {
     organicLayoutCache = { sig: structSig, layout };
   }
 
+  renderLayoutNodesAndLinks(layout, widthOf, false);
+}
+
+function renderLayoutNodesAndLinks(layout, widthOf, isHourglass = false) {
+  const svg = document.getElementById('svg-links');
+  const layer = document.getElementById('nodes-layer');
   const posMap = new Map();
   let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
 
@@ -3084,15 +3079,14 @@ function renderOrganicGraph(opts = {}) {
     const hw = widthOf(n.id) / 2;
     if (n.x - hw < minX) minX = n.x - hw;
     if (n.x + hw > maxX) maxX = n.x + hw;
-    if (n.y - 34 < minY) minY = n.y - 34;
-    if (n.y + 34 > maxY) maxY = n.y + 34;
+    if (n.y - 36 < minY) minY = n.y - 36;
+    if (n.y + 36 > maxY) maxY = n.y + 36;
   });
 
   lastLayoutBounds = isFinite(minX) ? { minX, maxX, minY, maxY } : null;
 
   const svgNS = 'http://www.w3.org/2000/svg';
 
-  // Tracé des liens : unions horizontales + courbes de Bézier parents -> enfants avec couloirs dédiés anti-chevauchement
   const activeFams = layout.links.filter(l => {
     const h = l.husb ? posMap.get(l.husb) : null;
     const w = l.wife ? posMap.get(l.wife) : null;
@@ -3126,9 +3120,7 @@ function renderOrganicGraph(opts = {}) {
       line.setAttribute('y2', w.y);
       line.setAttribute('stroke', isSeparated ? '#e11d48' : '#f97316');
       line.setAttribute('stroke-width', '2.5');
-      if (isSeparated) {
-        line.setAttribute('stroke-dasharray', '6 5');
-      }
+      if (isSeparated) line.setAttribute('stroke-dasharray', '6 5');
       svg.appendChild(line);
 
       const dot = document.createElementNS(svgNS, 'circle');
@@ -3140,7 +3132,7 @@ function renderOrganicGraph(opts = {}) {
     }
 
     const laneIdx = famLaneIndex.get(l.id) || 0;
-    const laneOffset = ((laneIdx % 5) - 2) * 7;
+    const laneOffset = ((laneIdx % 5) - 2) * 6;
 
     (l.kids || []).forEach(kidId => {
       const k = posMap.get(kidId);
@@ -3157,13 +3149,14 @@ function renderOrganicGraph(opts = {}) {
     });
   });
 
-  // Rendu des pastilles individus
+  const focusId = isHourglass ? ((treeData.radialRootId && IND()[treeData.radialRootId]) ? treeData.radialRootId : treeData.rootId) : treeData.rootId;
+
   layout.nodes.forEach(n => {
     const p = IND()[n.id];
     if (!p) return;
-    const isRoot = p.id === treeData.rootId;
+    const isHighlight = p.id === focusId;
     const yearsStr = formatLifeDatesShort(p);
-    const borderBg = isRoot
+    const borderBg = isHighlight
       ? 'bg-orange-50 border-orange-500 shadow-md'
       : (p.sex === 'F'
         ? 'bg-white border-rose-300 hover:border-rose-400 shadow-sm'
@@ -3195,35 +3188,63 @@ function renderOrganicGraph(opts = {}) {
       e.stopPropagation();
       selectPerson(p.id);
     };
+    el.ondblclick = (e) => {
+      e.stopPropagation();
+      if (isHourglass) setRadialCenter(p.id);
+    };
     if (!isReadOnlyMode) {
       el.oncontextmenu = (e) => openNodeContextMenu(p.id, e);
       attachNodeLongPress(el, p.id);
     }
     layer.appendChild(el);
   });
+
+  // Badges carrés de dépliage/repliage de branches (Sablier façon MyHeritage)
+  (layout.expandBadges || []).forEach(b => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.style.left = `${b.x}px`;
+    btn.style.top = `${b.y}px`;
+    btn.title = b.title || 'Afficher / Masquer cette branche';
+    btn.className = b.expanded
+      ? 'expand-badge bg-slate-800 text-white border border-slate-700 hover:bg-slate-700'
+      : 'expand-badge bg-orange-100 text-orange-800 border border-orange-300 hover:bg-orange-200';
+    btn.textContent = b.expanded ? '−' : b.label;
+    btn.onclick = (e) => {
+      e.stopPropagation();
+      toggleHourglassBranch(b.branchKey, b.oppositeKeys || []);
+    };
+    layer.appendChild(btn);
+  });
 }
 
 // ============================================================================
-// NAVIGATION VUES, CAMÉRA PAN & ZOOM AU CURSEUR / DOIGTS
+// NAVIGATION VUES, CAMÉRA PAN & ZOOM
 // ============================================================================
 function setViewMode(mode) {
-  viewMode = mode === 'radial' ? 'radial' : 'organic';
+  viewMode = ['radial', 'hourglass'].includes(mode) ? mode : 'organic';
   const btnOrg = document.getElementById('btn-view-organic');
+  const btnHg = document.getElementById('btn-view-hourglass');
   const btnRad = document.getElementById('btn-view-radial');
   const radWrap = document.getElementById('radial-center-wrap');
+  const hgBanner = document.getElementById('hourglass-banner');
+
+  const showCenterSelector = viewMode === 'radial' || viewMode === 'hourglass';
   if (radWrap) {
-    radWrap.classList.toggle('hidden', viewMode !== 'radial');
-    radWrap.classList.toggle('flex', viewMode === 'radial');
+    radWrap.classList.toggle('hidden', !showCenterSelector);
+    radWrap.classList.toggle('flex', showCenterSelector);
   }
-  if (btnOrg && btnRad) {
-    if (viewMode === 'organic') {
-      btnOrg.className = 'px-2.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold transition flex items-center gap-1 bg-orange-600 text-white shadow-sm';
-      btnRad.className = 'px-2.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold transition flex items-center gap-1 text-slate-600 hover:bg-white';
-    } else {
-      btnRad.className = 'px-2.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold transition flex items-center gap-1 bg-orange-600 text-white shadow-sm';
-      btnOrg.className = 'px-2.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold transition flex items-center gap-1 text-slate-600 hover:bg-white';
-    }
+  if (hgBanner) {
+    hgBanner.classList.toggle('hidden', viewMode !== 'hourglass');
   }
+
+  const activeCls = 'px-2.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold transition flex items-center gap-1 bg-orange-600 text-white shadow-sm';
+  const inactiveCls = 'px-2.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold transition flex items-center gap-1 text-slate-600 hover:bg-white';
+
+  if (btnOrg) btnOrg.className = viewMode === 'organic' ? activeCls : inactiveCls;
+  if (btnHg) btnHg.className = viewMode === 'hourglass' ? activeCls : inactiveCls;
+  if (btnRad) btnRad.className = viewMode === 'radial' ? activeCls : inactiveCls;
+
   renderTree();
   fitView();
 }
@@ -3232,15 +3253,9 @@ function updateWorldTransform() {
   const world = document.getElementById('world');
   const vp = document.getElementById('viewport');
   const lbl = document.getElementById('zoom-label');
-  if (world) {
-    world.style.transform = `translate3d(${cam.x.toFixed(1)}px, ${cam.y.toFixed(1)}px, 0) scale(${cam.scale.toFixed(4)})`;
-  }
-  if (vp) {
-    vp.classList.toggle('lod-far', cam.scale < 0.45);
-  }
-  if (lbl) {
-    lbl.textContent = `${Math.round(cam.scale * 100)}%`;
-  }
+  if (world) world.style.transform = `translate3d(${cam.x.toFixed(1)}px, ${cam.y.toFixed(1)}px, 0) scale(${cam.scale.toFixed(4)})`;
+  if (vp) vp.classList.toggle('lod-far', cam.scale < 0.45);
+  if (lbl) lbl.textContent = `${Math.round(cam.scale * 100)}%`;
 }
 
 function zoomBy(factor, clientX = null, clientY = null) {
@@ -3298,9 +3313,7 @@ function centerOnPerson(pid, targetScale = null) {
   const safeId = String(pid).replace(/"/g, '\\"');
   const el = document.querySelector(`[data-node-id="${safeId}"]`);
   if (el && el.style.left) {
-    if (typeof targetScale === 'number') {
-      cam.scale = Math.min(2.4, Math.max(0.4, targetScale));
-    }
+    if (typeof targetScale === 'number') cam.scale = Math.min(2.4, Math.max(0.4, targetScale));
     const wx = parseFloat(el.style.left) || 0;
     const wy = parseFloat(el.style.top) || 0;
     cam.x = Math.round(-wx * cam.scale);
@@ -3312,13 +3325,12 @@ function centerOnPerson(pid, targetScale = null) {
 function setAsRoot(pid) {
   if (!pid || !IND()[pid]) return;
   treeData.rootId = pid;
-  if (!isReadOnlyMode) {
-    treeData.ownerRootId = pid;
-  }
-  if (viewMode === 'radial') treeData.radialRootId = pid;
+  if (!isReadOnlyMode) treeData.ownerRootId = pid;
+  treeData.radialRootId = pid;
+  hourglassExpandedBranches.clear();
   relCache.clear();
   scheduleSaveTree();
-  renderTree();
+  renderTree({ force: true });
   fitView();
   if (selectedPersonId) selectPerson(selectedPersonId);
   showToast(`${fullName(IND()[pid])} est maintenant au centre.`);
@@ -3328,12 +3340,11 @@ function initCanvasInteractions() {
   const vp = document.getElementById('viewport');
   if (!vp) return;
 
-  // Autorise le défilement naturel des panneaux flottants et menus sans zoomer/glisser la toile
-  const isOverScrollableUI = (target) => Boolean(target && target.closest('#inspector-panel, #search-results, #export-menu, #node-context-menu, #quick-add-popover, #fiche-modal, #doc-preview-modal, #confirm-modal'));
+  const isOverScrollableUI = (target) => Boolean(target && target.closest('#inspector-panel, #search-results, #export-menu, #node-context-menu, #fiche-modal, #doc-preview-modal, #confirm-modal'));
 
   vp.addEventListener('mousedown', (e) => {
     if (e.button !== 0 || isOverScrollableUI(e.target)) return;
-    if (e.target.closest('[data-node-id]')) return;
+    if (e.target.closest('[data-node-id]') || e.target.closest('.expand-badge')) return;
     hideNodeContextMenu();
     document.getElementById('export-menu')?.classList.add('hidden');
     document.getElementById('search-results')?.classList.add('hidden');
@@ -3353,11 +3364,9 @@ function initCanvasInteractions() {
   vp.addEventListener('wheel', (e) => {
     if (isOverScrollableUI(e.target)) return;
     e.preventDefault();
-    const factor = e.deltaY < 0 ? 1.12 : 0.89;
-    zoomBy(factor, e.clientX, e.clientY);
+    zoomBy(e.deltaY < 0 ? 1.12 : 0.89, e.clientX, e.clientY);
   }, { passive: false });
 
-  // Tactile : glisser à 1 doigt + pincement zoom à 2 doigts centré entre les doigts
   let touchMode = 'none';
   let lastTouch = { x: 0, y: 0 };
   let lastPinchDist = 0;
@@ -3373,10 +3382,7 @@ function initCanvasInteractions() {
       const dx = e.touches[1].clientX - e.touches[0].clientX;
       const dy = e.touches[1].clientY - e.touches[0].clientY;
       lastPinchDist = Math.hypot(dx, dy) || 1;
-      lastPinchMid = {
-        x: (e.touches[0].clientX + e.touches[1].clientX) / 2,
-        y: (e.touches[0].clientY + e.touches[1].clientY) / 2
-      };
+      lastPinchMid = { x: (e.touches[0].clientX + e.touches[1].clientX) / 2, y: (e.touches[0].clientY + e.touches[1].clientY) / 2 };
     }
   }, { passive: true });
 
@@ -3384,11 +3390,9 @@ function initCanvasInteractions() {
     if (isOverScrollableUI(e.target)) return;
     if (touchMode === 'pan' && e.touches.length === 1) {
       e.preventDefault();
-      const nx = e.touches[0].clientX;
-      const ny = e.touches[0].clientY;
-      cam.x += nx - lastTouch.x;
-      cam.y += ny - lastTouch.y;
-      lastTouch = { x: nx, y: ny };
+      cam.x += e.touches[0].clientX - lastTouch.x;
+      cam.y += e.touches[0].clientY - lastTouch.y;
+      lastTouch = { x: e.touches[0].clientX, y: e.touches[0].clientY };
       updateWorldTransform();
     } else if (touchMode === 'pinch' && e.touches.length === 2) {
       e.preventDefault();
@@ -3397,11 +3401,9 @@ function initCanvasInteractions() {
       const dist = Math.hypot(dx, dy) || 1;
       const midX = (e.touches[0].clientX + e.touches[1].clientX) / 2;
       const midY = (e.touches[0].clientY + e.touches[1].clientY) / 2;
-
       cam.x += midX - lastPinchMid.x;
       cam.y += midY - lastPinchMid.y;
       zoomBy(dist / lastPinchDist, midX, midY);
-
       lastPinchDist = dist;
       lastPinchMid = { x: midX, y: midY };
     }
@@ -3411,7 +3413,7 @@ function initCanvasInteractions() {
 }
 
 // ============================================================================
-// MENU CONTEXTUEL CLIC DROIT / APPUI LONG MOBILE
+// MENU CONTEXTUEL & MINI-FICHE INSPECTEUR
 // ============================================================================
 function openNodeContextMenu(pid, e) {
   if (e) e.preventDefault();
@@ -3420,10 +3422,10 @@ function openNodeContextMenu(pid, e) {
   ctxTargetId = pid;
   const menu = document.getElementById('node-context-menu');
   document.getElementById('ctx-person-title').textContent = fullName(p);
-  const clientX = e?.clientX ?? (e?.touches?.[0]?.clientX || 120);
-  const clientY = e?.clientY ?? (e?.touches?.[0]?.clientY || 120);
+  const clientX = e?.clientX ?? 120;
+  const clientY = e?.clientY ?? 120;
   menu.style.left = `${Math.min(window.innerWidth - 250, Math.max(8, clientX))}px`;
-  menu.style.top = `${Math.min(window.innerHeight - 170, Math.max(8, clientY))}px`;
+  menu.style.top = `${Math.min(window.innerHeight - 190, Math.max(8, clientY))}px`;
   menu.classList.remove('hidden');
 }
 
@@ -3436,17 +3438,12 @@ function attachNodeLongPress(el, pid) {
   el.addEventListener('touchstart', (e) => {
     if (e.touches.length !== 1) return;
     const t = e.touches[0];
-    timer = setTimeout(() => {
-      openNodeContextMenu(pid, { preventDefault: () => {}, clientX: t.clientX, clientY: t.clientY });
-    }, 520);
+    timer = setTimeout(() => openNodeContextMenu(pid, { preventDefault: () => {}, clientX: t.clientX, clientY: t.clientY }), 520);
   }, { passive: true });
   el.addEventListener('touchend', () => clearTimeout(timer), { passive: true });
   el.addEventListener('touchmove', () => clearTimeout(timer), { passive: true });
 }
 
-// ============================================================================
-// MINI-FICHE RAPIDE (INSPECTEUR) & DÉTECTION DES MANQUES
-// ============================================================================
 function selectPerson(pid) {
   const p = IND()[pid];
   if (!p) return;
@@ -3457,7 +3454,7 @@ function selectPerson(pid) {
   panel.classList.remove('hidden');
 
   const av = document.getElementById('insp-avatar');
-  av.outerHTML = renderAvatarBadge(p, 'w-11 h-11 rounded-full text-sm').replace('class="', 'id="insp-avatar" class="');
+  if (av) av.outerHTML = renderAvatarBadge(p, 'w-11 h-11 rounded-full text-sm').replace('class="', 'id="insp-avatar" class="');
 
   document.getElementById('insp-name').textContent = fullName(p);
   document.getElementById('insp-rel').textContent = computeRelationshipToRoot(pid);
@@ -3534,8 +3531,7 @@ function quickUpdateDeathPlace(val) {
 }
 
 function toggleApproxDate(kind) {
-  const inputId = kind === 'birt' ? 'insp-birt-date' : 'insp-deat-date';
-  const el = document.getElementById(inputId);
+  const el = document.getElementById(kind === 'birt' ? 'insp-birt-date' : 'insp-deat-date');
   if (!el) return;
   const cur = el.value.trim();
   el.value = cur.startsWith('vers ') ? cur.replace(/^vers\s+/i, '') : (cur ? `vers ${cur}` : 'vers ');
@@ -3558,12 +3554,8 @@ function refreshInspectorMissing(pid) {
   if (!mother) missing.push({ label: '+ Mère', action: () => quickAddRelative(pid, 'mother') });
   if (!p.occu) missing.push({ label: '+ Profession', action: () => document.getElementById('insp-occu')?.focus() });
   if (!p.photo) missing.push({ label: '+ Photo', action: () => openFullFiche(pid, true) });
-  if (!(p.documents && p.documents.length)) missing.push({ label: '+ Preuve / Acte', action: () => openFullFiche(pid, true) });
 
-  if (!missing.length) {
-    box.classList.add('hidden');
-    return;
-  }
+  if (!missing.length) { box.classList.add('hidden'); return; }
   box.classList.remove('hidden');
   cnt.textContent = String(missing.length);
   list.innerHTML = '';
@@ -3581,10 +3573,7 @@ function refreshInspectorUnions(pid) {
   const box = document.getElementById('insp-unions-box');
   const list = document.getElementById('insp-unions-list');
   const spouses = getSpousesOf(pid);
-  if (!spouses.length) {
-    box.classList.add('hidden');
-    return;
-  }
+  if (!spouses.length) { box.classList.add('hidden'); return; }
   box.classList.remove('hidden');
   list.innerHTML = spouses.map(({ spouseId, famId }) => {
     const sp = IND()[spouseId];
@@ -3606,7 +3595,7 @@ function refreshInspectorUnions(pid) {
           ${isTogether ? '' : `<input type="text" placeholder="Lieu union" value="${ea(fam?.marr?.place || '')}" oninput="updateUnionField('${ea(famId)}', 'marr.place', this.value)" class="px-1.5 py-1 rounded border border-slate-200 text-[10.5px]" />`}
         </div>
         <div class="grid grid-cols-2 gap-1">
-          <input type="text" placeholder="Date séparation/div." value="${ea(fam?.div?.date || '')}" oninput="updateUnionField('${ea(famId)}', 'div.date', this.value)" class="px-1.5 py-1 rounded border border-slate-200 text-[10.5px]" />
+          <input type="text" placeholder="Date séparation" value="${ea(fam?.div?.date || '')}" oninput="updateUnionField('${ea(famId)}', 'div.date', this.value)" class="px-1.5 py-1 rounded border border-slate-200 text-[10.5px]" />
           <input type="text" placeholder="Lieu séparation" value="${ea(fam?.div?.place || '')}" oninput="updateUnionField('${ea(famId)}', 'div.place', this.value)" class="px-1.5 py-1 rounded border border-slate-200 text-[10.5px]" />
         </div>
       </div>
@@ -3621,20 +3610,17 @@ function updateUnionField(famId, path, val) {
     fam.unionType = val;
     if (val === 'together' && fam.marr) fam.marr.place = '';
     if (selectedPersonId) refreshInspectorUnions(selectedPersonId);
-    if (fichePersonId && !document.getElementById('fiche-modal').classList.contains('hidden')) renderFicheBody();
   } else {
     const [obj, key] = path.split('.');
     if (!fam[obj]) fam[obj] = { date: '', place: '' };
     fam[obj][key] = val;
-    if (obj === 'div') {
-      renderTree();
-    }
+    if (obj === 'div') renderTree();
   }
   scheduleSaveTree();
 }
 
 // ============================================================================
-// MODALE FICHE COMPLÈTE, PARCOURS DE VIE, PREUVES & FRISE CHRONOLOGIQUE
+// MODALE FICHE COMPLÈTE, PREUVES & FRISE CHRONOLOGIQUE
 // ============================================================================
 function openFullFiche(pid, editMode = false) {
   if (!pid || !IND()[pid]) return;
@@ -3680,26 +3666,14 @@ function handlePhotoUpload(event) {
   const file = event.target.files?.[0];
   const p = P();
   if (!file || !p) return;
-  const reader = new FileReader();
-  reader.onload = (e) => {
-    const img = new Image();
-    img.onload = () => {
-      const canvas = document.createElement('canvas');
-      const maxDim = 260;
-      const scale = Math.min(1, maxDim / Math.max(img.width, img.height));
-      canvas.width = Math.round(img.width * scale);
-      canvas.height = Math.round(img.height * scale);
-      canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
-      p.photo = canvas.toDataURL('image/jpeg', 0.82);
-      saveTreeToStorage();
-      renderTree();
-      if (selectedPersonId === p.id) selectPerson(p.id);
-      renderFicheBody();
-      showToast('Photo portrait mise à jour !');
-    };
-    img.src = e.target.result;
-  };
-  reader.readAsDataURL(file);
+  compressImageDataUrl(file, 260, 0.82).then(dataUrl => {
+    p.photo = dataUrl;
+    saveTreeToStorage();
+    renderTree({ force: true });
+    if (selectedPersonId === p.id) selectPerson(p.id);
+    renderFicheBody();
+    showToast('Photo portrait mise à jour !');
+  });
 }
 
 function parseProofMetadataFromFilename(filename) {
@@ -3711,11 +3685,7 @@ function parseProofMetadataFromFilename(filename) {
   else if (/deces|décès|inhum/i.test(base)) category = 'Acte de décès';
   else if (/livret|recensement/i.test(base)) category = 'Livret de famille';
   else if (/photo|portrait|famille/i.test(base)) category = 'Photographie';
-  return {
-    title: base || 'Document justificatif',
-    category,
-    date: dateMatch ? dateMatch[1] : ''
-  };
+  return { title: base || 'Document justificatif', category, date: dateMatch ? dateMatch[1] : '' };
 }
 
 function handleDocumentUpload(event) {
@@ -3723,37 +3693,20 @@ function handleDocumentUpload(event) {
   const p = P();
   if (!files.length || !p) return;
   if (!Array.isArray(p.documents)) p.documents = [];
-
   files.forEach(file => {
     const meta = parseProofMetadataFromFilename(file.name);
     const isVideo = file.type.startsWith('video/');
     if (isVideo) {
       const reader = new FileReader();
       reader.onload = (ev) => {
-        p.documents.push({
-          id: 'DOC_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
-          title: meta.title,
-          category: 'Vidéo d’archive',
-          date: meta.date,
-          note: '',
-          mediaType: 'video',
-          dataUrl: ev.target.result
-        });
+        p.documents.push({ id: 'DOC_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6), title: meta.title, category: 'Vidéo d’archive', date: meta.date, note: '', mediaType: 'video', dataUrl: ev.target.result });
         saveTreeToStorage();
         renderFicheBody();
       };
       reader.readAsDataURL(file);
     } else {
       compressImageDataUrl(file, 1100, 0.82).then(dataUrl => {
-        p.documents.push({
-          id: 'DOC_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
-          title: meta.title,
-          category: meta.category,
-          date: meta.date,
-          note: '',
-          mediaType: 'image',
-          dataUrl
-        });
+        p.documents.push({ id: 'DOC_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6), title: meta.title, category: meta.category, date: meta.date, note: '', mediaType: 'image', dataUrl });
         saveTreeToStorage();
         renderFicheBody();
       });
@@ -3766,26 +3719,13 @@ function attachMediaToExistingDoc(idx, event) {
   const file = event.target.files?.[0];
   const p = P();
   if (!file || !p || !p.documents?.[idx]) return;
-  const isVideo = file.type.startsWith('video/');
-  if (isVideo) {
-    const reader = new FileReader();
-    reader.onload = (ev) => {
-      p.documents[idx].mediaType = 'video';
-      p.documents[idx].dataUrl = ev.target.result;
-      saveTreeToStorage();
-      renderFicheBody();
-      showToast('Vidéo rattachée !');
-    };
-    reader.readAsDataURL(file);
-  } else {
-    compressImageDataUrl(file, 1100, 0.82).then(dataUrl => {
-      p.documents[idx].mediaType = 'image';
-      p.documents[idx].dataUrl = dataUrl;
-      saveTreeToStorage();
-      renderFicheBody();
-      showToast('Image rattachée !');
-    });
-  }
+  compressImageDataUrl(file, 1100, 0.82).then(dataUrl => {
+    p.documents[idx].mediaType = 'image';
+    p.documents[idx].dataUrl = dataUrl;
+    saveTreeToStorage();
+    renderFicheBody();
+    showToast('Image rattachée !');
+  });
 }
 
 function updateDocumentField(idx, field, val) {
@@ -3805,16 +3745,11 @@ function deleteDocument(idx) {
 
 let docPreviewZoom = 1;
 let docPreviewPan = { x: 0, y: 0 };
-let docPreviewDragging = false;
-let docPreviewDragStart = { x: 0, y: 0 };
 
 function applyDocPreviewTransform() {
   const img = document.getElementById('doc-preview-img');
   const lbl = document.getElementById('doc-zoom-label');
-  if (img) {
-    img.style.transform = `translate3d(${docPreviewPan.x}px, ${docPreviewPan.y}px, 0) scale(${docPreviewZoom})`;
-    img.style.cursor = docPreviewZoom > 1 ? 'grab' : 'zoom-in';
-  }
+  if (img) img.style.transform = `translate3d(${docPreviewPan.x}px, ${docPreviewPan.y}px, 0) scale(${docPreviewZoom})`;
   if (lbl) lbl.textContent = `${Math.round(docPreviewZoom * 100)}%`;
 }
 
@@ -3844,50 +3779,20 @@ function openDocPreview(title, src, mediaType = 'image') {
   } else {
     zoomCtrls?.classList.remove('hidden');
     container.innerHTML = `<img id="doc-preview-img" src="${ea(src)}" alt="Aperçu acte" draggable="false" class="max-w-full max-h-full object-contain rounded-lg shadow transition-transform duration-75" />`;
-    const img = document.getElementById('doc-preview-img');
-    container.onwheel = (e) => {
-      e.preventDefault();
-      zoomDocPreview(e.deltaY < 0 ? 1.2 : 0.82);
-    };
-    img.onclick = (e) => {
-      e.stopPropagation();
-      if (docPreviewZoom === 1) zoomDocPreview(2);
-      else resetDocPreviewZoom();
-    };
-    img.onmousedown = (e) => {
-      if (docPreviewZoom <= 1) return;
-      e.preventDefault();
-      docPreviewDragging = true;
-      docPreviewDragStart = { x: e.clientX - docPreviewPan.x, y: e.clientY - docPreviewPan.y };
-    };
-    window.addEventListener('mousemove', (e) => {
-      if (!docPreviewDragging) return;
-      docPreviewPan.x = e.clientX - docPreviewDragStart.x;
-      docPreviewPan.y = e.clientY - docPreviewDragStart.y;
-      applyDocPreviewTransform();
-    });
-    window.addEventListener('mouseup', () => { docPreviewDragging = false; });
     applyDocPreviewTransform();
   }
   document.getElementById('doc-preview-modal').classList.remove('hidden');
 }
 
 function closeDocPreview() {
-  docPreviewDragging = false;
   document.getElementById('doc-preview-modal').classList.add('hidden');
 }
 
-// Étapes du parcours de vie (déménagement, changement de profession, etc.)
 function addLifeEvent(type = 'move') {
   const p = P();
   if (!p) return;
   if (!Array.isArray(p.events)) p.events = [];
-  p.events.push({
-    type,
-    label: type === 'job' ? 'Changement de profession' : (type === 'move' ? 'Déménagement' : 'Étape marquante'),
-    date: '',
-    place: ''
-  });
+  p.events.push({ type, label: type === 'job' ? 'Changement de profession' : 'Déménagement', date: '', place: '' });
   saveTreeToStorage();
   renderFicheBody();
 }
@@ -3909,167 +3814,40 @@ function deleteLifeEvent(idx) {
 
 function buildPersonTimeline(p) {
   const items = [];
-  const parseYear = (d) => {
-    const m = String(d || '').match(/(\d{4})/);
-    return m ? parseInt(m[1], 10) : null;
-  };
-
+  const parseYear = (d) => { const m = String(d || '').match(/(\d{4})/); return m ? parseInt(m[1], 10) : null; };
   const birthYear = parseYear(p.birt?.date);
   const deathYear = parseYear(p.deat?.date);
-  const maxLifeYear = deathYear ?? new Date().getFullYear();
-
   const formatAgeAt = (evYear) => {
     if (birthYear === null || evYear === null) return '';
     const age = evYear - birthYear;
     if (age < 0) return '';
-    if (age === 0) return '0 an (Naissance)';
-    return `${age} an${age > 1 ? 's' : ''}`;
-  };
-
-  const isDuringLifetime = (evYear) => {
-    if (birthYear === null || evYear === null) return true;
-    return evYear >= birthYear && evYear <= maxLifeYear;
+    return age === 0 ? '0 an' : `${age} an${age > 1 ? 's' : ''}`;
   };
 
   if (p.birt?.date || p.birt?.place) {
-    items.push({
-      year: birthYear ?? 9999,
-      ageLabel: birthYear !== null ? '0 an' : '',
-      icon: '🎂',
-      title: 'Naissance',
-      date: p.birt.date || 'Date inconnue',
-      place: p.birt.place || '',
-      color: 'bg-sky-50 border-sky-200 text-sky-900'
-    });
+    items.push({ year: birthYear ?? 9999, ageLabel: birthYear !== null ? '0 an' : '', icon: '🎂', title: 'Naissance', date: p.birt.date || 'Date inconnue', place: p.birt.place || '', color: 'bg-sky-50 border-sky-200 text-sky-900' });
   }
-
-  // Déménagements, changements de métier & étapes personnelles
   (p.events || []).forEach(ev => {
     const y = parseYear(ev.date);
-    items.push({
-      year: y ?? 9999,
-      ageLabel: formatAgeAt(y),
-      icon: ev.type === 'job' ? '💼' : '🏠',
-      title: ev.label || 'Étape de vie',
-      date: ev.date || '',
-      place: ev.place || '',
-      color: 'bg-indigo-50/70 border-indigo-200 text-indigo-950'
-    });
+    items.push({ year: y ?? 9999, ageLabel: formatAgeAt(y), icon: ev.type === 'job' ? '💼' : '🏠', title: ev.label || 'Étape de vie', date: ev.date || '', place: ev.place || '', color: 'bg-indigo-50/70 border-indigo-200 text-indigo-950' });
   });
-
-  // Unions, séparations et naissances des enfants & petits-enfants
   getSpousesOf(p.id).forEach(({ spouseId, famId }) => {
     const sp = IND()[spouseId];
     const fam = FAM()[famId];
-    const uLabel = fam?.unionType === 'pacs' ? 'PACS' : (fam?.unionType === 'together' ? 'Ensemble' : 'Mariage');
     if (fam?.marr?.date || fam?.marr?.place || sp) {
       const y = parseYear(fam?.marr?.date);
-      items.push({
-        year: y ?? 9999,
-        ageLabel: formatAgeAt(y),
-        icon: '💍',
-        title: `${uLabel} avec ${fullName(sp)}`,
-        date: fam?.marr?.date || '',
-        place: fam?.marr?.place || '',
-        color: 'bg-amber-50 border-amber-200 text-amber-950'
-      });
-    }
-    if (fam?.div?.date || fam?.div?.place) {
-      const y = parseYear(fam.div.date);
-      items.push({
-        year: y ?? 9999,
-        ageLabel: formatAgeAt(y),
-        icon: '💔',
-        title: `Séparation / Divorce (${fullName(sp)})`,
-        date: fam.div.date || '',
-        place: fam.div.place || '',
-        color: 'bg-rose-50 border-rose-200 text-rose-900'
-      });
+      items.push({ year: y ?? 9999, ageLabel: formatAgeAt(y), icon: '💍', title: `Union avec ${fullName(sp)}`, date: fam?.marr?.date || '', place: fam?.marr?.place || '', color: 'bg-amber-50 border-amber-200 text-amber-950' });
     }
     (fam?.children || []).forEach(cid => {
       const c = IND()[cid];
       if (!c) return;
       const cy = parseYear(c.birt?.date);
-      items.push({
-        year: cy ?? 9999,
-        ageLabel: formatAgeAt(cy),
-        icon: '👶',
-        title: `Naissance de ${c.sex === 'F' ? 'sa fille' : (c.sex === 'M' ? 'son fils' : 'son enfant')} ${fullName(c)}`,
-        date: c.birt?.date || '',
-        place: c.birt?.place || '',
-        color: 'bg-emerald-50 border-emerald-200 text-emerald-950'
-      });
-
-      // Petits-enfants nés durant sa vie
-      getSpousesOf(cid).forEach(({ famId: cFamId }) => {
-        (FAM()[cFamId]?.children || []).forEach(gcId => {
-          const gc = IND()[gcId];
-          if (!gc) return;
-          const gcy = parseYear(gc.birt?.date);
-          if (gcy !== null && isDuringLifetime(gcy)) {
-            items.push({
-              year: gcy,
-              ageLabel: formatAgeAt(gcy),
-              icon: '🧸',
-              title: `Naissance de ${gc.sex === 'F' ? 'sa petite-fille' : 'son petit-fils'} ${fullName(gc)}`,
-              date: gc.birt?.date || '',
-              place: gc.birt?.place || '',
-              color: 'bg-teal-50/80 border-teal-200 text-teal-950'
-            });
-          }
-        });
-      });
+      items.push({ year: cy ?? 9999, ageLabel: formatAgeAt(cy), icon: '👶', title: `Naissance de ${fullName(c)}`, date: c.birt?.date || '', place: c.birt?.place || '', color: 'bg-emerald-50 border-emerald-200 text-emerald-950' });
     });
   });
-
-  // Événements de la famille proche durant sa vie (parents, grands-parents, oncles & tantes)
-  const { father, mother } = getParentsOf(p.id);
-  const closeRelatives = [];
-  if (father && IND()[father]) closeRelatives.push({ id: father, role: 'son père' });
-  if (mother && IND()[mother]) closeRelatives.push({ id: mother, role: 'sa mère' });
-
-  [father, mother].forEach(parentId => {
-    if (!parentId || !IND()[parentId]) return;
-    const gp = getParentsOf(parentId);
-    if (gp.father && IND()[gp.father]) closeRelatives.push({ id: gp.father, role: 'son grand-père' });
-    if (gp.mother && IND()[gp.mother]) closeRelatives.push({ id: gp.mother, role: 'sa grand-mère' });
-    getSiblingsOf(parentId).forEach(auId => {
-      const au = IND()[auId];
-      if (au) closeRelatives.push({ id: auId, role: au.sex === 'F' ? 'sa tante' : 'son oncle' });
-    });
-  });
-
-  const seenRelIds = new Set();
-  closeRelatives.forEach(({ id: relId, role }) => {
-    if (seenRelIds.has(relId)) return;
-    seenRelIds.add(relId);
-    const rel = IND()[relId];
-    const dy = parseYear(rel?.deat?.date);
-    if (dy !== null && isDuringLifetime(dy) && relId !== p.id) {
-      items.push({
-        year: dy,
-        ageLabel: formatAgeAt(dy),
-        icon: '🕯️',
-        title: `Décès de ${role} ${fullName(rel)}`,
-        date: rel.deat.date,
-        place: rel.deat.place || '',
-        color: 'bg-slate-50 border-slate-200 text-slate-700'
-      });
-    }
-  });
-
   if (p.deat?.status || p.deat?.date || p.deat?.place) {
-    items.push({
-      year: deathYear ?? 9999,
-      ageLabel: formatAgeAt(deathYear),
-      icon: '🕊️',
-      title: 'Décès',
-      date: p.deat.date || 'Date inconnue',
-      place: p.deat.place || '',
-      color: 'bg-slate-100 border-slate-300 text-slate-900'
-    });
+    items.push({ year: deathYear ?? 9999, ageLabel: formatAgeAt(deathYear), icon: '🕊️', title: 'Décès', date: p.deat.date || 'Date inconnue', place: p.deat.place || '', color: 'bg-slate-100 border-slate-300 text-slate-900' });
   }
-
   return items.sort((a, b) => a.year - b.year);
 }
 
@@ -4079,9 +3857,7 @@ function renderFicheBody() {
   if (isReadOnlyMode) ficheEditMode = false;
 
   const modalAv = document.getElementById('modal-avatar');
-  if (modalAv) {
-    modalAv.outerHTML = renderAvatarBadge(p, 'w-12 h-12 rounded-2xl text-base').replace('class="', 'id="modal-avatar" class="');
-  }
+  if (modalAv) modalAv.outerHTML = renderAvatarBadge(p, 'w-12 h-12 rounded-2xl text-base').replace('class="', 'id="modal-avatar" class="');
   document.getElementById('modal-title').textContent = fullName(p);
   document.getElementById('modal-subtitle').textContent = computeRelationshipToRoot(p.id);
 
@@ -4099,84 +3875,35 @@ function renderFicheBody() {
 
   const body = document.getElementById('fiche-body');
   body.innerHTML = `
-    <!-- 1. IDENTITÉ & PORTRAIT -->
     <section class="bg-slate-50/80 border border-slate-200/80 rounded-2xl p-4 space-y-3">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500">🪪 Identité &amp; État civil</h3>
-        ${ficheEditMode ? `
-          <label class="px-3 py-1.5 rounded-xl bg-white hover:bg-orange-50 border border-slate-200 text-xs font-semibold text-orange-700 cursor-pointer shadow-2xs">
-            📷 Changer la photo portrait
-            <input type="file" accept="image/*" onchange="handlePhotoUpload(event)" class="hidden" />
-          </label>
-        ` : ''}
+        ${ficheEditMode ? `<label class="px-3 py-1.5 rounded-xl bg-white hover:bg-orange-50 border border-slate-200 text-xs font-semibold text-orange-700 cursor-pointer shadow-2xs">📷 Changer la photo portrait<input type="file" accept="image/*" onchange="handlePhotoUpload(event)" class="hidden" /></label>` : ''}
       </div>
 
       ${ficheEditMode ? `
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
-          <div>
-            <label class="block text-[10.5px] font-semibold text-slate-500 mb-1">Prénom(s)</label>
-            <input type="text" value="${ea(p.given || '')}" oninput="updateFicheField('given', this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white font-medium" />
-          </div>
-          <div>
-            <label class="block text-[10.5px] font-semibold text-slate-500 mb-1">Nom de famille</label>
-            <input type="text" value="${ea(p.surname || '')}" oninput="updateFicheField('surname', this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white font-medium" />
-          </div>
-          <div>
-            <label class="block text-[10.5px] font-semibold text-slate-500 mb-1">Sexe</label>
-            <select onchange="updateFicheField('sex', this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white font-medium">
-              <option value="M" ${p.sex === 'M' ? 'selected' : ''}>Homme (M)</option>
-              <option value="F" ${p.sex === 'F' ? 'selected' : ''}>Femme (F)</option>
-              <option value="U" ${p.sex === 'U' ? 'selected' : ''}>Non précisé</option>
-            </select>
-          </div>
-          <div>
-            <label class="block text-[10.5px] font-semibold text-slate-500 mb-1">🎂 Date de naissance</label>
-            <input type="text" value="${ea(p.birt?.date || '')}" placeholder="ex: 14 MAY 1980 ou vers 1950" oninput="updateFicheNested('birt.date', this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white" />
-          </div>
-          <div>
-            <label class="block text-[10.5px] font-semibold text-slate-500 mb-1">📍 Lieu de naissance</label>
-            <input type="text" value="${ea(p.birt?.place || '')}" placeholder="Ville, Pays" oninput="updateFicheNested('birt.place', this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white" />
-          </div>
-          <div>
-            <label class="block text-[10.5px] font-semibold text-slate-500 mb-1">💼 Profession</label>
-            <input type="text" value="${ea(p.occu || '')}" placeholder="Métier principal" oninput="updateFicheField('occu', this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white" />
-          </div>
-          <div>
-            <label class="block text-[10.5px] font-semibold text-slate-500 mb-1">🕊️ Date de décès</label>
-            <input type="text" value="${ea(p.deat?.date || '')}" placeholder="Laisser vide si en vie" oninput="updateFicheNested('deat.date', this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white" />
-          </div>
-          <div>
-            <label class="block text-[10.5px] font-semibold text-slate-500 mb-1">📍 Lieu de décès</label>
-            <input type="text" value="${ea(p.deat?.place || '')}" placeholder="Ville, Pays" oninput="updateFicheNested('deat.place', this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white" />
-          </div>
-          <div>
-            <label class="block text-[10.5px] font-semibold text-slate-500 mb-1">Cause du décès (optionnel)</label>
-            <input type="text" value="${ea(p.deat?.cause || '')}" oninput="updateFicheNested('deat.cause', this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white" />
-          </div>
+          <div><label class="block text-[10.5px] font-semibold text-slate-500 mb-1">Prénom(s)</label><input type="text" value="${ea(p.given || '')}" oninput="updateFicheField('given', this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white font-medium" /></div>
+          <div><label class="block text-[10.5px] font-semibold text-slate-500 mb-1">Nom de famille</label><input type="text" value="${ea(p.surname || '')}" oninput="updateFicheField('surname', this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white font-medium" /></div>
+          <div><label class="block text-[10.5px] font-semibold text-slate-500 mb-1">Sexe</label><select onchange="updateFicheField('sex', this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white font-medium"><option value="M" ${p.sex === 'M' ? 'selected' : ''}>Homme (M)</option><option value="F" ${p.sex === 'F' ? 'selected' : ''}>Femme (F)</option><option value="U" ${p.sex === 'U' ? 'selected' : ''}>Non précisé</option></select></div>
+          <div><label class="block text-[10.5px] font-semibold text-slate-500 mb-1">🎂 Date de naissance</label><input type="text" value="${ea(p.birt?.date || '')}" oninput="updateFicheNested('birt.date', this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white" /></div>
+          <div><label class="block text-[10.5px] font-semibold text-slate-500 mb-1">📍 Lieu de naissance</label><input type="text" value="${ea(p.birt?.place || '')}" oninput="updateFicheNested('birt.place', this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white" /></div>
+          <div><label class="block text-[10.5px] font-semibold text-slate-500 mb-1">💼 Profession</label><input type="text" value="${ea(p.occu || '')}" oninput="updateFicheField('occu', this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white" /></div>
+          <div><label class="block text-[10.5px] font-semibold text-slate-500 mb-1">🕊️ Date de décès</label><input type="text" value="${ea(p.deat?.date || '')}" oninput="updateFicheNested('deat.date', this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white" /></div>
+          <div><label class="block text-[10.5px] font-semibold text-slate-500 mb-1">📍 Lieu de décès</label><input type="text" value="${ea(p.deat?.place || '')}" oninput="updateFicheNested('deat.place', this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white" /></div>
+          <div><label class="block text-[10.5px] font-semibold text-slate-500 mb-1">Cause du décès</label><input type="text" value="${ea(p.deat?.cause || '')}" oninput="updateFicheNested('deat.cause', this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white" /></div>
         </div>
-        <div class="text-xs">
-          <label class="block text-[10.5px] font-semibold text-slate-500 mb-1">📝 Biographie &amp; Notes</label>
-          <textarea rows="3" oninput="updateFicheField('note', this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white">${escapeHtml(p.note || '')}</textarea>
-        </div>
+        <div class="text-xs"><label class="block text-[10.5px] font-semibold text-slate-500 mb-1">📝 Biographie &amp; Notes</label><textarea rows="3" oninput="updateFicheField('note', this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white">${escapeHtml(p.note || '')}</textarea></div>
       ` : `
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slate-700">
-          <div class="bg-white p-3 rounded-xl border border-slate-200/70">
-            <span class="text-[10px] font-bold uppercase text-slate-400 block">Naissance</span>
-            <span class="font-semibold">${escapeHtml(p.birt?.date || 'Date non renseignée')}</span>
-            ${p.birt?.place ? `<span class="text-slate-500 block mt-0.5">📍 ${escapeHtml(p.birt.place)}</span>` : ''}
-          </div>
-          <div class="bg-white p-3 rounded-xl border border-slate-200/70">
-            <span class="text-[10px] font-bold uppercase text-slate-400 block">Décès / Statut</span>
-            <span class="font-semibold">${(p.deat?.status || p.deat?.date || p.deat?.place) ? escapeHtml(p.deat.date || 'Décédé(e)') : 'En vie / Non renseigné'}</span>
-            ${p.deat?.place ? `<span class="text-slate-500 block mt-0.5">📍 ${escapeHtml(p.deat.place)}</span>` : ''}
-          </div>
+          <div class="bg-white p-3 rounded-xl border border-slate-200/70"><span class="text-[10px] font-bold uppercase text-slate-400 block">Naissance</span><span class="font-semibold">${escapeHtml(p.birt?.date || 'Date non renseignée')}</span>${p.birt?.place ? `<span class="text-slate-500 block mt-0.5">📍 ${escapeHtml(p.birt.place)}</span>` : ''}</div>
+          <div class="bg-white p-3 rounded-xl border border-slate-200/70"><span class="text-[10px] font-bold uppercase text-slate-400 block">Décès / Statut</span><span class="font-semibold">${(p.deat?.status || p.deat?.date || p.deat?.place) ? escapeHtml(p.deat.date || 'Décédé(e)') : 'En vie / Non renseigné'}</span>${p.deat?.place ? `<span class="text-slate-500 block mt-0.5">📍 ${escapeHtml(p.deat.place)}</span>` : ''}</div>
           ${p.occu ? `<div class="bg-white p-3 rounded-xl border border-slate-200/70 sm:col-span-2"><span class="text-[10px] font-bold uppercase text-slate-400 block">Profession</span><span class="font-semibold">💼 ${escapeHtml(p.occu)}</span></div>` : ''}
           ${p.note ? `<div class="bg-white p-3 rounded-xl border border-slate-200/70 sm:col-span-2 whitespace-pre-line text-slate-600">${escapeHtml(p.note)}</div>` : ''}
         </div>
       `}
     </section>
 
-    <!-- 2. FAMILLE PROCHE -->
     <section class="bg-white border border-slate-200 rounded-2xl p-4 space-y-3 text-xs">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500">👨‍👩‍👧‍👦 Cellule familiale</h3>
@@ -4190,26 +3917,13 @@ function renderFicheBody() {
           </div>
         ` : ''}
       </div>
-
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
         <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/70 space-y-1.5">
           <div class="text-[10.5px] font-bold uppercase text-slate-400">Parents</div>
           ${ficheEditMode ? `
             <div class="space-y-1.5">
-              <div class="flex items-center gap-1.5">
-                <span class="w-12 text-slate-500 font-semibold">Père :</span>
-                <select onchange="linkExistingParent('${ea(p.id)}', 'father', this.value)" class="flex-1 px-2 py-1 rounded-lg border border-slate-200 bg-white">
-                  <option value="">-- Aucun --</option>
-                  ${allOtherPeople.map(x => `<option value="${ea(x.id)}" ${x.id === father ? 'selected' : ''}>${escapeHtml(fullName(x))}</option>`).join('')}
-                </select>
-              </div>
-              <div class="flex items-center gap-1.5">
-                <span class="w-12 text-slate-500 font-semibold">Mère :</span>
-                <select onchange="linkExistingParent('${ea(p.id)}', 'mother', this.value)" class="flex-1 px-2 py-1 rounded-lg border border-slate-200 bg-white">
-                  <option value="">-- Aucune --</option>
-                  ${allOtherPeople.map(x => `<option value="${ea(x.id)}" ${x.id === mother ? 'selected' : ''}>${escapeHtml(fullName(x))}</option>`).join('')}
-                </select>
-              </div>
+              <div class="flex items-center gap-1.5"><span class="w-12 text-slate-500 font-semibold">Père :</span><select onchange="linkExistingParent('${ea(p.id)}', 'father', this.value)" class="flex-1 px-2 py-1 rounded-lg border border-slate-200 bg-white"><option value="">-- Aucun --</option>${allOtherPeople.map(x => `<option value="${ea(x.id)}" ${x.id === father ? 'selected' : ''}>${escapeHtml(fullName(x))}</option>`).join('')}</select></div>
+              <div class="flex items-center gap-1.5"><span class="w-12 text-slate-500 font-semibold">Mère :</span><select onchange="linkExistingParent('${ea(p.id)}', 'mother', this.value)" class="flex-1 px-2 py-1 rounded-lg border border-slate-200 bg-white"><option value="">-- Aucune --</option>${allOtherPeople.map(x => `<option value="${ea(x.id)}" ${x.id === mother ? 'selected' : ''}>${escapeHtml(fullName(x))}</option>`).join('')}</select></div>
             </div>
           ` : `
             <div class="space-y-1">
@@ -4218,168 +3932,40 @@ function renderFicheBody() {
             </div>
           `}
         </div>
-
         <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/70 space-y-1.5">
           <div class="text-[10.5px] font-bold uppercase text-slate-400">Fratrie (${siblings.length})</div>
-          ${siblings.length ? `
-            <div class="flex flex-wrap gap-1.5">
-              ${siblings.map(sid => `
-                <span class="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-white border border-slate-200 font-semibold">
-                  <button onclick="openFullFiche('${ea(sid)}', false)" class="hover:text-orange-600">${escapeHtml(fullName(IND()[sid]))}</button>
-                  ${ficheEditMode ? `<button onclick="unlinkSibling('${ea(p.id)}', '${ea(sid)}')" title="Détacher" class="text-rose-500 hover:text-rose-700 ml-1">✕</button>` : ''}
-                </span>
-              `).join('')}
-            </div>
-          ` : '<div class="text-slate-400">Aucun frère ou sœur enregistré.</div>'}
+          ${siblings.length ? `<div class="flex flex-wrap gap-1.5">${siblings.map(sid => `<span class="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-white border border-slate-200 font-semibold"><button onclick="openFullFiche('${ea(sid)}', false)" class="hover:text-orange-600">${escapeHtml(fullName(IND()[sid]))}</button>${ficheEditMode ? `<button onclick="unlinkSibling('${ea(p.id)}', '${ea(sid)}')" class="text-rose-500 hover:text-rose-700 ml-1">✕</button>` : ''}</span>`).join('')}</div>` : '<div class="text-slate-400">Aucun frère ou sœur enregistré.</div>'}
         </div>
       </div>
-
-      ${spouses.length ? `
-        <div class="space-y-2 pt-1">
-          <div class="text-[10.5px] font-bold uppercase text-slate-400">Unions &amp; Enfants</div>
-          ${spouses.map(({ spouseId, famId }) => {
-            const sp = IND()[spouseId];
-            const fam = FAM()[famId];
-            const kids = getOrderedChildrenOfFam(famId);
-            return `
-              <div class="p-3 rounded-xl bg-orange-50/50 border border-orange-200/80 space-y-2">
-                <div class="flex flex-wrap items-center justify-between gap-2">
-                  <button onclick="openFullFiche('${ea(spouseId)}', false)" class="font-bold text-slate-900 hover:text-orange-700">💍 ${escapeHtml(fullName(sp))}</button>
-                  <span class="text-[11px] text-slate-500">${escapeHtml(fam?.marr?.date || '')} ${fam?.marr?.place ? `(${escapeHtml(fam.marr.place)})` : ''}</span>
-                </div>
-                ${kids.length ? `
-                  <div class="flex flex-wrap gap-1.5 pt-1">
-                    ${kids.map(cid => `<button onclick="openFullFiche('${ea(cid)}', false)" class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:border-orange-400 font-semibold text-[11px]">👶 ${escapeHtml(fullName(IND()[cid]))}</button>`).join('')}
-                  </div>
-                ` : '<div class="text-[11px] text-slate-400">Aucun enfant enregistré pour cette union.</div>'}
-              </div>
-            `;
-          }).join('')}
-        </div>
-      ` : ''}
+      ${spouses.length ? `<div class="space-y-2 pt-1"><div class="text-[10.5px] font-bold uppercase text-slate-400">Unions &amp; Enfants</div>${spouses.map(({ spouseId, famId }) => {
+        const sp = IND()[spouseId];
+        const fam = FAM()[famId];
+        const kids = getOrderedChildrenOfFam(famId);
+        return `<div class="p-3 rounded-xl bg-orange-50/50 border border-orange-200/80 space-y-2"><div class="flex flex-wrap items-center justify-between gap-2"><button onclick="openFullFiche('${ea(spouseId)}', false)" class="font-bold text-slate-900 hover:text-orange-700">💍 ${escapeHtml(fullName(sp))}</button><span class="text-[11px] text-slate-500">${escapeHtml(fam?.marr?.date || '')}</span></div>${kids.length ? `<div class="flex flex-wrap gap-1.5 pt-1">${kids.map(cid => `<button onclick="openFullFiche('${ea(cid)}', false)" class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:border-orange-400 font-semibold text-[11px]">👶 ${escapeHtml(fullName(IND()[cid]))}</button>`).join('')}</div>` : ''}</div>`;
+      }).join('')}</div>` : ''}
     </section>
 
-    <!-- 3. PREUVES JUSTIFICATIVES, PHOTOS & VIDÉOS -->
-    <section class="bg-white border border-slate-200 rounded-2xl p-4 space-y-3 text-xs">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500">📜 Preuves justificatives, Photos &amp; Vidéos (${(p.documents || []).length})</h3>
-        ${ficheEditMode ? `
-          <label class="px-3 py-1.5 rounded-xl bg-orange-600 hover:bg-orange-700 text-white font-semibold cursor-pointer shadow-2xs">
-            + Ajouter acte / photo / vidéo
-            <input type="file" accept="image/*,video/*" multiple onchange="handleDocumentUpload(event)" class="hidden" />
-          </label>
-        ` : ''}
-      </div>
-
-      ${(p.documents && p.documents.length) ? `
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-          ${p.documents.map((docItem, idx) => {
-            const isVid = docItem.mediaType === 'video' || String(docItem.dataUrl || '').startsWith('data:video/');
-            return `
-              <div class="rounded-xl border border-slate-200 bg-slate-50/70 overflow-hidden flex flex-col">
-                ${docItem.dataUrl ? (isVid
-                  ? `<div onclick="openDocPreview('${ea(docItem.title)}', '${ea(docItem.dataUrl)}', 'video')" class="h-32 bg-slate-900 text-white flex flex-col items-center justify-center cursor-pointer hover:bg-slate-800 transition"><span class="text-2xl">🎬</span><span class="text-[11px] font-semibold mt-1">Lire la vidéo</span></div>`
-                  : `<img src="${ea(docItem.dataUrl)}" alt="${ea(docItem.title)}" onclick="openDocPreview('${ea(docItem.title)}', '${ea(docItem.dataUrl)}', 'image')" class="h-32 w-full object-cover cursor-pointer hover:opacity-90 transition" />`
-                ) : `
-                  <div class="h-32 bg-amber-50 border-b border-amber-200 p-3 flex flex-col items-center justify-center text-center gap-1.5">
-                    <span class="text-xl">📎</span>
-                    <span class="text-[10.5px] font-semibold text-amber-900">Fichier GEDCOM non chargé</span>
-                    ${ficheEditMode ? `
-                      <label class="px-2.5 py-1 rounded-lg bg-amber-600 hover:bg-amber-700 text-white text-[10.5px] font-bold cursor-pointer">
-                        Rattacher le fichier
-                        <input type="file" accept="image/*,video/*" onchange="attachMediaToExistingDoc(${idx}, event)" class="hidden" />
-                      </label>
-                    ` : ''}
-                  </div>
-                `}
-                <div class="p-2.5 space-y-1 flex-1">
-                  ${ficheEditMode ? `
-                    <input type="text" value="${ea(docItem.title || '')}" oninput="updateDocumentField(${idx}, 'title', this.value)" class="w-full px-2 py-1 rounded border border-slate-200 bg-white font-bold text-[11px]" />
-                    <div class="flex gap-1">
-                      <input type="text" value="${ea(docItem.category || '')}" placeholder="Catégorie" oninput="updateDocumentField(${idx}, 'category', this.value)" class="flex-1 px-2 py-1 rounded border border-slate-200 bg-white text-[10.5px]" />
-                      <input type="text" value="${ea(docItem.date || '')}" placeholder="Date" oninput="updateDocumentField(${idx}, 'date', this.value)" class="w-20 px-2 py-1 rounded border border-slate-200 bg-white text-[10.5px]" />
-                    </div>
-                    <button onclick="deleteDocument(${idx})" class="text-[10.5px] text-rose-600 hover:underline font-semibold pt-1">🗑️ Supprimer</button>
-                  ` : `
-                    <div class="font-bold text-slate-900 truncate">${escapeHtml(docItem.title || 'Document')}</div>
-                    <div class="text-[10.5px] text-slate-500">${escapeHtml(docItem.category || '')} ${docItem.date ? `• ${escapeHtml(docItem.date)}` : ''}</div>
-                    ${docItem.note ? `<div class="text-[10px] text-slate-500 mt-1">${escapeHtml(docItem.note)}</div>` : ''}
-                  `}
-                </div>
-              </div>
-            `;
-          }).join('')}
-        </div>
-      ` : '<div class="text-slate-400">Aucune pièce justificative, photo ou vidéo ajoutée pour le moment.</div>'}
-    </section>
-
-    <!-- 4. FRISE CHRONOLOGIQUE DE VIE -->
     <section class="bg-white border border-slate-200 rounded-2xl p-4 space-y-3 text-xs">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500">⏳ Frise chronologique &amp; Étapes de vie</h3>
-        ${ficheEditMode ? `
-          <div class="flex gap-1.5">
-            <button onclick="addLifeEvent('move')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 font-semibold text-slate-700">+ Déménagement</button>
-            <button onclick="addLifeEvent('job')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 font-semibold text-slate-700">+ Métier / Étape</button>
-          </div>
-        ` : ''}
+        ${ficheEditMode ? `<div class="flex gap-1.5"><button onclick="addLifeEvent('move')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 font-semibold text-slate-700">+ Déménagement</button><button onclick="addLifeEvent('job')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 font-semibold text-slate-700">+ Métier / Étape</button></div>` : ''}
       </div>
-
-      ${ficheEditMode && (p.events || []).length ? `
-        <div class="space-y-2 pb-2 border-b border-slate-100">
-          ${p.events.map((ev, i) => `
-            <div class="flex flex-wrap items-center gap-1.5 bg-slate-50 p-2 rounded-xl border border-slate-200">
-              <input type="text" value="${ea(ev.label || '')}" placeholder="Événement" oninput="updateLifeEvent(${i}, 'label', this.value)" class="flex-1 min-w-[130px] px-2 py-1 rounded border border-slate-200 bg-white font-semibold" />
-              <input type="text" value="${ea(ev.date || '')}" placeholder="Date / Année" oninput="updateLifeEvent(${i}, 'date', this.value)" class="w-28 px-2 py-1 rounded border border-slate-200 bg-white" />
-              <input type="text" value="${ea(ev.place || '')}" placeholder="Lieu" oninput="updateLifeEvent(${i}, 'place', this.value)" class="w-36 px-2 py-1 rounded border border-slate-200 bg-white" />
-              <button onclick="deleteLifeEvent(${i})" class="px-2 py-1 rounded bg-rose-100 text-rose-700 font-bold">✕</button>
-            </div>
-          `).join('')}
-        </div>
-      ` : ''}
-
-      ${timeline.length ? `
-        <div class="relative pl-4 border-l-2 border-orange-200 space-y-2.5">
-          ${timeline.map(item => `
-            <div class="p-2.5 rounded-xl border ${item.color} flex items-center justify-between gap-2">
-              <div class="flex items-center gap-2 min-w-0">
-                <span class="text-base shrink-0">${item.icon}</span>
-                <div class="min-w-0">
-                  <div class="font-bold truncate">${escapeHtml(item.title)}</div>
-                  ${item.place ? `<div class="text-[10.5px] opacity-80 truncate">📍 ${escapeHtml(item.place)}</div>` : ''}
-                </div>
-              </div>
-              <div class="text-right shrink-0">
-                <div class="text-[11px] font-bold">${escapeHtml(item.date || '')}</div>
-                ${item.ageLabel ? `<div class="text-[10px] font-extrabold px-1.5 py-0.2 rounded-full bg-white/80 text-orange-700 inline-block mt-0.5">${escapeHtml(item.ageLabel)}</div>` : ''}
-              </div>
-            </div>
-          `).join('')}
-        </div>
-      ` : '<div class="text-slate-400">Aucun événement daté sur la frise.</div>'}
+      ${timeline.length ? `<div class="relative pl-4 border-l-2 border-orange-200 space-y-2.5">${timeline.map(item => `<div class="p-2.5 rounded-xl border ${item.color} flex items-center justify-between gap-2"><div class="flex items-center gap-2 min-w-0"><span class="text-base shrink-0">${item.icon}</span><div class="min-w-0"><div class="font-bold truncate">${escapeHtml(item.title)}</div>${item.place ? `<div class="text-[10.5px] opacity-80 truncate">📍 ${escapeHtml(item.place)}</div>` : ''}</div></div><div class="text-right shrink-0"><div class="text-[11px] font-bold">${escapeHtml(item.date || '')}</div>${item.ageLabel ? `<div class="text-[10px] font-extrabold px-1.5 py-0.2 rounded-full bg-white/80 text-orange-700 inline-block mt-0.5">${escapeHtml(item.ageLabel)}</div>` : ''}</div></div>`).join('')}</div>` : '<div class="text-slate-400">Aucun événement daté sur la frise.</div>'}
     </section>
 
-    ${ficheEditMode ? `
-      <div class="flex justify-end pt-1">
-        <button onclick="deletePersonById('${ea(p.id)}')" class="px-3.5 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 font-semibold text-xs border border-rose-200">
-          🗑️ Supprimer cette personne de l’arbre
-        </button>
-      </div>
-    ` : ''}
+    ${ficheEditMode ? `<div class="flex justify-end pt-1"><button onclick="deletePersonById('${ea(p.id)}')" class="px-3.5 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 font-semibold text-xs border border-rose-200">🗑️ Supprimer cette personne</button></div>` : ''}
   `;
 }
 
 // ============================================================================
-// RECHERCHE RAPIDE & IMPORT / EXPORT GEDCOM / JSON
+// RECHERCHE RAPIDE & IMPORT / EXPORT
 // ============================================================================
 function handleQuickSearch(queryStr) {
   const boxes = [document.getElementById('search-results'), document.getElementById('search-results-mobile')].filter(Boolean);
   if (!boxes.length) return;
   const q = String(queryStr || '').trim().toLowerCase();
-  if (!q) {
-    boxes.forEach(b => b.classList.add('hidden'));
-    return;
-  }
+  if (!q) { boxes.forEach(b => b.classList.add('hidden')); return; }
+
   const matches = Object.values(IND())
     .filter(p => fullName(p).toLowerCase().includes(q) || (p.birt?.place || '').toLowerCase().includes(q) || (p.occu || '').toLowerCase().includes(q))
     .slice(0, 15);
@@ -4388,28 +3974,20 @@ function handleQuickSearch(queryStr) {
     ? `<div class="px-3 py-2.5 text-xs text-slate-400">Aucun résultat pour « ${escapeHtml(queryStr)} »</div>`
     : matches.map(p => {
       const datesOrPlace = formatLifeDatesShort(p) || p.birt?.place || '';
-      return `
-      <button type="button" onclick="selectSearchResult('${ea(p.id)}')" class="w-full text-left px-3 py-2.5 hover:bg-orange-50 flex flex-col gap-0.5 text-xs">
-        <div class="font-bold text-slate-900 leading-snug break-words">${escapeHtml(fullName(p))}</div>
-        <div class="text-[11px] font-semibold text-orange-600 leading-snug whitespace-normal break-words">${escapeHtml(computeRelationshipToRoot(p.id))}</div>
-        ${datesOrPlace ? `<div class="text-[10.5px] text-slate-500">${escapeHtml(datesOrPlace)}</div>` : ''}
-      </button>
-    `;
+      return `<button type="button" onclick="selectSearchResult('${ea(p.id)}')" class="w-full text-left px-3 py-2.5 hover:bg-orange-50 flex flex-col gap-0.5 text-xs"><div class="font-bold text-slate-900 leading-snug break-words">${escapeHtml(fullName(p))}</div><div class="text-[11px] font-semibold text-orange-600 leading-snug whitespace-normal break-words">${escapeHtml(computeRelationshipToRoot(p.id))}</div>${datesOrPlace ? `<div class="text-[10.5px] text-slate-500">${escapeHtml(datesOrPlace)}</div>` : ''}</button>`;
     }).join('');
 
-  boxes.forEach(b => {
-    b.innerHTML = html;
-    b.classList.remove('hidden');
-  });
+  boxes.forEach(b => { b.innerHTML = html; b.classList.remove('hidden'); });
 }
 
 function selectSearchResult(pid) {
   document.getElementById('search-results')?.classList.add('hidden');
   document.getElementById('search-results-mobile')?.classList.add('hidden');
   selectPerson(pid);
-  if (viewMode === 'radial') {
+  if (viewMode === 'radial' || viewMode === 'hourglass') {
     setRadialCenter(pid);
-    zoomBy(1.35);
+    const zoomLevel = window.innerWidth < 640 ? 0.92 : 1.12;
+    centerOnPerson(pid, zoomLevel);
   } else {
     const zoomLevel = window.innerWidth < 640 ? 0.95 : 1.18;
     centerOnPerson(pid, zoomLevel);
@@ -4434,9 +4012,8 @@ function downloadTextFile(filename, content, mime = 'text/plain;charset=utf-8') 
 
 function exportGedcomFile() {
   document.getElementById('export-menu')?.classList.add('hidden');
-  const ged = generateGedcom();
-  downloadTextFile(`heritree_complet_${new Date().toISOString().slice(0, 10)}.ged`, ged);
-  showToast('GEDCOM enrichi (photos, actes & étapes) exporté !');
+  downloadTextFile(`heritree_complet_${new Date().toISOString().slice(0, 10)}.ged`, generateGedcom());
+  showToast('GEDCOM enrichi exporté !');
 }
 
 function exportJsonFile() {
@@ -4455,15 +4032,11 @@ function handleFileImport(event) {
       const content = String(e.target.result || '');
       if (file.name.toLowerCase().endsWith('.json')) {
         const parsed = JSON.parse(content);
-        if (!parsed || !parsed.individuals || !Object.keys(parsed.individuals).length) {
-          throw new Error('Fichier JSON invalide');
-        }
+        if (!parsed || !parsed.individuals || !Object.keys(parsed.individuals).length) throw new Error('Fichier JSON invalide');
         treeData = parsed;
       } else {
         const parsed = parseGedcom(content);
-        if (!Object.keys(parsed.individuals).length) {
-          throw new Error('Aucune personne trouvée dans ce fichier GEDCOM');
-        }
+        if (!Object.keys(parsed.individuals).length) throw new Error('Aucune personne trouvée dans ce fichier GEDCOM');
         treeData = parsed;
       }
       normalizeTree();
@@ -4475,7 +4048,6 @@ function handleFileImport(event) {
       refreshSuggestionsBadge();
       showToast(`${Object.keys(IND()).length} personnes importées avec succès !`);
     } catch (err) {
-      console.error('Erreur import :', err);
       showToast(`Erreur lors de l’importation : ${err.message}`);
     } finally {
       event.target.value = '';
@@ -4486,10 +4058,7 @@ function handleFileImport(event) {
 
 async function resetDemoTree() {
   document.getElementById('export-menu')?.classList.add('hidden');
-  const ok = await askConfirm(
-    'Réinitialiser avec l’arbre de démonstration ?',
-    'L’arbre actuel sera remplacé par les données de démonstration.'
-  );
+  const ok = await askConfirm('Réinitialiser avec l’arbre de démonstration ?', 'L’arbre actuel sera remplacé par les données de démonstration.');
   if (!ok) return;
   treeData = parseGedcom(FULL_USER_GEDCOM);
   normalizeTree();
@@ -4504,13 +4073,21 @@ async function resetDemoTree() {
 // ============================================================================
 // INITIALISATION AU CHARGEMENT
 // ============================================================================
-window.addEventListener('DOMContentLoaded', () => {
+window.addEventListener('DOMContentLoaded', async () => {
+  loadGitHubConfig();
   loadTreeFromStorage();
   applyReadOnlyUI();
   initCanvasInteractions();
   setViewMode('organic');
   refreshSuggestionsBadge();
   initCloudSync();
+  if (ghConfig.repo && ghConfig.path) {
+    updateCloudStatusLabel();
+    await fetchFromGitHubFile(true);
+    if (!isReadOnlyMode && ghConfig.sugRepo) await fetchSuggestionsFromGitHub();
+    fitView();
+    startGitHubPolling();
+  }
   checkVisitorWelcomePrompt();
 });
 
@@ -4519,7 +4096,7 @@ window.addEventListener('resize', () => {
 });
 
 // ============================================================================
-// MOTEUR DE PLACEMENT ORGANIQUE SANS CROISEMENT (RÉSEAU)
+// MOTEUR DE PLACEMENT ORGANIQUE (RÉSEAU) & SABLIER FAÇON MYHERITAGE
 // ============================================================================
 window.HeriTreeNetwork = (function () {
   function pav(items) {
@@ -4580,32 +4157,20 @@ window.HeriTreeNetwork = (function () {
         if (p.famc && families[p.famc]) {
           const f = families[p.famc];
           [f.husb, f.wife].forEach(pid => {
-            if (pid && persons[pid] && !gen.has(pid)) {
-              gen.set(pid, g - 1);
-              q.push(pid);
-            }
+            if (pid && persons[pid] && !gen.has(pid)) { gen.set(pid, g - 1); q.push(pid); }
           });
           (f.kids || []).forEach(sid => {
-            if (sid && persons[sid] && !gen.has(sid)) {
-              gen.set(sid, g);
-              q.push(sid);
-            }
+            if (sid && persons[sid] && !gen.has(sid)) { gen.set(sid, g); q.push(sid); }
           });
         }
         (p.fams || []).forEach(fid => {
           const f = families[fid];
           if (!f) return;
           [f.husb, f.wife].forEach(sp => {
-            if (sp && persons[sp] && !gen.has(sp)) {
-              gen.set(sp, g);
-              q.push(sp);
-            }
+            if (sp && persons[sp] && !gen.has(sp)) { gen.set(sp, g); q.push(sp); }
           });
           (f.kids || []).forEach(cid => {
-            if (cid && persons[cid] && !gen.has(cid)) {
-              gen.set(cid, g + 1);
-              q.push(cid);
-            }
+            if (cid && persons[cid] && !gen.has(cid)) { gen.set(cid, g + 1); q.push(cid); }
           });
         });
       }
@@ -4624,7 +4189,6 @@ window.HeriTreeNetwork = (function () {
     const sortedGens = Array.from(rowsMap.keys()).sort((a, b) => a - b);
     const rowOrder = new Map();
 
-    // Construction d'un ordre initial déterministe : parents groupés + fratries avec conjoints sans ascendance au centre
     sortedGens.forEach(g => {
       const ids = [...rowsMap.get(g)].sort();
       const placed = new Set();
@@ -4659,7 +4223,6 @@ window.HeriTreeNetwork = (function () {
           }
         });
 
-        // Règle : conjoint sans ascendance au milieu de la fratrie, conjoint avec ascendance au bord
         const centerUnits = units.filter(u => !u.edgePinned);
         const edgeUnits = units.filter(u => u.edgePinned);
         const arranged = [];
@@ -4669,19 +4232,13 @@ window.HeriTreeNetwork = (function () {
 
         arranged.forEach(u => {
           u.members.forEach(m => {
-            if (!placed.has(m)) {
-              placed.add(m);
-              ordered.push(m);
-            }
+            if (!placed.has(m)) { placed.add(m); ordered.push(m); }
           });
         });
       });
 
       ids.forEach(id => {
-        if (!placed.has(id)) {
-          placed.add(id);
-          ordered.push(id);
-        }
+        if (!placed.has(id)) { placed.add(id); ordered.push(id); }
       });
       rowOrder.set(g, ordered);
     });
@@ -4696,7 +4253,6 @@ window.HeriTreeNetwork = (function () {
       });
     });
 
-    // Tri barycentrique des blocs familiaux (couples indissociables) pour éliminer les croisements de branches éloignées
     const reorderRowByBarycenter = (g, useParents) => {
       const ord = rowOrder.get(g);
       const blocks = [];
@@ -4708,10 +4264,7 @@ window.HeriTreeNetwork = (function () {
         const spFams = (persons[id].fams || []).map(fid => families[fid]).filter(Boolean);
         const spId = spFams.map(f => (f.husb === id ? f.wife : f.husb)).find(x => x && ord.includes(x) && !seen.has(x));
         const members = [id];
-        if (spId) {
-          seen.add(spId);
-          members.push(spId);
-        }
+        if (spId) { seen.add(spId); members.push(spId); }
 
         const refs = [];
         members.forEach(m => {
@@ -4741,9 +4294,7 @@ window.HeriTreeNetwork = (function () {
       rowOrder.set(g, nextOrd);
     };
 
-    // Passes d'attraction haut/bas + réordonnancement anti-croisement
     for (let iter = 0; iter < 10; iter++) {
-      // Descente : aligner les enfants sous leurs parents
       for (let idx = 1; idx < sortedGens.length; idx++) {
         const g = sortedGens[idx];
         reorderRowByBarycenter(g, true);
@@ -4769,7 +4320,6 @@ window.HeriTreeNetwork = (function () {
         solved.forEach((v, k) => xPos.set(k, v));
       }
 
-      // Montée : aligner les parents au-dessus de leurs enfants
       for (let idx = sortedGens.length - 2; idx >= 0; idx--) {
         const g = sortedGens[idx];
         reorderRowByBarycenter(g, false);
@@ -4792,7 +4342,6 @@ window.HeriTreeNetwork = (function () {
       }
     }
 
-    // Centrage horizontal global autour de 0
     let allMin = Infinity, allMax = -Infinity;
     xPos.forEach(v => {
       if (v < allMin) allMin = v;
@@ -4803,11 +4352,7 @@ window.HeriTreeNetwork = (function () {
     const nodes = [];
     sortedGens.forEach(g => {
       rowOrder.get(g).forEach(id => {
-        nodes.push({
-          id,
-          x: (xPos.get(id) || 0) + shiftX,
-          y: g * rowHeight
-        });
+        nodes.push({ id, x: (xPos.get(id) || 0) + shiftX, y: g * rowHeight });
       });
     });
 
@@ -4821,7 +4366,214 @@ window.HeriTreeNetwork = (function () {
     return { nodes, links };
   }
 
-  return { networkLayout };
+  function hourglassLayout({ persons, families }, centerId, opts = {}) {
+    const widthOf = opts.widthOf || (() => 165);
+    const expandedBranches = opts.expandedBranches || new Set();
+    const padX = 28;
+    const rowHeight = 148;
+    const visibleIds = new Set([centerId]);
+    const expandBadges = [];
+    const posX = new Map();
+    const posY = new Map();
+
+    const getParents = (pid) => {
+      const fc = persons[pid]?.famc;
+      if (!fc || !families[fc]) return { father: '', mother: '' };
+      return { father: families[fc].husb || '', mother: families[fc].wife || '' };
+    };
+    const getSpouseList = (pid) => {
+      const res = [];
+      (persons[pid]?.fams || []).forEach(fid => {
+        const f = families[fid];
+        if (!f) return;
+        const sp = f.husb === pid ? f.wife : f.husb;
+        if (sp && persons[sp]) res.push({ spouseId: sp, famId: fid });
+      });
+      return res;
+    };
+    const getKids = (fid) => (families[fid]?.children || families[fid]?.kids || []).filter(c => Boolean(persons[c]));
+
+    function measureAncWidth(pid, depth = 0) {
+      if (!pid || !persons[pid] || depth > 6) return 0;
+      const selfW = widthOf(pid) + padX;
+      if (depth === 6) return selfW;
+      const { father, mother } = getParents(pid);
+      const fw = father ? measureAncWidth(father, depth + 1) : 0;
+      const mw = mother ? measureAncWidth(mother, depth + 1) : 0;
+      return Math.max(selfW, fw + mw);
+    }
+
+    function placeAncestors(pid, gen, cx, depth = 0) {
+      if (!pid || !persons[pid] || depth > 6) return;
+      visibleIds.add(pid);
+      posX.set(pid, cx);
+      posY.set(pid, gen * rowHeight);
+      if (depth === 6) return;
+      const { father, mother } = getParents(pid);
+      const fw = father ? measureAncWidth(father, depth + 1) : 0;
+      const mw = mother ? measureAncWidth(mother, depth + 1) : 0;
+      if (father && mother) {
+        const total = fw + mw;
+        placeAncestors(father, gen - 1, cx - total / 2 + fw / 2, depth + 1);
+        placeAncestors(mother, gen - 1, cx + total / 2 - mw / 2, depth + 1);
+      } else if (father) {
+        placeAncestors(father, gen - 1, cx - 45, depth + 1);
+      } else if (mother) {
+        placeAncestors(mother, gen - 1, cx + 45, depth + 1);
+      }
+    }
+
+    function measureDescWidth(pid, depth = 0) {
+      if (!pid || !persons[pid] || depth > 5) return 0;
+      const spouses = getSpouseList(pid);
+      const primarySp = spouses[0]?.spouseId || '';
+      const selfW = widthOf(pid) + (primarySp ? widthOf(primarySp) + 18 : 0) + padX;
+      if (depth === 5) return selfW;
+      const kids = spouses[0] ? getKids(spouses[0].famId) : [];
+      const kidsW = kids.reduce((acc, k) => acc + measureDescWidth(k, depth + 1), 0);
+      return Math.max(selfW, kidsW);
+    }
+
+    function placeDescendants(pid, gen, cx, depth = 0) {
+      if (!pid || !persons[pid] || depth > 5) return;
+      const spouses = getSpouseList(pid);
+      const primarySp = spouses[0]?.spouseId || '';
+      visibleIds.add(pid);
+      if (primarySp) {
+        visibleIds.add(primarySp);
+        const w1 = widthOf(pid);
+        const w2 = widthOf(primarySp);
+        const gap = 18;
+        const totalPair = w1 + w2 + gap;
+        posX.set(pid, cx - totalPair / 2 + w1 / 2);
+        posY.set(pid, gen * rowHeight);
+        posX.set(primarySp, cx + totalPair / 2 - w2 / 2);
+        posY.set(primarySp, gen * rowHeight);
+      } else {
+        posX.set(pid, cx);
+        posY.set(pid, gen * rowHeight);
+      }
+
+      if (depth === 5 || !spouses[0]) return;
+      const kids = getKids(spouses[0].famId);
+      if (!kids.length) return;
+      const widths = kids.map(k => measureDescWidth(k, depth + 1));
+      const totalW = widths.reduce((a, b) => a + b, 0);
+      let cursor = cx - totalW / 2;
+      kids.forEach((k, i) => {
+        placeDescendants(k, gen + 1, cursor + widths[i] / 2, depth + 1);
+        cursor += widths[i];
+      });
+    }
+
+    placeDescendants(centerId, 0, 0, 0);
+    const { father: rootF, mother: rootM } = getParents(centerId);
+    const fw = rootF ? measureAncWidth(rootF, 1) : 0;
+    const mw = rootM ? measureAncWidth(rootM, 1) : 0;
+    if (rootF && rootM) {
+      const total = fw + mw;
+      placeAncestors(rootF, -1, -total / 2 + fw / 2, 1);
+      placeAncestors(rootM, -1, total / 2 - mw / 2, 1);
+    } else if (rootF) {
+      placeAncestors(rootF, -1, -60, 1);
+    } else if (rootM) {
+      placeAncestors(rootM, -1, 60, 1);
+    }
+
+    const centerFc = persons[centerId]?.famc;
+    const siblings = (centerFc && families[centerFc]) ? getKids(centerFc).filter(s => s !== centerId) : [];
+    const primarySpId = getSpouseList(centerId)[0]?.spouseId || '';
+    const spParents = primarySpId ? getParents(primarySpId) : { father: '', mother: '' };
+    const hasInLaws = Boolean(spParents.father || spParents.mother);
+
+    let row0MinX = Infinity, row0MaxX = -Infinity;
+    visibleIds.forEach(id => {
+      if (posY.get(id) === 0) {
+        const hw = widthOf(id) / 2;
+        row0MinX = Math.min(row0MinX, posX.get(id) - hw);
+        row0MaxX = Math.max(row0MaxX, posX.get(id) + hw);
+      }
+    });
+
+    if (siblings.length) {
+      const isExp = expandedBranches.has('siblings');
+      expandBadges.push({
+        branchKey: 'siblings',
+        oppositeKeys: ['inlaws'],
+        x: row0MinX - 24,
+        y: 0,
+        label: `+${siblings.length}`,
+        expanded: isExp,
+        title: isExp ? 'Replier la fratrie' : `Afficher ${siblings.length} frère(s)/sœur(s)`
+      });
+      if (isExp) {
+        let cursorX = row0MinX - 48;
+        siblings.slice().reverse().forEach(sid => {
+          const w = widthOf(sid);
+          const cx = cursorX - w / 2;
+          visibleIds.add(sid);
+          posX.set(sid, cx);
+          posY.set(sid, 0);
+          cursorX -= (w + padX);
+        });
+      }
+    }
+
+    if (hasInLaws && primarySpId) {
+      const isExp = expandedBranches.has('inlaws');
+      expandBadges.push({
+        branchKey: 'inlaws',
+        oppositeKeys: ['siblings'],
+        x: posX.get(primarySpId),
+        y: -36,
+        label: '+2',
+        expanded: isExp,
+        title: isExp ? 'Replier les beaux-parents' : 'Afficher les parents du conjoint (replie la fratrie)'
+      });
+      if (isExp) {
+        let maxAncRight = -Infinity;
+        visibleIds.forEach(id => {
+          if (posY.get(id) < 0) maxAncRight = Math.max(maxAncRight, posX.get(id) + widthOf(id) / 2);
+        });
+        const baseRight = Math.max(posX.get(primarySpId) + 120, maxAncRight + 60);
+        if (spParents.father && persons[spParents.father]) {
+          visibleIds.add(spParents.father);
+          posX.set(spParents.father, baseRight + widthOf(spParents.father) / 2);
+          posY.set(spParents.father, -rowHeight);
+        }
+        if (spParents.mother && persons[spParents.mother]) {
+          const offset = spParents.father ? widthOf(spParents.father) + padX : 0;
+          visibleIds.add(spParents.mother);
+          posX.set(spParents.mother, baseRight + offset + widthOf(spParents.mother) / 2);
+          posY.set(spParents.mother, -rowHeight);
+        }
+      }
+    }
+
+    const nodes = Array.from(visibleIds).map(id => ({
+      id,
+      x: posX.get(id) || 0,
+      y: posY.get(id) || 0
+    }));
+
+    const links = Object.values(families)
+      .filter(f => {
+        const hVis = f.husb && visibleIds.has(f.husb);
+        const wVis = f.wife && visibleIds.has(f.wife);
+        const kVis = (f.children || f.kids || []).some(k => visibleIds.has(k));
+        return (hVis && wVis) || ((hVis || wVis) && kVis);
+      })
+      .map(f => ({
+        id: f.id,
+        husb: visibleIds.has(f.husb) ? f.husb : '',
+        wife: visibleIds.has(f.wife) ? f.wife : '',
+        kids: (f.children || f.kids || []).filter(k => visibleIds.has(k))
+      }));
+
+    return { nodes, links, expandBadges };
+  }
+
+  return { networkLayout, hourglassLayout };
 })();
 </script>
 </body>
