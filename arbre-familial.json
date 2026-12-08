@@ -7262,29 +7262,6 @@
       "fams": [
         "F22"
       ]
-    },
-    "I293": {
-      "id": "I293",
-      "given": "Gabriel",
-      "surname": "Renaud",
-      "sex": "M",
-      "birt": {
-        "date": "",
-        "place": ""
-      },
-      "deat": {
-        "status": false,
-        "date": "",
-        "place": "",
-        "cause": ""
-      },
-      "occu": "",
-      "note": "",
-      "photo": "",
-      "documents": [],
-      "events": [],
-      "famc": "F113",
-      "fams": []
     }
   },
   "families": {
@@ -9250,9 +9227,7 @@
       "id": "F113",
       "husb": "I500001",
       "wife": "",
-      "children": [
-        "I293"
-      ],
+      "children": [],
       "unionType": "marriage",
       "marr": {
         "date": "",
