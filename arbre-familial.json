@@ -26,7 +26,9 @@
       "documents": [],
       "events": [],
       "famc": "F500001",
-      "fams": []
+      "fams": [
+        "F113"
+      ]
     },
     "I500002": {
       "id": "I500002",
@@ -7260,6 +7262,29 @@
       "fams": [
         "F22"
       ]
+    },
+    "I293": {
+      "id": "I293",
+      "given": "Gabriel",
+      "surname": "Renaud",
+      "sex": "M",
+      "birt": {
+        "date": "",
+        "place": ""
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "F113",
+      "fams": []
     }
   },
   "families": {
@@ -9210,6 +9235,23 @@
       "wife": "I42",
       "children": [
         "I39"
+      ],
+      "unionType": "marriage",
+      "marr": {
+        "date": "",
+        "place": ""
+      },
+      "div": {
+        "date": "",
+        "place": ""
+      }
+    },
+    "F113": {
+      "id": "F113",
+      "husb": "I500001",
+      "wife": "",
+      "children": [
+        "I293"
       ],
       "unionType": "marriage",
       "marr": {
