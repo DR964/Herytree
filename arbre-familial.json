@@ -7453,6 +7453,29 @@
       "events": [],
       "famc": "F22",
       "fams": []
+    },
+    "I301": {
+      "id": "I301",
+      "given": "Victor Prosper",
+      "surname": "Bagary",
+      "sex": "M",
+      "birt": {
+        "date": "01/04/1843",
+        "place": "Gentilly"
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "F22",
+      "fams": []
     }
   },
   "families": {
@@ -9405,7 +9428,8 @@
         "I39",
         "I293",
         "I294",
-        "I300"
+        "I300",
+        "I301"
       ],
       "unionType": "marriage",
       "marr": {
