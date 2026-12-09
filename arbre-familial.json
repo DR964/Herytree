@@ -6585,29 +6585,6 @@
       "famc": "F500112",
       "fams": []
     },
-    "I18": {
-      "id": "I18",
-      "given": "Jean Pierre Marie Antoine",
-      "surname": "Caillet",
-      "sex": "M",
-      "birt": {
-        "date": "",
-        "place": ""
-      },
-      "deat": {
-        "status": false,
-        "date": "",
-        "place": "",
-        "cause": ""
-      },
-      "occu": "",
-      "note": "",
-      "photo": "",
-      "documents": [],
-      "events": [],
-      "famc": "F5",
-      "fams": []
-    },
     "I19": {
       "id": "I19",
       "given": "Marie Clémentine",
@@ -9198,7 +9175,6 @@
       "wife": "I9",
       "children": [
         "I10",
-        "I18",
         "I20"
       ],
       "unionType": "marriage",
