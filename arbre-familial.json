@@ -7333,6 +7333,31 @@
       "documents": [],
       "events": [],
       "famc": "F114",
+      "fams": [
+        "F115"
+      ]
+    },
+    "I296": {
+      "id": "I296",
+      "given": "Alice",
+      "surname": "Bagary",
+      "sex": "F",
+      "birt": {
+        "date": "20/05/1888",
+        "place": "Paris 14e"
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "F115",
       "fams": []
     }
   },
@@ -9318,6 +9343,23 @@
       "wife": "",
       "children": [
         "I295"
+      ],
+      "unionType": "marriage",
+      "marr": {
+        "date": "",
+        "place": ""
+      },
+      "div": {
+        "date": "",
+        "place": ""
+      }
+    },
+    "F115": {
+      "id": "F115",
+      "husb": "",
+      "wife": "I295",
+      "children": [
+        "I296"
       ],
       "unionType": "marriage",
       "marr": {
