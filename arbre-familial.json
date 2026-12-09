@@ -7524,29 +7524,6 @@
       "events": [],
       "famc": "F2",
       "fams": []
-    },
-    "I304": {
-      "id": "I304",
-      "given": "Ernest Théophile",
-      "surname": "Caillet",
-      "sex": "M",
-      "birt": {
-        "date": "27/01/1864",
-        "place": "Chenay"
-      },
-      "deat": {
-        "status": false,
-        "date": "",
-        "place": "",
-        "cause": ""
-      },
-      "occu": "",
-      "note": "",
-      "photo": "",
-      "documents": [],
-      "events": [],
-      "famc": "F5",
-      "fams": []
     }
   },
   "families": {
@@ -9222,8 +9199,7 @@
       "children": [
         "I10",
         "I18",
-        "I20",
-        "I304"
+        "I20"
       ],
       "unionType": "marriage",
       "marr": {
