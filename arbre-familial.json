@@ -7524,29 +7524,6 @@
       "events": [],
       "famc": "F2",
       "fams": []
-    },
-    "I304": {
-      "id": "I304",
-      "given": "Marie Félicie Joséphine",
-      "surname": "Caillet",
-      "sex": "F",
-      "birt": {
-        "date": "07/06/1862",
-        "place": "Chenay"
-      },
-      "deat": {
-        "status": false,
-        "date": "",
-        "place": "",
-        "cause": ""
-      },
-      "occu": "",
-      "note": "",
-      "photo": "",
-      "documents": [],
-      "events": [],
-      "famc": "F2",
-      "fams": []
     }
   },
   "families": {
@@ -9168,8 +9145,7 @@
         "I6",
         "I33",
         "I37",
-        "I303",
-        "I304"
+        "I303"
       ],
       "unionType": "marriage",
       "marr": {
