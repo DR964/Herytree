@@ -7227,7 +7227,7 @@
       "photo": "",
       "documents": [],
       "events": [],
-      "famc": "",
+      "famc": "F116",
       "fams": [
         "F22"
       ]
@@ -7405,6 +7405,31 @@
       "events": [],
       "famc": "F115",
       "fams": []
+    },
+    "I299": {
+      "id": "I299",
+      "given": "François Honoré",
+      "surname": "Bagary",
+      "sex": "M",
+      "birt": {
+        "date": "",
+        "place": ""
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "",
+      "fams": [
+        "F116"
+      ]
     }
   },
   "families": {
@@ -9408,6 +9433,23 @@
         "I296",
         "I297",
         "I298"
+      ],
+      "unionType": "marriage",
+      "marr": {
+        "date": "",
+        "place": ""
+      },
+      "div": {
+        "date": "",
+        "place": ""
+      }
+    },
+    "F116": {
+      "id": "F116",
+      "husb": "I299",
+      "wife": "",
+      "children": [
+        "I41"
       ],
       "unionType": "marriage",
       "marr": {
