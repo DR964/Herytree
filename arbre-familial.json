@@ -7359,6 +7359,29 @@
       "events": [],
       "famc": "F115",
       "fams": []
+    },
+    "I297": {
+      "id": "I297",
+      "given": "Eugénie",
+      "surname": "Bagary",
+      "sex": "F",
+      "birt": {
+        "date": "14/10/1890",
+        "place": "Paris 14e"
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "F115",
+      "fams": []
     }
   },
   "families": {
@@ -9359,7 +9382,8 @@
       "husb": "",
       "wife": "I295",
       "children": [
-        "I296"
+        "I296",
+        "I297"
       ],
       "unionType": "marriage",
       "marr": {
