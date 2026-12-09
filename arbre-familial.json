@@ -7430,6 +7430,29 @@
       "fams": [
         "F116"
       ]
+    },
+    "I300": {
+      "id": "I300",
+      "given": "Louis Eugène",
+      "surname": "Bagary",
+      "sex": "M",
+      "birt": {
+        "date": "12/06/1850",
+        "place": "Gentilly"
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "F22",
+      "fams": []
     }
   },
   "families": {
@@ -9381,7 +9404,8 @@
       "children": [
         "I39",
         "I293",
-        "I294"
+        "I294",
+        "I300"
       ],
       "unionType": "marriage",
       "marr": {
