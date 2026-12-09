@@ -7263,6 +7263,29 @@
       "fams": [
         "F22"
       ]
+    },
+    "I293": {
+      "id": "I293",
+      "given": "Edouard Alexandre",
+      "surname": "Bagary",
+      "sex": "M",
+      "birt": {
+        "date": "26/03/1835",
+        "place": "Gentilly"
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "F22",
+      "fams": []
     }
   },
   "families": {
@@ -9212,7 +9235,8 @@
       "husb": "I41",
       "wife": "I42",
       "children": [
-        "I39"
+        "I39",
+        "I293"
       ],
       "unionType": "marriage",
       "marr": {
