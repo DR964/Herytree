@@ -7476,6 +7476,31 @@
       "events": [],
       "famc": "F22",
       "fams": []
+    },
+    "I302": {
+      "id": "I302",
+      "given": "Marie",
+      "surname": "Moltige",
+      "sex": "F",
+      "birt": {
+        "date": "",
+        "place": ""
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "",
+      "fams": [
+        "F116"
+      ]
     }
   },
   "families": {
@@ -9495,7 +9520,7 @@
     "F116": {
       "id": "F116",
       "husb": "I299",
-      "wife": "",
+      "wife": "I302",
       "children": [
         "I41"
       ],
