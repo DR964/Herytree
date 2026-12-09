@@ -7285,7 +7285,9 @@
       "documents": [],
       "events": [],
       "famc": "F22",
-      "fams": []
+      "fams": [
+        "F114"
+      ]
     },
     "I294": {
       "id": "I294",
@@ -7308,6 +7310,29 @@
       "documents": [],
       "events": [],
       "famc": "F22",
+      "fams": []
+    },
+    "I295": {
+      "id": "I295",
+      "given": "Louise Emilie",
+      "surname": "Bagary",
+      "sex": "F",
+      "birt": {
+        "date": "28/07/1866",
+        "place": "Gentilly"
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "F114",
       "fams": []
     }
   },
@@ -9277,6 +9302,23 @@
       "husb": "I500001",
       "wife": "",
       "children": [],
+      "unionType": "marriage",
+      "marr": {
+        "date": "",
+        "place": ""
+      },
+      "div": {
+        "date": "",
+        "place": ""
+      }
+    },
+    "F114": {
+      "id": "F114",
+      "husb": "I293",
+      "wife": "",
+      "children": [
+        "I295"
+      ],
       "unionType": "marriage",
       "marr": {
         "date": "",
