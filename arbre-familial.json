@@ -7382,6 +7382,29 @@
       "events": [],
       "famc": "F115",
       "fams": []
+    },
+    "I298": {
+      "id": "I298",
+      "given": "Eugène",
+      "surname": "Bagary",
+      "sex": "M",
+      "birt": {
+        "date": "20/07/1892",
+        "place": "Paris 14e"
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "F115",
+      "fams": []
     }
   },
   "families": {
@@ -9383,7 +9406,8 @@
       "wife": "I295",
       "children": [
         "I296",
-        "I297"
+        "I297",
+        "I298"
       ],
       "unionType": "marriage",
       "marr": {
