@@ -7501,6 +7501,29 @@
       "fams": [
         "F116"
       ]
+    },
+    "I303": {
+      "id": "I303",
+      "given": "Marie Alphonsine",
+      "surname": "Caillet",
+      "sex": "F",
+      "birt": {
+        "date": "18/06/1869",
+        "place": "Chenay"
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "F2",
+      "fams": []
     }
   },
   "families": {
@@ -9121,7 +9144,8 @@
         "I29",
         "I6",
         "I33",
-        "I37"
+        "I37",
+        "I303"
       ],
       "unionType": "marriage",
       "marr": {
