@@ -7501,6 +7501,31 @@
       "events": [],
       "famc": "F2",
       "fams": []
+    },
+    "I304": {
+      "id": "I304",
+      "given": "Elisabeth Joséphine",
+      "surname": "Houfsart",
+      "sex": "F",
+      "birt": {
+        "date": "~1821",
+        "place": ""
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "",
+      "fams": [
+        "F6"
+      ]
     }
   },
   "families": {
@@ -9190,7 +9215,7 @@
     "F6": {
       "id": "F6",
       "husb": "I11",
-      "wife": "",
+      "wife": "I304",
       "children": [
         "I4",
         "I12"
