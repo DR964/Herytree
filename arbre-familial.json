@@ -7500,7 +7500,9 @@
       "documents": [],
       "events": [],
       "famc": "F2",
-      "fams": []
+      "fams": [
+        "F117"
+      ]
     },
     "I304": {
       "id": "I304",
@@ -7549,6 +7551,31 @@
       "events": [],
       "famc": "F6",
       "fams": []
+    },
+    "I306": {
+      "id": "I306",
+      "given": "Jean Baptiste Albert",
+      "surname": "Jonor",
+      "sex": "M",
+      "birt": {
+        "date": "04/02/1861",
+        "place": ""
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "",
+      "fams": [
+        "F117"
+      ]
     }
   },
   "families": {
@@ -9573,6 +9600,21 @@
       "children": [
         "I41"
       ],
+      "unionType": "marriage",
+      "marr": {
+        "date": "",
+        "place": ""
+      },
+      "div": {
+        "date": "",
+        "place": ""
+      }
+    },
+    "F117": {
+      "id": "F117",
+      "husb": "I306",
+      "wife": "I303",
+      "children": [],
       "unionType": "marriage",
       "marr": {
         "date": "",
