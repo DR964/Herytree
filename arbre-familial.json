@@ -7526,6 +7526,29 @@
       "fams": [
         "F6"
       ]
+    },
+    "I305": {
+      "id": "I305",
+      "given": "Louis",
+      "surname": "Herbillon",
+      "sex": "M",
+      "birt": {
+        "date": "~1840",
+        "place": ""
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "F6",
+      "fams": []
     }
   },
   "families": {
@@ -9218,7 +9241,8 @@
       "wife": "I304",
       "children": [
         "I4",
-        "I12"
+        "I12",
+        "I305"
       ],
       "unionType": "marriage",
       "marr": {
