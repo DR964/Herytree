@@ -5641,7 +5641,7 @@
       },
       "deat": {
         "status": true,
-        "date": "5/02/1852",
+        "date": "5/02/1952",
         "place": "Chenay (51)",
         "cause": ""
       },
@@ -9849,5 +9849,12 @@
       40.3092807,
       -8.1409584
     ]
-  }
+  },
+  "changeLog": [
+    {
+      "ts": 1796996980958,
+      "msg": "Modification deat.date de Henry CAILLET",
+      "via": ""
+    }
+  ]
 }
