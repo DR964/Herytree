@@ -7107,14 +7107,7 @@
           "dataUrl": ""
         }
       ],
-      "events": [
-        {
-          "type": "move",
-          "label": "Résidence au mariage",
-          "date": "1887",
-          "place": "Merfy"
-        }
-      ],
+      "events": [],
       "famc": "F2",
       "fams": [
         "F19"
@@ -10259,6 +10252,11 @@
       "msg": "Modification union (frise)",
       "via": "",
       "n": 3
+    },
+    {
+      "ts": 1796999857732,
+      "msg": "Suppression événement frise",
+      "via": ""
     }
   ]
 }
