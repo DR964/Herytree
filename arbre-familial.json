@@ -7845,7 +7845,7 @@
       "surname": "Juiart/Vuiart",
       "sex": "F",
       "birt": {
-        "date": "",
+        "date": "Vers 1831",
         "place": ""
       },
       "deat": {
@@ -10683,6 +10683,11 @@
     {
       "ts": 1797000677399,
       "msg": "Modification surname de Marguerite Mélanie JUIART VUIART",
+      "via": ""
+    },
+    {
+      "ts": 1797000693228,
+      "msg": "Modification birt.date de Marguerite Mélanie JUIART VUIART",
       "via": ""
     }
   ]
