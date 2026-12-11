@@ -7675,6 +7675,11 @@
               "name": "Alexandre CAILLET",
               "role": "Témoin / Présent",
               "occupation": "Charron"
+            },
+            {
+              "personId": "I4",
+              "name": "Joséphine Claire Léonie HERBILLON",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "Vigneronne",
@@ -7786,6 +7791,11 @@
               "name": "Alexandre CAILLET",
               "role": "Témoin / Présent",
               "occupation": "Charron"
+            },
+            {
+              "personId": "I4",
+              "name": "Joséphine Claire Léonie HERBILLON",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "Vigneron",
@@ -10772,6 +10782,11 @@
     {
       "ts": 1797000807931,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797000815629,
+      "msg": "Ajout témoin sur Marie Alphonsine CAILLET",
       "via": ""
     }
   ]
