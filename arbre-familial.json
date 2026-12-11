@@ -7841,7 +7841,7 @@
     },
     "I310": {
       "id": "I310",
-      "given": "Nouvelle mère",
+      "given": "Marguerite ",
       "surname": "",
       "sex": "F",
       "birt": {
@@ -10652,6 +10652,11 @@
     {
       "ts": 1797000595116,
       "msg": "Ajout d'un proche (mother) à Jean Baptiste Albert JONOT",
+      "via": ""
+    },
+    {
+      "ts": 1797000603590,
+      "msg": "Modification given de Marguerite",
       "via": ""
     }
   ]
