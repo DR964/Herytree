@@ -9578,7 +9578,7 @@
       ],
       "unionType": "marriage",
       "marr": {
-        "date": "Vers 1914",
+        "date": "Avant 1914",
         "place": ""
       },
       "div": {
@@ -11264,9 +11264,10 @@
       "n": 2
     },
     {
-      "ts": 1797015324887,
+      "ts": 1797015330052,
       "msg": "Modification union (frise)",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ]
 }
