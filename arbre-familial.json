@@ -6905,7 +6905,8 @@
             {
               "personId": "I3",
               "name": "Alexandre CAILLET",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "occupation": "Charron"
             }
           ],
           "subjectOccupation": "Couturière ",
@@ -6966,7 +6967,8 @@
             {
               "personId": "I3",
               "name": "Alexandre CAILLET",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "occupation": "Charron"
             }
           ],
           "subjectOccupation": "Cordonier",
@@ -11049,6 +11051,11 @@
     {
       "ts": 1797001913409,
       "msg": "Ajout témoin sur Marie Félicie Joséphine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797001916903,
+      "msg": "Profession relevée sur acte de Marie Félicie Joséphine CAILLET",
       "via": ""
     }
   ]
