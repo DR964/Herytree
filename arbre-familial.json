@@ -9618,7 +9618,7 @@
       "children": [],
       "unionType": "marriage",
       "marr": {
-        "date": "19/07/1861",
+        "date": "8/07/1861",
         "place": "Merfy (51)"
       },
       "div": {
@@ -10252,6 +10252,11 @@
     {
       "ts": 1796999726271,
       "msg": "Modification surname de Jean Pierre Oscar CHARTOGNE",
+      "via": ""
+    },
+    {
+      "ts": 1796999841962,
+      "msg": "Modification union (frise)",
       "via": ""
     }
   ]
