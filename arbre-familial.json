@@ -6919,6 +6919,12 @@
               "externalId": "EXT_1797001966224_mtj",
               "name": "Jean François NOEL",
               "role": "Témoin (hors arbre)"
+            },
+            {
+              "personId": "",
+              "externalId": "EXT_1797002006943_x4w",
+              "name": "Eugéne Nicaise",
+              "role": "Témoin (hors arbre)"
             }
           ],
           "subjectOccupation": "Couturière ",
@@ -6992,6 +6998,12 @@
               "personId": "",
               "externalId": "EXT_1797001966224_mtj",
               "name": "Jean François NOEL",
+              "role": "Témoin (hors arbre)"
+            },
+            {
+              "personId": "",
+              "externalId": "EXT_1797002006943_x4w",
+              "name": "Eugéne Nicaise",
               "role": "Témoin (hors arbre)"
             }
           ],
@@ -10174,6 +10186,10 @@
     {
       "id": "EXT_1797001966224_mtj",
       "name": "Jean François NOEL"
+    },
+    {
+      "id": "EXT_1797002006943_x4w",
+      "name": "Eugéne Nicaise"
     }
   ],
   "geoCache": {
@@ -11102,9 +11118,10 @@
       "via": ""
     },
     {
-      "ts": 1797001966226,
+      "ts": 1797002006944,
       "msg": "Ajout témoin sur Marie Félicie Joséphine CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ]
 }
