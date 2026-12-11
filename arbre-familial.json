@@ -7652,7 +7652,7 @@
     },
     "I307": {
       "id": "I307",
-      "given": "Jean Pierre ",
+      "given": "Jean Pierre Oscar",
       "surname": "Chartagne",
       "sex": "M",
       "birt": {
@@ -10153,6 +10153,11 @@
     {
       "ts": 1796999566962,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1796999574770,
+      "msg": "Modification given de Jean Pierre Oscar CHARTAGNE",
       "via": ""
     }
   ]
