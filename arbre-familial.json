@@ -6929,7 +6929,8 @@
             {
               "personId": "I33",
               "name": "Clément Toussaint CAILLET",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "occupation": "Charpentier"
             }
           ],
           "subjectOccupation": "Couturière ",
@@ -7014,7 +7015,8 @@
             {
               "personId": "I33",
               "name": "Clément Toussaint CAILLET",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "occupation": "Charpentier"
             }
           ],
           "subjectOccupation": "Cordonier",
@@ -11132,6 +11134,11 @@
       "msg": "Ajout témoin sur Marie Félicie Joséphine CAILLET",
       "via": "",
       "n": 3
+    },
+    {
+      "ts": 1797002024518,
+      "msg": "Profession relevée sur acte de Marie Félicie Joséphine CAILLET",
+      "via": ""
     }
   ]
 }
