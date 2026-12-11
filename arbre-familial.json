@@ -7660,7 +7660,7 @@
           "witnesses": [],
           "subjectOccupation": "Vigneronne",
           "spouseOccupation": "Vigneron",
-          "householdAddress": "",
+          "householdAddress": "Thil (51)",
           "note": "",
           "mediaType": "url",
           "dataUrl": "",
@@ -7752,7 +7752,7 @@
           "witnesses": [],
           "subjectOccupation": "Vigneron",
           "spouseOccupation": "Vigneronne",
-          "householdAddress": "",
+          "householdAddress": "Thil (51)",
           "note": "",
           "mediaType": "url",
           "dataUrl": ""
@@ -10521,9 +10521,10 @@
       "via": ""
     },
     {
-      "ts": 1797000444061,
+      "ts": 1797000462371,
       "msg": "Modification acte de Jean Baptiste Albert JONOT",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ]
 }
