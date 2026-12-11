@@ -7119,7 +7119,7 @@
       "surname": "Chartagne",
       "sex": "M",
       "birt": {
-        "date": "*1861",
+        "date": "1",
         "place": "Merfy (51)"
       },
       "deat": {
@@ -10075,6 +10075,11 @@
     {
       "ts": 1796999453096,
       "msg": "Modification birt.place de Marie Paul Eugène CHARTAGNE",
+      "via": ""
+    },
+    {
+      "ts": 1796999454620,
+      "msg": "Modification birt.date de Marie Paul Eugène CHARTAGNE",
       "via": ""
     }
   ]
