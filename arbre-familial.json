@@ -7069,7 +7069,7 @@
       "surname": "Caillet",
       "sex": "F",
       "birt": {
-        "date": "",
+        "date": "14",
         "place": ""
       },
       "deat": {
@@ -10266,6 +10266,11 @@
     {
       "ts": 1796999890988,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1796999897365,
+      "msg": "Modification birt.date de Anastasie Honorine CAILLET",
       "via": ""
     }
   ]
