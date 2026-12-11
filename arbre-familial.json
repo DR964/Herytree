@@ -7838,6 +7838,31 @@
       "fams": [
         "F119"
       ]
+    },
+    "I310": {
+      "id": "I310",
+      "given": "Nouvelle mère",
+      "surname": "",
+      "sex": "F",
+      "birt": {
+        "date": "",
+        "place": ""
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "",
+      "fams": [
+        "F119"
+      ]
     }
   },
   "families": {
@@ -9907,7 +9932,7 @@
     "F119": {
       "id": "F119",
       "husb": "I309",
-      "wife": "",
+      "wife": "I310",
       "children": [
         "I306"
       ],
@@ -10622,6 +10647,11 @@
     {
       "ts": 1797000574577,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797000595116,
+      "msg": "Ajout d'un proche (mother) à Jean Baptiste Albert JONOT",
       "via": ""
     }
   ]
