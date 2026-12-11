@@ -7698,6 +7698,12 @@
               "name": "Clément Toussaint CAILLET",
               "role": "Témoin / Présent",
               "occupation": "Charpentier"
+            },
+            {
+              "personId": "",
+              "externalId": "EXT_1797000981807_l0g",
+              "name": "Bourlard Ernest",
+              "role": "Témoin (hors arbre)"
             }
           ],
           "subjectOccupation": "Vigneronne",
@@ -7832,6 +7838,12 @@
               "name": "Clément Toussaint CAILLET",
               "role": "Témoin / Présent",
               "occupation": "Charpentier"
+            },
+            {
+              "personId": "",
+              "externalId": "EXT_1797000981807_l0g",
+              "name": "Bourlard Ernest",
+              "role": "Témoin (hors arbre)"
             }
           ],
           "subjectOccupation": "Vigneron",
@@ -10055,6 +10067,10 @@
     {
       "id": "EXT_1797000947971_vrb",
       "name": "Octave De Muizon"
+    },
+    {
+      "id": "EXT_1797000981807_l0g",
+      "name": "Bourlard Ernest"
     }
   ],
   "geoCache": {
@@ -10842,6 +10858,11 @@
     {
       "ts": 1797000960742,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797000981807,
+      "msg": "Ajout témoin sur Marie Alphonsine CAILLET",
       "via": ""
     }
   ]
