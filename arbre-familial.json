@@ -6925,6 +6925,11 @@
               "externalId": "EXT_1797002006943_x4w",
               "name": "Eugéne Nicaise",
               "role": "Témoin (hors arbre)"
+            },
+            {
+              "personId": "I33",
+              "name": "Clément Toussaint CAILLET",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "Couturière ",
@@ -7005,6 +7010,11 @@
               "externalId": "EXT_1797002006943_x4w",
               "name": "Eugéne Nicaise",
               "role": "Témoin (hors arbre)"
+            },
+            {
+              "personId": "I33",
+              "name": "Clément Toussaint CAILLET",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "Cordonier",
@@ -11118,10 +11128,10 @@
       "via": ""
     },
     {
-      "ts": 1797002006944,
+      "ts": 1797002011011,
       "msg": "Ajout témoin sur Marie Félicie Joséphine CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ]
 }
