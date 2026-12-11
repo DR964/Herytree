@@ -7094,7 +7094,7 @@
           "witnesses": [],
           "subjectOccupation": "",
           "spouseOccupation": "Jardinier",
-          "householdAddress": "",
+          "householdAddress": "Merfy (51)",
           "note": "",
           "mediaType": "url",
           "dataUrl": ""
@@ -7144,7 +7144,7 @@
           "witnesses": [],
           "subjectOccupation": "Jardinier",
           "spouseOccupation": "",
-          "householdAddress": "",
+          "householdAddress": "Merfy (51)",
           "note": "",
           "mediaType": "url",
           "dataUrl": "",
@@ -10091,6 +10091,11 @@
     {
       "ts": 1796999471781,
       "msg": "Modification birt.date de Marie Paul Eugène CHARTAGNE",
+      "via": ""
+    },
+    {
+      "ts": 1796999512312,
+      "msg": "Modification acte de Anastasie Honorine CAILLET",
       "via": ""
     }
   ]
