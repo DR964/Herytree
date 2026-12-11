@@ -6911,7 +6911,8 @@
             {
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "occupation": "Sp"
             }
           ],
           "subjectOccupation": "Couturière ",
@@ -6978,7 +6979,8 @@
             {
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "occupation": "Sp"
             }
           ],
           "subjectOccupation": "Cordonier",
@@ -11076,6 +11078,11 @@
     {
       "ts": 1797001928799,
       "msg": "Ajout témoin sur Marie Félicie Joséphine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797001931567,
+      "msg": "Profession relevée sur acte de Marie Félicie Joséphine CAILLET",
       "via": ""
     }
   ]
