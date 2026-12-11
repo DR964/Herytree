@@ -6569,12 +6569,12 @@
       "sex": "M",
       "birt": {
         "date": "23/08/1920",
-        "place": "Chenay (51m"
+        "place": "Chenay (51)"
       },
       "deat": {
         "status": true,
         "date": "26/01/1921 à 8H",
-        "place": "Chenay",
+        "place": "Chenay ",
         "cause": ""
       },
       "occu": "",
