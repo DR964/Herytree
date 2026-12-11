@@ -7673,7 +7673,8 @@
             {
               "personId": "I3",
               "name": "Alexandre CAILLET",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "occupation": "Charron"
             }
           ],
           "subjectOccupation": "Vigneronne",
@@ -7783,7 +7784,8 @@
             {
               "personId": "I3",
               "name": "Alexandre CAILLET",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "occupation": "Charron"
             }
           ],
           "subjectOccupation": "Vigneron",
@@ -10760,6 +10762,11 @@
     {
       "ts": 1797000803251,
       "msg": "Ajout témoin sur Marie Alphonsine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797000806897,
+      "msg": "Profession relevée sur acte de Marie Alphonsine CAILLET",
       "via": ""
     }
   ]
