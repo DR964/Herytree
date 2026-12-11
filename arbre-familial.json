@@ -7079,7 +7079,7 @@
         "cause": ""
       },
       "occu": "sp",
-      "note": "Acte de naissance : Chenay, registre 2 E 163/9, acte n° 2 du 14 avril 1867, Archives départementales de la Marne. Acte de mariage : Chenay, registre 2 E 163/11, acte n° 2 du 8 septembre 1887 (épouse Charbonneau Marius Paul Eugène).\nPublications de mariage : 23 et 30/10/1887, actes n° 3 et 4, registre 2 E 163/11. Époux : Marie Paul Eugène Charlogne, 26 ans, jardinier à Merfy, fils de Jean Pierre Oscar Charlogne et Marie Victoire Dubois. Épouse : Anastasie Honorine Caillet, 20 ans, vigneronne.",
+      "note": "Acte de naissance : Chenay, registre 2 E 163/9, acte n° 2 du 14 avril 1867, Archives départementales de la Marne. ",
       "photo": "",
       "documents": [
         {
@@ -10420,6 +10420,11 @@
     {
       "ts": 1797000140090,
       "msg": "Ajout témoin sur Anastasie Honorine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797000232986,
+      "msg": "Modification note de Anastasie Honorine CAILLET",
       "via": ""
     }
   ]
