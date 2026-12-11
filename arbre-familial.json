@@ -9555,7 +9555,7 @@
       "unionType": "marriage",
       "marr": {
         "date": "23/10/1887",
-        "place": "Merfy"
+        "place": "Merfy (51)"
       },
       "div": {
         "date": "",
@@ -10047,10 +10047,10 @@
       "via": ""
     },
     {
-      "ts": 1796999379924,
+      "ts": 1796999383988,
       "msg": "Mise à jour union F19",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ]
 }
