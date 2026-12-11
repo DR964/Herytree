@@ -7842,7 +7842,7 @@
     "I310": {
       "id": "I310",
       "given": "Marguerite Mélanie",
-      "surname": "Juiart",
+      "surname": "Juiart/",
       "sex": "F",
       "birt": {
         "date": "",
@@ -10675,9 +10675,10 @@
       "via": ""
     },
     {
-      "ts": 1797000672122,
+      "ts": 1797000673706,
       "msg": "Modification surname de Marguerite Mélanie JUIART",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ]
 }
