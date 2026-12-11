@@ -6883,12 +6883,12 @@
         {
           "id": "DOC_1797001671251_4tmt",
           "title": "",
-          "category": "Acte de naissance",
+          "category": "Acte de mariage",
           "customCategory": "",
           "date": "",
           "place": "Chenay (51)",
           "url": "",
-          "spouseId": "",
+          "spouseId": "I30",
           "witnesses": [],
           "subjectOccupation": "",
           "spouseOccupation": "",
@@ -6922,7 +6922,26 @@
       "occu": "Cordonnierà Hermonville",
       "note": "",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797001671251_4tmt",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "I29",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "",
+          "mediaType": "url",
+          "dataUrl": "",
+          "_mirrorOfPersonId": "I29"
+        }
+      ],
       "events": [],
       "famc": "F15",
       "fams": [
@@ -10886,6 +10905,11 @@
     {
       "ts": 1797001671251,
       "msg": "Ajout d'un acte sur la fiche de Marie Félicie Joséphine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797001674886,
+      "msg": "Modification acte de Marie Félicie Joséphine CAILLET",
       "via": ""
     }
   ]
