@@ -7720,7 +7720,25 @@
       "occu": "",
       "note": "",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797000342742_vj66",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "04/02/1861",
+          "place": "",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "",
+          "mediaType": "url",
+          "dataUrl": ""
+        }
+      ],
       "events": [],
       "famc": "",
       "fams": [
@@ -10425,6 +10443,11 @@
     {
       "ts": 1797000232986,
       "msg": "Modification note de Anastasie Honorine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797000342742,
+      "msg": "Ajout d'un acte sur la fiche de Jean Baptiste Albert JONOT",
       "via": ""
     }
   ]
