@@ -7663,6 +7663,11 @@
               "name": "Marguerite Mélanie JUIART VUIART",
               "role": "Témoin / Présent",
               "occupation": "Vigneronne"
+            },
+            {
+              "personId": "I309",
+              "name": "Joseph Henri JONOT",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "Vigneronne",
@@ -7762,6 +7767,11 @@
               "name": "Marguerite Mélanie JUIART VUIART",
               "role": "Témoin / Présent",
               "occupation": "Vigneronne"
+            },
+            {
+              "personId": "I309",
+              "name": "Joseph Henri JONOT",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "Vigneron",
@@ -10717,6 +10727,11 @@
     {
       "ts": 1797000717547,
       "msg": "Profession relevée sur acte de Jean Baptiste Albert JONOT",
+      "via": ""
+    },
+    {
+      "ts": 1797000722122,
+      "msg": "Ajout témoin sur Jean Baptiste Albert JONOT",
       "via": ""
     }
   ]
