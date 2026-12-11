@@ -9554,7 +9554,7 @@
       "children": [],
       "unionType": "marriage",
       "marr": {
-        "date": "23/10/1887",
+        "date": "19/07/1887",
         "place": "Merfy (51)"
       },
       "div": {
@@ -10055,6 +10055,11 @@
     {
       "ts": 1796999384587,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1796999395586,
+      "msg": "Mise à jour union F19",
       "via": ""
     }
   ]
