@@ -7103,6 +7103,11 @@
               "name": "Alexandre CAILLET",
               "role": "Témoin / Présent",
               "occupation": "Charron"
+            },
+            {
+              "personId": "I4",
+              "name": "Joséphine Claire Léonie HERBILLON",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "",
@@ -7159,6 +7164,11 @@
               "name": "Alexandre CAILLET",
               "role": "Témoin / Présent",
               "occupation": "Charron"
+            },
+            {
+              "personId": "I4",
+              "name": "Joséphine Claire Léonie HERBILLON",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "Jardinier",
@@ -10319,6 +10329,11 @@
     {
       "ts": 1796999955070,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1796999964847,
+      "msg": "Ajout témoin sur Anastasie Honorine CAILLET",
       "via": ""
     }
   ]
