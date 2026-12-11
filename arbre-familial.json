@@ -7696,7 +7696,8 @@
             {
               "personId": "I33",
               "name": "Clément Toussaint CAILLET",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "occupation": "Charpentier"
             }
           ],
           "subjectOccupation": "Vigneronne",
@@ -7829,7 +7830,8 @@
             {
               "personId": "I33",
               "name": "Clément Toussaint CAILLET",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "occupation": "Charpentier"
             }
           ],
           "subjectOccupation": "Vigneron",
@@ -10831,6 +10833,11 @@
       "msg": "Ajout témoin sur Marie Alphonsine CAILLET",
       "via": "",
       "n": 4
+    },
+    {
+      "ts": 1797000960064,
+      "msg": "Profession relevée sur acte de Marie Alphonsine CAILLET",
+      "via": ""
     }
   ]
 }
