@@ -7120,11 +7120,6 @@
               "externalId": "EXT_1797000068830_7uu",
               "name": "Laurent DUBOIS",
               "role": "Témoin (hors arbre)"
-            },
-            {
-              "personId": "I33",
-              "name": "Clément Toussaint CAILLET",
-              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "",
@@ -7198,11 +7193,6 @@
               "externalId": "EXT_1797000068830_7uu",
               "name": "Laurent DUBOIS",
               "role": "Témoin (hors arbre)"
-            },
-            {
-              "personId": "I33",
-              "name": "Clément Toussaint CAILLET",
-              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "Jardinier",
@@ -10378,6 +10368,11 @@
       "msg": "Ajout témoin sur Anastasie Honorine CAILLET",
       "via": "",
       "n": 4
+    },
+    {
+      "ts": 1797000092913,
+      "msg": "Suppression témoin sur Anastasie Honorine CAILLET",
+      "via": ""
     }
   ]
 }
