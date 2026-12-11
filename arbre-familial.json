@@ -8061,7 +8061,7 @@
     "I310": {
       "id": "I310",
       "given": "Marguerite Mélanie",
-      "surname": "Juiart/Vuiart",
+      "surname": "Juiart Vuiart",
       "sex": "F",
       "birt": {
         "date": "Vers 1831",
@@ -10418,6 +10418,22 @@
     "sao pedro de alva, penacova, portugal": [
       40.3092807,
       -8.1409584
+    ],
+    "hermonville (51)": [
+      49.332997,
+      3.909173
+    ],
+    "merfy (51)": [
+      49.295547,
+      3.954417
+    ],
+    "thil (51)": [
+      49.316345,
+      3.961518
+    ],
+    "pouillon (51)": [
+      49.312486,
+      3.944644
     ]
   },
   "changeLog": [
@@ -11138,6 +11154,11 @@
     {
       "ts": 1797002024518,
       "msg": "Profession relevée sur acte de Marie Félicie Joséphine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797006351562,
+      "msg": "Lieux géolocalisés",
       "via": ""
     }
   ]
