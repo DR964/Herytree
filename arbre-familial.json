@@ -7841,7 +7841,7 @@
     },
     "I310": {
       "id": "I310",
-      "given": "Marguerite ",
+      "given": "Marguerite Mélanie",
       "surname": "",
       "sex": "F",
       "birt": {
@@ -10662,6 +10662,11 @@
     {
       "ts": 1797000603980,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797000612141,
+      "msg": "Modification given de Marguerite Mélanie",
       "via": ""
     }
   ]
