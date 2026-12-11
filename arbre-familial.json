@@ -7120,7 +7120,7 @@
       "sex": "M",
       "birt": {
         "date": "*1861",
-        "place": "Merfy"
+        "place": "Merfy (51)"
       },
       "deat": {
         "status": false,
@@ -10070,6 +10070,11 @@
     {
       "ts": 1796999405342,
       "msg": "Mise à jour union F19",
+      "via": ""
+    },
+    {
+      "ts": 1796999453096,
+      "msg": "Modification birt.place de Marie Paul Eugène CHARTAGNE",
       "via": ""
     }
   ]
