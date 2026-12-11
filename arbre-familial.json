@@ -7114,6 +7114,12 @@
               "externalId": "EXT_1797000050396_glo",
               "name": "Nicolas Théotine CHARTOGNE",
               "role": "Témoin (hors arbre)"
+            },
+            {
+              "personId": "",
+              "externalId": "EXT_1797000068830_7uu",
+              "name": "Laurent DUBOIS",
+              "role": "Témoin (hors arbre)"
             }
           ],
           "subjectOccupation": "",
@@ -7180,6 +7186,12 @@
               "personId": "",
               "externalId": "EXT_1797000050396_glo",
               "name": "Nicolas Théotine CHARTOGNE",
+              "role": "Témoin (hors arbre)"
+            },
+            {
+              "personId": "",
+              "externalId": "EXT_1797000068830_7uu",
+              "name": "Laurent DUBOIS",
               "role": "Témoin (hors arbre)"
             }
           ],
@@ -9815,6 +9827,10 @@
     {
       "id": "EXT_1797000050396_glo",
       "name": "Nicolas Théotine CHARTOGNE"
+    },
+    {
+      "id": "EXT_1797000068830_7uu",
+      "name": "Laurent DUBOIS"
     }
   ],
   "geoCache": {
@@ -10348,10 +10364,10 @@
       "via": ""
     },
     {
-      "ts": 1797000050396,
+      "ts": 1797000068830,
       "msg": "Ajout témoin sur Anastasie Honorine CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ]
 }
