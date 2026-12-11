@@ -7095,7 +7095,8 @@
             {
               "personId": "I307",
               "name": "Jean Pierre Oscar CHARTAGNE",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "occupation": "Jardinier"
             }
           ],
           "subjectOccupation": "",
@@ -7151,7 +7152,8 @@
             {
               "personId": "I307",
               "name": "Jean Pierre Oscar CHARTAGNE",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "occupation": "Jardinier"
             }
           ],
           "subjectOccupation": "Jardinier",
@@ -10175,6 +10177,11 @@
     {
       "ts": 1796999590742,
       "msg": "Ajout témoin sur Anastasie Honorine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1796999596506,
+      "msg": "Profession relevée sur acte de Anastasie Honorine CAILLET",
       "via": ""
     }
   ]
