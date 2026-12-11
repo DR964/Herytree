@@ -7667,7 +7667,8 @@
             {
               "personId": "I309",
               "name": "Joseph Henri JONOT",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "occupation": "Vigneron"
             }
           ],
           "subjectOccupation": "Vigneronne",
@@ -7771,7 +7772,8 @@
             {
               "personId": "I309",
               "name": "Joseph Henri JONOT",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "occupation": "Vigneron"
             }
           ],
           "subjectOccupation": "Vigneron",
@@ -10732,6 +10734,11 @@
     {
       "ts": 1797000722122,
       "msg": "Ajout témoin sur Jean Baptiste Albert JONOT",
+      "via": ""
+    },
+    {
+      "ts": 1797000726359,
+      "msg": "Profession relevée sur acte de Jean Baptiste Albert JONOT",
       "via": ""
     }
   ]
