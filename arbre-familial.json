@@ -7123,7 +7123,7 @@
     "I38": {
       "id": "I38",
       "given": "Marie Paul Eugène",
-      "surname": "Chartagne",
+      "surname": "Chartogne",
       "sex": "M",
       "birt": {
         "date": "19/07/1861",
@@ -10242,6 +10242,11 @@
     {
       "ts": 1796999652583,
       "msg": "Modification surname de Marie Victor DUBOIS",
+      "via": ""
+    },
+    {
+      "ts": 1796999717645,
+      "msg": "Modification surname de Marie Paul Eugène CHARTOGNE",
       "via": ""
     }
   ]
