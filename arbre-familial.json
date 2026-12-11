@@ -5704,7 +5704,7 @@
           "type": "move",
           "label": "Déménagement",
           "date": "1902",
-          "place": "53 rue de la Glacière, Pantin"
+          "place": "53 rue de la Glacière, Pantin ("
         },
         {
           "type": "move",
@@ -11214,6 +11214,11 @@
     {
       "ts": 1797014414601,
       "msg": "Lieux géolocalisés",
+      "via": ""
+    },
+    {
+      "ts": 1797014482447,
+      "msg": "Modification événement frise",
       "via": ""
     }
   ]
