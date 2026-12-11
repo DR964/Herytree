@@ -7416,7 +7416,7 @@
           "type": "move",
           "label": "Déménagement",
           "date": "après 1882",
-          "place": "56 route de Flandre, Pantin"
+          "place": "56 route de Flandre, Pantin "
         }
       ],
       "famc": "F22",
@@ -11159,6 +11159,11 @@
     {
       "ts": 1797006351562,
       "msg": "Lieux géolocalisés",
+      "via": ""
+    },
+    {
+      "ts": 1797014338509,
+      "msg": "Modification événement frise",
       "via": ""
     }
   ]
