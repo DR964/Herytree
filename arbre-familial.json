@@ -9578,7 +9578,7 @@
       ],
       "unionType": "marriage",
       "marr": {
-        "date": "avant 1914",
+        "date": "Vers 1914",
         "place": ""
       },
       "div": {
@@ -11262,6 +11262,11 @@
       "msg": "Modification birt.place de Suzanne Emilie HERBLIN",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797015324887,
+      "msg": "Modification union (frise)",
+      "via": ""
     }
   ]
 }
