@@ -7449,7 +7449,7 @@
           "type": "move",
           "label": "Déménagement",
           "date": "1882",
-          "place": "56 route des Flandre, Montrouge"
+          "place": "56 route des Flandre, Montrouge (92)"
         }
       ],
       "famc": "",
@@ -11244,6 +11244,11 @@
     {
       "ts": 1797014538822,
       "msg": "Modification union (frise)",
+      "via": ""
+    },
+    {
+      "ts": 1797014614117,
+      "msg": "Modification événement frise",
       "via": ""
     }
   ]
