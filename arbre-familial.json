@@ -7728,7 +7728,7 @@
       "sex": "M",
       "birt": {
         "date": "04/02/1861",
-        "place": ""
+        "place": "Pouillé (51)"
       },
       "deat": {
         "status": false,
@@ -10525,6 +10525,11 @@
       "msg": "Modification acte de Jean Baptiste Albert JONOT",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797000470866,
+      "msg": "Modification birt.place de Jean Baptiste Albert JONOT",
+      "via": ""
     }
   ]
 }
