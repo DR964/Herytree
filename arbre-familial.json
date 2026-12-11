@@ -7652,7 +7652,7 @@
     },
     "I307": {
       "id": "I307",
-      "given": "Nouveau père",
+      "given": "Jean Pierre ",
       "surname": "Chartagne",
       "sex": "M",
       "birt": {
@@ -10143,6 +10143,11 @@
     {
       "ts": 1796999542023,
       "msg": "Ajout d'un proche (father) à Marie Paul Eugène CHARTAGNE",
+      "via": ""
+    },
+    {
+      "ts": 1796999566667,
+      "msg": "Modification given de Jean Pierre CHARTAGNE",
       "via": ""
     }
   ]
