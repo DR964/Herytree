@@ -5687,7 +5687,7 @@
       "sex": "M",
       "birt": {
         "date": "17/08/1882 à 11h30",
-        "place": "58 route d'Orléan, Montrouge"
+        "place": "58 route d'Orléan, Montrouge (92)"
       },
       "deat": {
         "status": true,
@@ -11188,6 +11188,11 @@
     {
       "ts": 1797014365870,
       "msg": "Lieux géolocalisés",
+      "via": ""
+    },
+    {
+      "ts": 1797014388839,
+      "msg": "Modification birt.place de Henri Justin Joseph BAGARY",
       "via": ""
     }
   ]
