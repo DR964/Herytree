@@ -6907,6 +6907,11 @@
               "name": "Alexandre CAILLET",
               "role": "Témoin / Présent",
               "occupation": "Charron"
+            },
+            {
+              "personId": "I4",
+              "name": "Joséphine Claire Léonie HERBILLON",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "Couturière ",
@@ -6969,6 +6974,11 @@
               "name": "Alexandre CAILLET",
               "role": "Témoin / Présent",
               "occupation": "Charron"
+            },
+            {
+              "personId": "I4",
+              "name": "Joséphine Claire Léonie HERBILLON",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "Cordonier",
@@ -11061,6 +11071,11 @@
     {
       "ts": 1797001917898,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797001928799,
+      "msg": "Ajout témoin sur Marie Félicie Joséphine CAILLET",
       "via": ""
     }
   ]
