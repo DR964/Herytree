@@ -7654,7 +7654,7 @@
           "category": "Acte de mariage",
           "customCategory": "",
           "date": "19/10/1889",
-          "place": "",
+          "place": "Chenay (51)",
           "url": "https://archives.marne.fr/ark:/86869/jt4b2pq6s3xk/5b3129ab-663b-4450-972f-a7522fd455f7",
           "spouseId": "I306",
           "witnesses": [],
@@ -7746,7 +7746,7 @@
           "category": "Acte de mariage",
           "customCategory": "",
           "date": "19/10/1889",
-          "place": "",
+          "place": "Chenay (51)",
           "url": "https://archives.marne.fr/ark:/86869/jt4b2pq6s3xk/5b3129ab-663b-4450-972f-a7522fd455f7",
           "spouseId": "I303",
           "witnesses": [],
@@ -10497,6 +10497,11 @@
     {
       "ts": 1797000381704,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797000400894,
+      "msg": "Modification acte de Jean Baptiste Albert JONOT",
       "via": ""
     }
   ]
