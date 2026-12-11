@@ -10438,6 +10438,11 @@
     "56 route de flandre, pantin (93)": [
       48.8900636,
       2.4142069
+    ],
+    "58 route d'orléan, montrouge (92)": null,
+    "gentilly (94)": [
+      48.812317,
+      2.342606
     ]
   },
   "changeLog": [
@@ -11205,6 +11210,11 @@
       "msg": "Modification birt.place de Jules Germain BAGARY",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797014414601,
+      "msg": "Lieux géolocalisés",
+      "via": ""
     }
   ]
 }
