@@ -6239,7 +6239,7 @@
           "title": "",
           "category": "Acte de naissance",
           "customCategory": "",
-          "date": "13/02/1839",
+          "date": "13/02/1839 à 8h",
           "place": "Chenay (51)",
           "url": "https://archives.marne.fr/ark:/86869/d9lh1pbcwkq7/6bd96499-3db8-474f-84b9-7e07ac13fe91",
           "spouseId": "",
@@ -9885,9 +9885,10 @@
       "via": ""
     },
     {
-      "ts": 1796997339696,
+      "ts": 1796997380539,
       "msg": "Modification acte de Alexandre CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ]
 }
