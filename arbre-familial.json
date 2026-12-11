@@ -6901,6 +6901,11 @@
               "name": "Elisa Eulalie NOËL",
               "role": "Témoin / Présent",
               "occupation": "sp"
+            },
+            {
+              "personId": "I3",
+              "name": "Alexandre CAILLET",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "Couturière ",
@@ -6957,6 +6962,11 @@
               "name": "Elisa Eulalie NOËL",
               "role": "Témoin / Présent",
               "occupation": "sp"
+            },
+            {
+              "personId": "I3",
+              "name": "Alexandre CAILLET",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "Cordonier",
@@ -11034,6 +11044,11 @@
     {
       "ts": 1797001896397,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797001913409,
+      "msg": "Ajout témoin sur Marie Félicie Joséphine CAILLET",
       "via": ""
     }
   ]
