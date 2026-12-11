@@ -7661,7 +7661,8 @@
             {
               "personId": "I310",
               "name": "Marguerite Mélanie JUIART VUIART",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "occupation": "Vigneronne"
             }
           ],
           "subjectOccupation": "Vigneronne",
@@ -7759,7 +7760,8 @@
             {
               "personId": "I310",
               "name": "Marguerite Mélanie JUIART VUIART",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "occupation": "Vigneronne"
             }
           ],
           "subjectOccupation": "Vigneron",
@@ -10710,6 +10712,11 @@
     {
       "ts": 1797000713274,
       "msg": "Ajout témoin sur Jean Baptiste Albert JONOT",
+      "via": ""
+    },
+    {
+      "ts": 1797000717547,
+      "msg": "Profession relevée sur acte de Jean Baptiste Albert JONOT",
       "via": ""
     }
   ]
