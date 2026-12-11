@@ -7820,7 +7820,7 @@
       "surname": "Jonot",
       "sex": "M",
       "birt": {
-        "date": "",
+        "date": "Vers 1829",
         "place": ""
       },
       "deat": {
@@ -10612,6 +10612,11 @@
     {
       "ts": 1797000556920,
       "msg": "Modification given de Joseph Henri JONOT",
+      "via": ""
+    },
+    {
+      "ts": 1797000572347,
+      "msg": "Modification birt.date de Joseph Henri JONOT",
       "via": ""
     }
   ]
