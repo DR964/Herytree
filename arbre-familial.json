@@ -6911,7 +6911,7 @@
       "sex": "M",
       "birt": {
         "date": "25/10/1860",
-        "place": ""
+        "place": "Hernonville"
       },
       "deat": {
         "status": false,
@@ -10948,6 +10948,11 @@
       "msg": "Modification birt.date de Séverin Louis Emile MANACHE",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797001779450,
+      "msg": "Modification birt.place de Séverin Louis Emile MANACHE",
+      "via": ""
     }
   ]
 }
