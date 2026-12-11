@@ -7686,6 +7686,12 @@
               "externalId": "EXT_1797000861821_90y",
               "name": "Pierre Eusène Jonot",
               "role": "Témoin (hors arbre)"
+            },
+            {
+              "personId": "",
+              "externalId": "EXT_1797000947971_vrb",
+              "name": "Octave De Muizon",
+              "role": "Témoin (hors arbre)"
             }
           ],
           "subjectOccupation": "Vigneronne",
@@ -7807,6 +7813,12 @@
               "personId": "",
               "externalId": "EXT_1797000861821_90y",
               "name": "Pierre Eusène Jonot",
+              "role": "Témoin (hors arbre)"
+            },
+            {
+              "personId": "",
+              "externalId": "EXT_1797000947971_vrb",
+              "name": "Octave De Muizon",
               "role": "Témoin (hors arbre)"
             }
           ],
@@ -10027,6 +10039,10 @@
     {
       "id": "EXT_1797000861821_90y",
       "name": "Pierre Eusène Jonot"
+    },
+    {
+      "id": "EXT_1797000947971_vrb",
+      "name": "Octave De Muizon"
     }
   ],
   "geoCache": {
@@ -10801,10 +10817,10 @@
       "via": ""
     },
     {
-      "ts": 1797000861823,
+      "ts": 1797000947972,
       "msg": "Ajout témoin sur Marie Alphonsine CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ]
 }
