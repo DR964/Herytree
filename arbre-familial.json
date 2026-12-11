@@ -7108,6 +7108,12 @@
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
               "role": "Témoin / Présent"
+            },
+            {
+              "personId": "",
+              "externalId": "EXT_1797000050396_glo",
+              "name": "Nicolas Théotine CHARTOGNE",
+              "role": "Témoin (hors arbre)"
             }
           ],
           "subjectOccupation": "",
@@ -7169,6 +7175,12 @@
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
               "role": "Témoin / Présent"
+            },
+            {
+              "personId": "",
+              "externalId": "EXT_1797000050396_glo",
+              "name": "Nicolas Théotine CHARTOGNE",
+              "role": "Témoin (hors arbre)"
             }
           ],
           "subjectOccupation": "Jardinier",
@@ -9799,6 +9811,10 @@
     {
       "id": "EXT_1796999618204_57h",
       "name": "Marie Victoire DUBOIS"
+    },
+    {
+      "id": "EXT_1797000050396_glo",
+      "name": "Nicolas Théotine CHARTOGNE"
     }
   ],
   "geoCache": {
@@ -10332,9 +10348,10 @@
       "via": ""
     },
     {
-      "ts": 1796999964847,
+      "ts": 1797000050396,
       "msg": "Ajout témoin sur Anastasie Honorine CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ]
 }
