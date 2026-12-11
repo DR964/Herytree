@@ -7688,6 +7688,31 @@
       "fams": [
         "F118"
       ]
+    },
+    "I308": {
+      "id": "I308",
+      "given": "Nouvelle mère",
+      "surname": "",
+      "sex": "F",
+      "birt": {
+        "date": "",
+        "place": ""
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "",
+      "fams": [
+        "F118"
+      ]
     }
   },
   "families": {
@@ -9740,7 +9765,7 @@
     "F118": {
       "id": "F118",
       "husb": "I307",
-      "wife": "",
+      "wife": "I308",
       "children": [
         "I38"
       ],
@@ -10202,6 +10227,11 @@
     {
       "ts": 1796999620412,
       "msg": "Suppression témoin sur Anastasie Honorine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1796999641364,
+      "msg": "Ajout d'un proche (mother) à Marie Paul Eugène CHARTAGNE",
       "via": ""
     }
   ]
