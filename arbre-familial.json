@@ -7669,6 +7669,11 @@
               "name": "Joseph Henri JONOT",
               "role": "Témoin / Présent",
               "occupation": "Vigneron "
+            },
+            {
+              "personId": "I3",
+              "name": "Alexandre CAILLET",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "Vigneronne",
@@ -7774,6 +7779,11 @@
               "name": "Joseph Henri JONOT",
               "role": "Témoin / Présent",
               "occupation": "Vigneron "
+            },
+            {
+              "personId": "I3",
+              "name": "Alexandre CAILLET",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "Vigneron",
@@ -10745,6 +10755,11 @@
     {
       "ts": 1797000728063,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797000803251,
+      "msg": "Ajout témoin sur Marie Alphonsine CAILLET",
       "via": ""
     }
   ]
