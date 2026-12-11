@@ -7070,7 +7070,7 @@
       "sex": "F",
       "birt": {
         "date": "14/04/1867",
-        "place": ""
+        "place": "Chenay (51)"
       },
       "deat": {
         "status": false,
@@ -10282,6 +10282,11 @@
     {
       "ts": 1796999912234,
       "msg": "Modification birt.date de Anastasie Honorine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1796999916071,
+      "msg": "Modification birt.place de Anastasie Honorine CAILLET",
       "via": ""
     }
   ]
