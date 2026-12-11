@@ -7069,7 +7069,7 @@
       "surname": "Caillet",
       "sex": "F",
       "birt": {
-        "date": "1867*",
+        "date": "",
         "place": ""
       },
       "deat": {
@@ -10256,6 +10256,11 @@
     {
       "ts": 1796999857732,
       "msg": "Suppression événement frise",
+      "via": ""
+    },
+    {
+      "ts": 1796999889675,
+      "msg": "Modification birt.date de Anastasie Honorine CAILLET",
       "via": ""
     }
   ]
