@@ -7126,6 +7126,12 @@
               "name": "Clément Toussaint CAILLET",
               "role": "Témoin / Présent",
               "occupation": "Charpentier"
+            },
+            {
+              "personId": "",
+              "externalId": "EXT_1797000140089_ibn",
+              "name": "Antoine Joseph Houfsart",
+              "role": "Témoin (hors arbre)"
             }
           ],
           "subjectOccupation": "",
@@ -7205,6 +7211,12 @@
               "name": "Clément Toussaint CAILLET",
               "role": "Témoin / Présent",
               "occupation": "Charpentier"
+            },
+            {
+              "personId": "",
+              "externalId": "EXT_1797000140089_ibn",
+              "name": "Antoine Joseph Houfsart",
+              "role": "Témoin (hors arbre)"
             }
           ],
           "subjectOccupation": "Jardinier",
@@ -9843,6 +9855,10 @@
     {
       "id": "EXT_1797000068830_7uu",
       "name": "Laurent DUBOIS"
+    },
+    {
+      "id": "EXT_1797000140089_ibn",
+      "name": "Antoine Joseph Houfsart"
     }
   ],
   "geoCache": {
@@ -10399,6 +10415,11 @@
     {
       "ts": 1797000114333,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797000140090,
+      "msg": "Ajout témoin sur Anastasie Honorine CAILLET",
       "via": ""
     }
   ]
