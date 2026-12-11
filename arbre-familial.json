@@ -6889,7 +6889,13 @@
           "place": "Chenay (51)",
           "url": "https://archives.marne.fr/ark:/86869/jt4b2pq6s3xk/3e3ad25e-c452-481c-a6ba-776b9381906b",
           "spouseId": "I30",
-          "witnesses": [],
+          "witnesses": [
+            {
+              "personId": "I31",
+              "name": "Pacifique Isidore MANACHE",
+              "role": "Témoin / Présent"
+            }
+          ],
           "subjectOccupation": "Couturière ",
           "spouseOccupation": "Cordonier",
           "householdAddress": "",
@@ -6932,7 +6938,13 @@
           "place": "Chenay (51)",
           "url": "https://archives.marne.fr/ark:/86869/jt4b2pq6s3xk/3e3ad25e-c452-481c-a6ba-776b9381906b",
           "spouseId": "I29",
-          "witnesses": [],
+          "witnesses": [
+            {
+              "personId": "I31",
+              "name": "Pacifique Isidore MANACHE",
+              "role": "Témoin / Présent"
+            }
+          ],
           "subjectOccupation": "Cordonier",
           "spouseOccupation": "Couturière ",
           "householdAddress": "",
@@ -10962,6 +10974,11 @@
     {
       "ts": 1797001799566,
       "msg": "Modification birt.place de Séverin Louis Emile MANACHE",
+      "via": ""
+    },
+    {
+      "ts": 1797001826454,
+      "msg": "Ajout témoin sur Marie Félicie Joséphine CAILLET",
       "via": ""
     }
   ]
