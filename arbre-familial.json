@@ -7089,7 +7089,7 @@
           "customCategory": "",
           "date": "1867*",
           "place": "",
-          "url": "",
+          "url": "https://archives.marne.fr/ark:/86869/jt4b2pq6s3xk/44369326-c7b8-4013-b9b6-7ad33550ad1d",
           "spouseId": "I38",
           "witnesses": [],
           "subjectOccupation": "",
@@ -7139,7 +7139,7 @@
           "customCategory": "",
           "date": "1867*",
           "place": "",
-          "url": "",
+          "url": "https://archives.marne.fr/ark:/86869/jt4b2pq6s3xk/44369326-c7b8-4013-b9b6-7ad33550ad1d",
           "spouseId": "I37",
           "witnesses": [],
           "subjectOccupation": "",
@@ -9976,9 +9976,10 @@
       "via": ""
     },
     {
-      "ts": 1796999114008,
+      "ts": 1796999119581,
       "msg": "Modification acte de Anastasie Honorine CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ]
 }
