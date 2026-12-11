@@ -10443,6 +10443,10 @@
     "gentilly (94)": [
       48.812317,
       2.342606
+    ],
+    "53 rue de la glacière, pantin (93)": [
+      48.8290631,
+      2.3434355
     ]
   },
   "changeLog": [
@@ -11221,6 +11225,11 @@
       "msg": "Modification événement frise",
       "via": "",
       "n": 3
+    },
+    {
+      "ts": 1797014506866,
+      "msg": "Lieux géolocalisés",
+      "via": ""
     }
   ]
 }
