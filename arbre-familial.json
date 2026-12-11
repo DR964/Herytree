@@ -6913,6 +6913,12 @@
               "name": "Joséphine Claire Léonie HERBILLON",
               "role": "Témoin / Présent",
               "occupation": "Sp"
+            },
+            {
+              "personId": "",
+              "externalId": "EXT_1797001966224_mtj",
+              "name": "Jean François NOEL",
+              "role": "Témoin (hors arbre)"
             }
           ],
           "subjectOccupation": "Couturière ",
@@ -6981,6 +6987,12 @@
               "name": "Joséphine Claire Léonie HERBILLON",
               "role": "Témoin / Présent",
               "occupation": "Sp"
+            },
+            {
+              "personId": "",
+              "externalId": "EXT_1797001966224_mtj",
+              "name": "Jean François NOEL",
+              "role": "Témoin (hors arbre)"
             }
           ],
           "subjectOccupation": "Cordonier",
@@ -10158,6 +10170,10 @@
     {
       "id": "EXT_1797000981807_l0g",
       "name": "Bourlard Ernest"
+    },
+    {
+      "id": "EXT_1797001966224_mtj",
+      "name": "Jean François NOEL"
     }
   ],
   "geoCache": {
@@ -11083,6 +11099,11 @@
     {
       "ts": 1797001931567,
       "msg": "Profession relevée sur acte de Marie Félicie Joséphine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797001966226,
+      "msg": "Ajout témoin sur Marie Félicie Joséphine CAILLET",
       "via": ""
     }
   ]
