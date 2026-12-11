@@ -9909,7 +9909,7 @@
       "unionType": "marriage",
       "marr": {
         "date": "10/11/1889",
-        "place": "Chenay"
+        "place": "Chenay (51)"
       },
       "div": {
         "date": "",
@@ -11229,6 +11229,11 @@
     {
       "ts": 1797014506866,
       "msg": "Lieux géolocalisés",
+      "via": ""
+    },
+    {
+      "ts": 1797014520656,
+      "msg": "Modification union (frise)",
       "via": ""
     }
   ]
