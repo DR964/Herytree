@@ -10447,7 +10447,8 @@
     "53 rue de la glacière, pantin (93)": [
       48.8290631,
       2.3434355
-    ]
+    ],
+    "56 route des flandre, montrouge (92)": null
   },
   "changeLog": [
     {
@@ -11249,6 +11250,11 @@
     {
       "ts": 1797014614117,
       "msg": "Modification événement frise",
+      "via": ""
+    },
+    {
+      "ts": 1797014623398,
+      "msg": "Lieux géolocalisés",
       "via": ""
     }
   ]
