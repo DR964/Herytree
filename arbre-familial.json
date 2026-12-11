@@ -9956,7 +9956,7 @@
       "unionType": "marriage",
       "marr": {
         "date": "5/02/1888",
-        "place": "Chenay"
+        "place": "Chenay (51)"
       },
       "div": {
         "date": "",
@@ -11239,6 +11239,11 @@
     {
       "ts": 1797014521920,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797014538822,
+      "msg": "Modification union (frise)",
       "via": ""
     }
   ]
