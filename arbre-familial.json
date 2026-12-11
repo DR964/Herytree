@@ -7091,7 +7091,13 @@
           "place": "Chenay (51)",
           "url": "https://archives.marne.fr/ark:/86869/jt4b2pq6s3xk/44369326-c7b8-4013-b9b6-7ad33550ad1d",
           "spouseId": "I38",
-          "witnesses": [],
+          "witnesses": [
+            {
+              "personId": "I307",
+              "name": "Jean Pierre Oscar CHARTAGNE",
+              "role": "Témoin / Présent"
+            }
+          ],
           "subjectOccupation": "",
           "spouseOccupation": "Jardinier",
           "householdAddress": "Merfy (51)",
@@ -7141,7 +7147,13 @@
           "place": "Chenay (51)",
           "url": "https://archives.marne.fr/ark:/86869/jt4b2pq6s3xk/44369326-c7b8-4013-b9b6-7ad33550ad1d",
           "spouseId": "I37",
-          "witnesses": [],
+          "witnesses": [
+            {
+              "personId": "I307",
+              "name": "Jean Pierre Oscar CHARTAGNE",
+              "role": "Témoin / Présent"
+            }
+          ],
           "subjectOccupation": "Jardinier",
           "spouseOccupation": "",
           "householdAddress": "Merfy (51)",
@@ -10158,6 +10170,11 @@
     {
       "ts": 1796999574770,
       "msg": "Modification given de Jean Pierre Oscar CHARTAGNE",
+      "via": ""
+    },
+    {
+      "ts": 1796999590742,
+      "msg": "Ajout témoin sur Anastasie Honorine CAILLET",
       "via": ""
     }
   ]
