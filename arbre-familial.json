@@ -11175,6 +11175,11 @@
       "ts": 1797014358965,
       "msg": "Modification événement frise",
       "via": ""
+    },
+    {
+      "ts": 1797014360962,
+      "msg": "Mise à jour",
+      "via": ""
     }
   ]
 }
