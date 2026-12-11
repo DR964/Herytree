@@ -9618,7 +9618,7 @@
       "children": [],
       "unionType": "marriage",
       "marr": {
-        "date": "8/11/1861",
+        "date": "8/11/1887",
         "place": "Merfy (51)"
       },
       "div": {
@@ -10255,10 +10255,10 @@
       "via": ""
     },
     {
-      "ts": 1796999845753,
+      "ts": 1796999848879,
       "msg": "Modification union (frise)",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ]
 }
