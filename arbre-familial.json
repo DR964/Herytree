@@ -7680,6 +7680,12 @@
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
               "role": "Témoin / Présent"
+            },
+            {
+              "personId": "",
+              "externalId": "EXT_1797000861821_90y",
+              "name": "Pierre Eusène Jonot",
+              "role": "Témoin (hors arbre)"
             }
           ],
           "subjectOccupation": "Vigneronne",
@@ -7796,6 +7802,12 @@
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
               "role": "Témoin / Présent"
+            },
+            {
+              "personId": "",
+              "externalId": "EXT_1797000861821_90y",
+              "name": "Pierre Eusène Jonot",
+              "role": "Témoin (hors arbre)"
             }
           ],
           "subjectOccupation": "Vigneron",
@@ -10011,6 +10023,10 @@
     {
       "id": "EXT_1797000140089_ibn",
       "name": "Antoine Joseph Houfsart"
+    },
+    {
+      "id": "EXT_1797000861821_90y",
+      "name": "Pierre Eusène Jonot"
     }
   ],
   "geoCache": {
@@ -10785,9 +10801,10 @@
       "via": ""
     },
     {
-      "ts": 1797000815629,
+      "ts": 1797000861823,
       "msg": "Ajout témoin sur Marie Alphonsine CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ]
 }
