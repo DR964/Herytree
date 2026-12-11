@@ -6887,7 +6887,7 @@
           "customCategory": "",
           "date": "",
           "place": "Chenay (51)",
-          "url": "",
+          "url": "https://archives.marne.fr/ark:/86869/jt4b2pq6s3xk/3e3ad25e-c452-481c-a6ba-776b9381906b",
           "spouseId": "I30",
           "witnesses": [],
           "subjectOccupation": "",
@@ -6930,7 +6930,7 @@
           "customCategory": "",
           "date": "",
           "place": "Chenay (51)",
-          "url": "",
+          "url": "https://archives.marne.fr/ark:/86869/jt4b2pq6s3xk/3e3ad25e-c452-481c-a6ba-776b9381906b",
           "spouseId": "I29",
           "witnesses": [],
           "subjectOccupation": "",
@@ -10908,9 +10908,10 @@
       "via": ""
     },
     {
-      "ts": 1797001674886,
+      "ts": 1797001685636,
       "msg": "Modification acte de Marie Félicie Joséphine CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ]
 }
