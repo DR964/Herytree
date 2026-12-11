@@ -7691,7 +7691,7 @@
     },
     "I308": {
       "id": "I308",
-      "given": "Nouvelle mère",
+      "given": "Marie Victor",
       "surname": "",
       "sex": "F",
       "birt": {
@@ -10232,6 +10232,11 @@
     {
       "ts": 1796999641364,
       "msg": "Ajout d'un proche (mother) à Marie Paul Eugène CHARTAGNE",
+      "via": ""
+    },
+    {
+      "ts": 1796999649767,
+      "msg": "Modification given de Marie Victor",
       "via": ""
     }
   ]
