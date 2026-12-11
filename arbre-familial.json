@@ -9555,7 +9555,7 @@
       "unionType": "marriage",
       "marr": {
         "date": "23/10/1887",
-        "place": "Chenay"
+        "place": "Me"
       },
       "div": {
         "date": "",
@@ -10044,6 +10044,11 @@
     {
       "ts": 1796999362379,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1796999377701,
+      "msg": "Mise à jour union F19",
       "via": ""
     }
   ]
