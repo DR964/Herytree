@@ -6243,7 +6243,13 @@
           "place": "Chenay (51)",
           "url": "https://archives.marne.fr/ark:/86869/d9lh1pbcwkq7/6bd96499-3db8-474f-84b9-7e07ac13fe91",
           "spouseId": "",
-          "witnesses": [],
+          "witnesses": [
+            {
+              "personId": "I7",
+              "name": "Jean Pierre Marie Antoine CAILLET",
+              "role": "Témoin / Présent"
+            }
+          ],
           "subjectOccupation": "",
           "spouseOccupation": "",
           "householdAddress": "",
@@ -9889,6 +9895,11 @@
       "msg": "Modification acte de Alexandre CAILLET",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1796997432102,
+      "msg": "Ajout témoin sur Alexandre CAILLET",
+      "via": ""
     }
   ]
 }
