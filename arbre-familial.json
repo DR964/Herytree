@@ -7667,7 +7667,7 @@
     "I307": {
       "id": "I307",
       "given": "Jean Pierre Oscar",
-      "surname": "Chartagne",
+      "surname": "Chartogne",
       "sex": "M",
       "birt": {
         "date": "",
@@ -10247,6 +10247,11 @@
     {
       "ts": 1796999717645,
       "msg": "Modification surname de Marie Paul Eugène CHARTOGNE",
+      "via": ""
+    },
+    {
+      "ts": 1796999726271,
+      "msg": "Modification surname de Jean Pierre Oscar CHARTOGNE",
       "via": ""
     }
   ]
