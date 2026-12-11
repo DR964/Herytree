@@ -7152,7 +7152,7 @@
         }
       ],
       "events": [],
-      "famc": "",
+      "famc": "F118",
       "fams": [
         "F19"
       ]
@@ -7648,6 +7648,31 @@
       "famc": "",
       "fams": [
         "F117"
+      ]
+    },
+    "I307": {
+      "id": "I307",
+      "given": "Nouveau père",
+      "surname": "Chartagne",
+      "sex": "M",
+      "birt": {
+        "date": "",
+        "place": ""
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "",
+      "fams": [
+        "F118"
       ]
     }
   },
@@ -9697,6 +9722,23 @@
         "date": "",
         "place": ""
       }
+    },
+    "F118": {
+      "id": "F118",
+      "husb": "I307",
+      "wife": "",
+      "children": [
+        "I38"
+      ],
+      "unionType": "marriage",
+      "marr": {
+        "date": "",
+        "place": ""
+      },
+      "div": {
+        "date": "",
+        "place": ""
+      }
     }
   },
   "externalWitnesses": [],
@@ -10096,6 +10138,11 @@
     {
       "ts": 1796999512312,
       "msg": "Modification acte de Anastasie Honorine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1796999542023,
+      "msg": "Ajout d'un proche (father) à Marie Paul Eugène CHARTAGNE",
       "via": ""
     }
   ]
