@@ -7816,7 +7816,7 @@
     },
     "I309": {
       "id": "I309",
-      "given": "Nouveau père",
+      "given": "Jos",
       "surname": "Jonot",
       "sex": "M",
       "birt": {
@@ -10597,6 +10597,11 @@
     {
       "ts": 1797000543517,
       "msg": "Ajout d'un proche (father) à Jean Baptiste Albert JONOT",
+      "via": ""
+    },
+    {
+      "ts": 1797000552346,
+      "msg": "Modification given de Jos JONOT",
       "via": ""
     }
   ]
