@@ -7101,7 +7101,8 @@
             {
               "personId": "I3",
               "name": "Alexandre CAILLET",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "occupation": "Charron"
             }
           ],
           "subjectOccupation": "",
@@ -7156,7 +7157,8 @@
             {
               "personId": "I3",
               "name": "Alexandre CAILLET",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "occupation": "Charron"
             }
           ],
           "subjectOccupation": "Jardinier",
@@ -10307,6 +10309,11 @@
     {
       "ts": 1796999948570,
       "msg": "Ajout témoin sur Anastasie Honorine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1796999952741,
+      "msg": "Profession relevée sur acte de Anastasie Honorine CAILLET",
       "via": ""
     }
   ]
