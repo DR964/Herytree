@@ -5662,7 +5662,7 @@
       "sex": "F",
       "birt": {
         "date": "vers 1892",
-        "place": "Sapicourt*"
+        "place": "Sapicourt "
       },
       "deat": {
         "status": true,
@@ -11255,6 +11255,11 @@
     {
       "ts": 1797014623398,
       "msg": "Lieux géolocalisés",
+      "via": ""
+    },
+    {
+      "ts": 1797015225959,
+      "msg": "Modification birt.place de Suzanne Emilie HERBLIN",
       "via": ""
     }
   ]
