@@ -7087,7 +7087,7 @@
           "title": "",
           "category": "Acte de mariage",
           "customCategory": "",
-          "date": "1867*",
+          "date": "",
           "place": "",
           "url": "https://archives.marne.fr/ark:/86869/jt4b2pq6s3xk/44369326-c7b8-4013-b9b6-7ad33550ad1d",
           "spouseId": "I38",
@@ -7137,7 +7137,7 @@
           "title": "",
           "category": "Acte de mariage",
           "customCategory": "",
-          "date": "1867*",
+          "date": "",
           "place": "",
           "url": "https://archives.marne.fr/ark:/86869/jt4b2pq6s3xk/44369326-c7b8-4013-b9b6-7ad33550ad1d",
           "spouseId": "I37",
@@ -9984,6 +9984,11 @@
     {
       "ts": 1796999121013,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1796999126384,
+      "msg": "Modification acte de Anastasie Honorine CAILLET",
       "via": ""
     }
   ]
