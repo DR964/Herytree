@@ -7097,12 +7097,6 @@
               "name": "Jean Pierre Oscar CHARTAGNE",
               "role": "Témoin / Présent",
               "occupation": "Jardinier"
-            },
-            {
-              "personId": "",
-              "externalId": "EXT_1796999618204_57h",
-              "name": "Marie Victoire DUBOIS",
-              "role": "Témoin (hors arbre)"
             }
           ],
           "subjectOccupation": "",
@@ -7160,12 +7154,6 @@
               "name": "Jean Pierre Oscar CHARTAGNE",
               "role": "Témoin / Présent",
               "occupation": "Jardinier"
-            },
-            {
-              "personId": "",
-              "externalId": "EXT_1796999618204_57h",
-              "name": "Marie Victoire DUBOIS",
-              "role": "Témoin (hors arbre)"
             }
           ],
           "subjectOccupation": "Jardinier",
@@ -10209,6 +10197,11 @@
     {
       "ts": 1796999618204,
       "msg": "Ajout témoin sur Anastasie Honorine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1796999620412,
+      "msg": "Suppression témoin sur Anastasie Honorine CAILLET",
       "via": ""
     }
   ]
