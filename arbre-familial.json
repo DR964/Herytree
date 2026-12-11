@@ -7655,7 +7655,7 @@
           "customCategory": "",
           "date": "04/02/1861",
           "place": "",
-          "url": "",
+          "url": "https://archives.marne.fr/ark:/86869/jt4b2pq6s3xk/5b3129ab-663b-4450-972f-a7522fd455f7",
           "spouseId": "I306",
           "witnesses": [],
           "subjectOccupation": "",
@@ -7747,7 +7747,7 @@
           "customCategory": "",
           "date": "04/02/1861",
           "place": "",
-          "url": "",
+          "url": "https://archives.marne.fr/ark:/86869/jt4b2pq6s3xk/5b3129ab-663b-4450-972f-a7522fd455f7",
           "spouseId": "I303",
           "witnesses": [],
           "subjectOccupation": "",
@@ -10477,6 +10477,11 @@
     {
       "ts": 1797000348581,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797000358723,
+      "msg": "Modification acte de Jean Baptiste Albert JONOT",
       "via": ""
     }
   ]
