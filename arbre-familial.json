@@ -6910,7 +6910,7 @@
       "surname": "Manache",
       "sex": "M",
       "birt": {
-        "date": "251860",
+        "date": "25/10/1860",
         "place": ""
       },
       "deat": {
@@ -10944,9 +10944,10 @@
       "via": ""
     },
     {
-      "ts": 1797001761301,
+      "ts": 1797001763804,
       "msg": "Modification birt.date de Séverin Louis Emile MANACHE",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ]
 }
