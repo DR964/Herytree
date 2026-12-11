@@ -6867,7 +6867,7 @@
       "surname": "Caillet",
       "sex": "F",
       "birt": {
-        "date": "",
+        "date": "7/06/",
         "place": "Chenay (51)"
       },
       "deat": {
@@ -11013,6 +11013,11 @@
     {
       "ts": 1797001850260,
       "msg": "Profession relevée sur acte de Marie Félicie Joséphine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797001879411,
+      "msg": "Modification birt.date de Marie Félicie Joséphine CAILLET",
       "via": ""
     }
   ]
