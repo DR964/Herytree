@@ -7692,7 +7692,7 @@
     "I308": {
       "id": "I308",
       "given": "Marie Victor",
-      "surname": "",
+      "surname": "Dubois",
       "sex": "F",
       "birt": {
         "date": "",
@@ -10237,6 +10237,11 @@
     {
       "ts": 1796999649767,
       "msg": "Modification given de Marie Victor",
+      "via": ""
+    },
+    {
+      "ts": 1796999652583,
+      "msg": "Modification surname de Marie Victor DUBOIS",
       "via": ""
     }
   ]
