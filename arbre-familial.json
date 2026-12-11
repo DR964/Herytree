@@ -6893,7 +6893,8 @@
             {
               "personId": "I31",
               "name": "Pacifique Isidore MANACHE",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "occupation": "Cordonnier "
             }
           ],
           "subjectOccupation": "Couturière ",
@@ -6942,7 +6943,8 @@
             {
               "personId": "I31",
               "name": "Pacifique Isidore MANACHE",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "occupation": "Cordonnier "
             }
           ],
           "subjectOccupation": "Cordonier",
@@ -10979,6 +10981,11 @@
     {
       "ts": 1797001826454,
       "msg": "Ajout témoin sur Marie Félicie Joséphine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797001830837,
+      "msg": "Profession relevée sur acte de Marie Félicie Joséphine CAILLET",
       "via": ""
     }
   ]
