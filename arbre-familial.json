@@ -7097,6 +7097,11 @@
               "name": "Jean Pierre Oscar CHARTAGNE",
               "role": "Témoin / Présent",
               "occupation": "Jardinier"
+            },
+            {
+              "personId": "I3",
+              "name": "Alexandre CAILLET",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "",
@@ -7147,6 +7152,11 @@
               "name": "Jean Pierre Oscar CHARTAGNE",
               "role": "Témoin / Présent",
               "occupation": "Jardinier"
+            },
+            {
+              "personId": "I3",
+              "name": "Alexandre CAILLET",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "Jardinier",
@@ -10292,6 +10302,11 @@
     {
       "ts": 1796999917558,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1796999948570,
+      "msg": "Ajout témoin sur Anastasie Honorine CAILLET",
       "via": ""
     }
   ]
