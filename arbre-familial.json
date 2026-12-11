@@ -7692,6 +7692,11 @@
               "externalId": "EXT_1797000947971_vrb",
               "name": "Octave De Muizon",
               "role": "Témoin (hors arbre)"
+            },
+            {
+              "personId": "I33",
+              "name": "Clément Toussaint CAILLET",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "Vigneronne",
@@ -7820,6 +7825,11 @@
               "externalId": "EXT_1797000947971_vrb",
               "name": "Octave De Muizon",
               "role": "Témoin (hors arbre)"
+            },
+            {
+              "personId": "I33",
+              "name": "Clément Toussaint CAILLET",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "Vigneron",
@@ -10817,10 +10827,10 @@
       "via": ""
     },
     {
-      "ts": 1797000947972,
+      "ts": 1797000951519,
       "msg": "Ajout témoin sur Marie Alphonsine CAILLET",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ]
 }
