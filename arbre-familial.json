@@ -6879,7 +6879,25 @@
       "occu": "Couturière",
       "note": "Acte de naissance : Chenay, registre 2 E 163/8, acte n° 4 du 7 juin 1862, Archives départementales de la Marne.\nPublications de mariage : 10 et 17/11/1889, actes n° 11 et 13, registre 2 E 163/11. Époux : Séverin Louis Émile Marache, 24 ans, charpentier à Chenay. Épouse : Marie Félicie Joséphine Caillet, 27 ans, vigneronne.",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797001671251_4tmt",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "",
+          "mediaType": "url",
+          "dataUrl": ""
+        }
+      ],
       "events": [],
       "famc": "F2",
       "fams": [
@@ -10863,6 +10881,11 @@
     {
       "ts": 1797000981807,
       "msg": "Ajout témoin sur Marie Alphonsine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797001671251,
+      "msg": "Ajout d'un acte sur la fiche de Marie Félicie Joséphine CAILLET",
       "via": ""
     }
   ]
