@@ -7759,7 +7759,7 @@
         }
       ],
       "events": [],
-      "famc": "",
+      "famc": "F119",
       "fams": [
         "F117"
       ]
@@ -7812,6 +7812,31 @@
       "famc": "",
       "fams": [
         "F118"
+      ]
+    },
+    "I309": {
+      "id": "I309",
+      "given": "Nouveau père",
+      "surname": "Jonot",
+      "sex": "M",
+      "birt": {
+        "date": "",
+        "place": ""
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "",
+      "fams": [
+        "F119"
       ]
     }
   },
@@ -9878,6 +9903,23 @@
         "date": "",
         "place": ""
       }
+    },
+    "F119": {
+      "id": "F119",
+      "husb": "I309",
+      "wife": "",
+      "children": [
+        "I306"
+      ],
+      "unionType": "marriage",
+      "marr": {
+        "date": "",
+        "place": ""
+      },
+      "div": {
+        "date": "",
+        "place": ""
+      }
     }
   },
   "externalWitnesses": [
@@ -10550,6 +10592,11 @@
     {
       "ts": 1797000539679,
       "msg": "Modification birt.place de Jean Baptiste Albert JONOT",
+      "via": ""
+    },
+    {
+      "ts": 1797000543517,
+      "msg": "Ajout d'un proche (father) à Jean Baptiste Albert JONOT",
       "via": ""
     }
   ]
