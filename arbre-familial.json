@@ -6248,6 +6248,11 @@
               "personId": "I7",
               "name": "Jean Pierre Marie Antoine CAILLET",
               "role": "Témoin / Présent"
+            },
+            {
+              "personId": "I19",
+              "name": "Marie Clémentine DUPONT",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "",
@@ -9897,9 +9902,10 @@
       "n": 2
     },
     {
-      "ts": 1796997432102,
+      "ts": 1796997455797,
       "msg": "Ajout témoin sur Alexandre CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ]
 }
