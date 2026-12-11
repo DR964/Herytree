@@ -9633,5 +9633,193 @@
       }
     }
   },
-  "externalWitnesses": []
+  "externalWitnesses": [],
+  "geoCache": {
+    "epernay": [
+      49.040236,
+      3.960527
+    ],
+    "montmirail": [
+      48.868633,
+      3.557524
+    ],
+    "sobral": [
+      -3.683939,
+      -40.356254
+    ],
+    "baye": [
+      47.855118,
+      -3.610264
+    ],
+    "reims": [
+      49.250948,
+      4.055595
+    ],
+    "hôpital henry mondor créteil": [
+      48.7965078,
+      2.4523576
+    ],
+    "saõ pedro de alva": [
+      40.3092807,
+      -8.1409584
+    ],
+    "penacova": [
+      40.2702086,
+      -8.2810743
+    ],
+    "s. pedro de alva, coimbra, portugal": [
+      40.3092807,
+      -8.1409584
+    ],
+    "viana do castelo, portugal": [
+      41.6935131,
+      -8.828277
+    ],
+    "s. pedro d´alva, penacova, coimbra, beira litoral, portugal": [
+      40.3092807,
+      -8.1409584
+    ],
+    "hospital de braga": [
+      41.5674945,
+      -8.3991615
+    ],
+    "são pedro de alva, portugal": [
+      47.061628,
+      -0.882131
+    ],
+    "igny-comblizy": [
+      49.017068,
+      3.707267
+    ],
+    "são pedro de alva, coimbra, beira litoral, portugal": [
+      40.3092807,
+      -8.1409584
+    ],
+    "huc coimbra": [
+      40.221657,
+      -8.4156741
+    ],
+    "vale do barco": null,
+    "portugal": [
+      44.037845,
+      0.647641
+    ],
+    "carrazeda de ansiães, bragança, portugal": [
+      41.2469442,
+      -7.3033783
+    ],
+    "póvoa de varzim, porto, portugal": [
+      41.1502195,
+      -8.6103497
+    ],
+    "fornelos, ponte lima, portugal": [
+      41.7298958,
+      -8.5312831
+    ],
+    "4900, viana do castelo, minho, portugal": [
+      43.182282,
+      -0.455919
+    ],
+    "carrazeda de ansiães, bragança, trás-os-montes, portugal": [
+      41.2520496,
+      -7.9586889
+    ],
+    "chenay": [
+      46.328935,
+      -0.019805
+    ],
+    "tinqueux": [
+      49.249951,
+      3.989012
+    ],
+    "courcelles-sapicourt": [
+      49.262157,
+      3.84317
+    ],
+    "braine (02220)": [
+      49.341609,
+      3.539822
+    ],
+    "reims (51100)": [
+      49.250948,
+      4.055595
+    ],
+    "sapicourt*": [
+      49.27243,
+      3.89162
+    ],
+    "58 route d'orléan, montrouge": [
+      47.695028,
+      2.613274
+    ],
+    "53 rue de la glacière, pantin": [
+      44.9212908,
+      -0.235765
+    ],
+    "jonchery-sur vesle, hameau \"ferme du haras de sapicourt": null,
+    "paris": [
+      48.859,
+      2.347
+    ],
+    "vitry-sur-seine": [
+      48.789458,
+      2.395685
+    ],
+    "reims, garage condé, rue de l'ecu": [
+      49.2575534,
+      4.0424693
+    ],
+    "paris (15e)": [
+      48.84162,
+      2.295289
+    ],
+    "bouleuse (marne)": [
+      49.2256975,
+      3.8406553
+    ],
+    "trigny (51)": [
+      49.300375,
+      3.89471
+    ],
+    "prouilly": [
+      49.29655,
+      3.848244
+    ],
+    "merfy": [
+      49.295547,
+      3.954417
+    ],
+    "gentilly": [
+      48.812317,
+      2.342606
+    ],
+    "56 route de flandre, pantin": [
+      45.810481,
+      5.795944
+    ],
+    "56 route des flandre, montrouge": [
+      50.8421991,
+      4.4758676
+    ],
+    "paris 14e": [
+      48.830108,
+      2.323026
+    ],
+    "viana do castelo, minho, portugal": [
+      41.6935131,
+      -8.828277
+    ],
+    "saint-brice-courcelle": [
+      49.266197,
+      3.990229
+    ],
+    "braine": [
+      49.341609,
+      3.539822
+    ],
+    "st thieryy": [
+      49.3043539,
+      3.9651071
+    ]
+  }
 }
