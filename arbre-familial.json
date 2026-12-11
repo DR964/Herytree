@@ -7097,6 +7097,12 @@
               "name": "Jean Pierre Oscar CHARTAGNE",
               "role": "Témoin / Présent",
               "occupation": "Jardinier"
+            },
+            {
+              "personId": "",
+              "externalId": "EXT_1796999618204_57h",
+              "name": "Marie Victoire DUBOIS",
+              "role": "Témoin (hors arbre)"
             }
           ],
           "subjectOccupation": "",
@@ -7154,6 +7160,12 @@
               "name": "Jean Pierre Oscar CHARTAGNE",
               "role": "Témoin / Présent",
               "occupation": "Jardinier"
+            },
+            {
+              "personId": "",
+              "externalId": "EXT_1796999618204_57h",
+              "name": "Marie Victoire DUBOIS",
+              "role": "Témoin (hors arbre)"
             }
           ],
           "subjectOccupation": "Jardinier",
@@ -9755,7 +9767,12 @@
       }
     }
   },
-  "externalWitnesses": [],
+  "externalWitnesses": [
+    {
+      "id": "EXT_1796999618204_57h",
+      "name": "Marie Victoire DUBOIS"
+    }
+  ],
   "geoCache": {
     "epernay": [
       49.040236,
@@ -10187,6 +10204,11 @@
     {
       "ts": 1796999597857,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1796999618204,
+      "msg": "Ajout témoin sur Anastasie Honorine CAILLET",
       "via": ""
     }
   ]
