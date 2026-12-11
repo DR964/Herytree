@@ -7728,7 +7728,7 @@
       "sex": "M",
       "birt": {
         "date": "04/02/1861",
-        "place": "Prouilly (51)"
+        "place": "Pouillon (51)"
       },
       "deat": {
         "status": false,
@@ -10535,6 +10535,11 @@
     {
       "ts": 1797000473341,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797000505450,
+      "msg": "Modification birt.place de Jean Baptiste Albert JONOT",
       "via": ""
     }
   ]
