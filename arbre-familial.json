@@ -7364,7 +7364,7 @@
       "sex": "M",
       "birt": {
         "date": "29/11/1845",
-        "place": "Gentilly"
+        "place": "Gentilly ("
       },
       "deat": {
         "status": true,
@@ -11198,6 +11198,11 @@
     {
       "ts": 1797014389607,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797014408010,
+      "msg": "Modification birt.place de Jules Germain BAGARY",
       "via": ""
     }
   ]
