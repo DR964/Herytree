@@ -7093,7 +7093,7 @@
           "spouseId": "I38",
           "witnesses": [],
           "subjectOccupation": "",
-          "spouseOccupation": "",
+          "spouseOccupation": "Jardinier",
           "householdAddress": "",
           "note": "",
           "mediaType": "url",
@@ -7142,7 +7142,7 @@
           "url": "https://archives.marne.fr/ark:/86869/jt4b2pq6s3xk/44369326-c7b8-4013-b9b6-7ad33550ad1d",
           "spouseId": "I37",
           "witnesses": [],
-          "subjectOccupation": "",
+          "subjectOccupation": "Jardinier",
           "spouseOccupation": "",
           "householdAddress": "",
           "note": "",
@@ -10034,6 +10034,11 @@
     {
       "ts": 1796999199748,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1796999361252,
+      "msg": "Modification acte de Anastasie Honorine CAILLET",
       "via": ""
     }
   ]
