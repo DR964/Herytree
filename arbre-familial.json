@@ -7659,7 +7659,7 @@
           "spouseId": "I306",
           "witnesses": [],
           "subjectOccupation": "",
-          "spouseOccupation": "",
+          "spouseOccupation": "Vigneron",
           "householdAddress": "",
           "note": "",
           "mediaType": "url",
@@ -7750,7 +7750,7 @@
           "url": "https://archives.marne.fr/ark:/86869/jt4b2pq6s3xk/5b3129ab-663b-4450-972f-a7522fd455f7",
           "spouseId": "I303",
           "witnesses": [],
-          "subjectOccupation": "",
+          "subjectOccupation": "Vigneron",
           "spouseOccupation": "",
           "householdAddress": "",
           "note": "",
@@ -10507,6 +10507,11 @@
     {
       "ts": 1797000401549,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797000412069,
+      "msg": "Modification acte de Jean Baptiste Albert JONOT",
       "via": ""
     }
   ]
