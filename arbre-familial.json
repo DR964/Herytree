@@ -7085,12 +7085,12 @@
         {
           "id": "DOC_1796999111054_vsos",
           "title": "",
-          "category": "Acte de naissance",
+          "category": "Acte de mariage",
           "customCategory": "",
           "date": "1867*",
           "place": "",
           "url": "",
-          "spouseId": "",
+          "spouseId": "I38",
           "witnesses": [],
           "subjectOccupation": "",
           "spouseOccupation": "",
@@ -7131,7 +7131,26 @@
       "occu": "Jardinier à Merfy",
       "note": "",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1796999111054_vsos",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "1867*",
+          "place": "",
+          "url": "",
+          "spouseId": "I37",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "",
+          "mediaType": "url",
+          "dataUrl": "",
+          "_mirrorOfPersonId": "I37"
+        }
+      ],
       "events": [],
       "famc": "",
       "fams": [
@@ -9954,6 +9973,11 @@
     {
       "ts": 1796999111054,
       "msg": "Ajout d'un acte sur la fiche de Anastasie Honorine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1796999114008,
+      "msg": "Modification acte de Anastasie Honorine CAILLET",
       "via": ""
     }
   ]
