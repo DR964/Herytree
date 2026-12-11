@@ -6895,6 +6895,11 @@
               "name": "Pacifique Isidore MANACHE",
               "role": "Témoin / Présent",
               "occupation": "Cordonnier "
+            },
+            {
+              "personId": "I32",
+              "name": "Elisa Eulalie NOËL",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "Couturière ",
@@ -6945,6 +6950,11 @@
               "name": "Pacifique Isidore MANACHE",
               "role": "Témoin / Présent",
               "occupation": "Cordonnier "
+            },
+            {
+              "personId": "I32",
+              "name": "Elisa Eulalie NOËL",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "Cordonier",
@@ -10991,6 +11001,11 @@
     {
       "ts": 1797001831625,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797001842247,
+      "msg": "Ajout témoin sur Marie Félicie Joséphine CAILLET",
       "via": ""
     }
   ]
