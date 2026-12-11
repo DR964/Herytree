@@ -6899,7 +6899,8 @@
             {
               "personId": "I32",
               "name": "Elisa Eulalie NOËL",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "occupation": "sp"
             }
           ],
           "subjectOccupation": "Couturière ",
@@ -6954,7 +6955,8 @@
             {
               "personId": "I32",
               "name": "Elisa Eulalie NOËL",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "occupation": "sp"
             }
           ],
           "subjectOccupation": "Cordonier",
@@ -11006,6 +11008,11 @@
     {
       "ts": 1797001842247,
       "msg": "Ajout témoin sur Marie Félicie Joséphine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797001850260,
+      "msg": "Profession relevée sur acte de Marie Félicie Joséphine CAILLET",
       "via": ""
     }
   ]
