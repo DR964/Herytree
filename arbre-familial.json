@@ -7247,7 +7247,8 @@
               "name": "Brachet Julien",
               "role": "Témoin (hors arbre)",
               "age": "38 ans",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "occupation": "Ma"
             }
           ],
           "subjectOccupation": "",
@@ -12554,6 +12555,11 @@
     {
       "ts": 1797259843883,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797259855955,
+      "msg": "Détails d’acte de Robert Emile CAILLET",
       "via": ""
     }
   ],
