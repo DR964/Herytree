@@ -7495,7 +7495,8 @@
               "personId": "I35",
               "name": "Jean Marie Désiré QUARRÉ",
               "role": "Père de l’épouse",
-              "occupation": "Vigneron"
+              "occupation": "Vigneron",
+              "residence": "Prouilly (51)"
             },
             {
               "personId": "I36",
@@ -7579,7 +7580,8 @@
               "personId": "I35",
               "name": "Jean Marie Désiré QUARRÉ",
               "role": "Père de l’épouse",
-              "occupation": "Vigneron"
+              "occupation": "Vigneron",
+              "residence": "Prouilly (51)"
             },
             {
               "personId": "I36",
@@ -12389,6 +12391,11 @@
     {
       "ts": 1797258599254,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797258610579,
+      "msg": "Détails d’acte de Clément Toussaint CAILLET",
       "via": ""
     }
   ],
