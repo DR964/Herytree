@@ -6445,7 +6445,7 @@
     },
     "I11": {
       "id": "I11",
-      "given": "Jean Baptistee",
+      "given": "Jean Baptiste",
       "surname": "Herbillon",
       "sex": "M",
       "birt": {
@@ -11299,6 +11299,11 @@
     {
       "ts": 1797254017722,
       "msg": "Modification given de Jean Baptistee HERBILLON",
+      "via": ""
+    },
+    {
+      "ts": 1797254043571,
+      "msg": "Modification given de Jean Baptiste HERBILLON",
       "via": ""
     }
   ],
