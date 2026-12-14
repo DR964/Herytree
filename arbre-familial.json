@@ -6496,7 +6496,7 @@
               "age": "37 ans",
               "occupation": "Jardinier",
               "residence": "Chenay (51)",
-              "relation": "oncle"
+              "relation": "oncle maternel"
             }
           ],
           "subjectOccupation": "",
@@ -11638,10 +11638,10 @@
       "n": 2
     },
     {
-      "ts": 1797255990092,
+      "ts": 1797255993261,
       "msg": "Détails d’acte de Rose Ernest CAILLET",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
