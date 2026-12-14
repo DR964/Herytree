@@ -5798,7 +5798,8 @@
             {
               "personId": "I8",
               "name": "Toussaint \"Jean Marie\" Antoine CAILLET",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "age": "49 ans "
             }
           ],
           "subjectOccupation": "",
@@ -12026,6 +12027,11 @@
     {
       "ts": 1797257122380,
       "msg": "Ajout témoin sur Henry CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797257134755,
+      "msg": "Détails d’acte de Henry CAILLET",
       "via": ""
     }
   ],
