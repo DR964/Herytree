@@ -6452,7 +6452,8 @@
             {
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
-              "role": "Mère"
+              "role": "Mère",
+              "age": "37 ans"
             }
           ],
           "subjectOccupation": "",
@@ -11875,10 +11876,10 @@
       "via": ""
     },
     {
-      "ts": 1797256752749,
+      "ts": 1797256776470,
       "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
       "via": "",
-      "n": 4
+      "n": 5
     }
   ],
   "ageMargin": 1
