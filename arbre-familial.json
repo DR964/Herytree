@@ -7573,14 +7573,6 @@
           "spouseId": "I38",
           "witnesses": [
             {
-              "personId": "I307",
-              "name": "Jean Pierre Oscar CHARTAGNE",
-              "role": "Témoin / Présent",
-              "occupation": "Jardinier",
-              "residence": "Merfy",
-              "status": "marié(e)"
-            },
-            {
               "personId": "I308",
               "name": "Marie Victor DUBOIS",
               "role": "Mère de l’époux",
@@ -7644,14 +7636,6 @@
           "url": "https://archives.marne.fr/ark:/86869/jt4b2pq6s3xk/44369326-c7b8-4013-b9b6-7ad33550ad1d",
           "spouseId": "I37",
           "witnesses": [
-            {
-              "personId": "I307",
-              "name": "Jean Pierre Oscar CHARTAGNE",
-              "role": "Témoin / Présent",
-              "occupation": "Jardinier",
-              "residence": "Merfy",
-              "status": "marié(e)"
-            },
             {
               "personId": "I308",
               "name": "Marie Victor DUBOIS",
@@ -12086,10 +12070,10 @@
       "via": ""
     },
     {
-      "ts": 1797257792183,
+      "ts": 1797257802415,
       "msg": "Détails d’acte de Anastasie Honorine CAILLET",
       "via": "",
-      "n": 6
+      "n": 7
     }
   ],
   "ageMargin": 1
