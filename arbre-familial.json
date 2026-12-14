@@ -12212,6 +12212,16 @@
       "ts": 1797258310349,
       "msg": "Modification acte de Robert Clément CAILLET",
       "via": ""
+    },
+    {
+      "ts": 1797258311036,
+      "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797258312021,
+      "msg": "Mise à jour",
+      "via": ""
     }
   ],
   "ageMargin": 1
