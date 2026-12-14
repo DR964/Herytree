@@ -7246,7 +7246,28 @@
           "place": "Chenay (51)",
           "url": "https://archives.marne.fr/ark:/86869/jt4b2pq6s3xk/3e3ad25e-c452-481c-a6ba-776b9381906b",
           "spouseId": "I30",
-          "witnesses": [],
+          "witnesses": [
+            {
+              "personId": "I3",
+              "name": "Alexandre CAILLET",
+              "role": "Père de l’épouse"
+            },
+            {
+              "personId": "I4",
+              "name": "Joséphine Claire Léonie HERBILLON",
+              "role": "Mère de l’épouse"
+            },
+            {
+              "personId": "I31",
+              "name": "Pacifique Isidore MANACHE",
+              "role": "Père de l’époux"
+            },
+            {
+              "personId": "I32",
+              "name": "Elisa Eulalie NOËL",
+              "role": "Mère de l’époux"
+            }
+          ],
           "subjectOccupation": "Couturière ",
           "spouseOccupation": "Cordonier",
           "householdAddress": "",
@@ -7294,7 +7315,28 @@
           "place": "Chenay (51)",
           "url": "https://archives.marne.fr/ark:/86869/jt4b2pq6s3xk/3e3ad25e-c452-481c-a6ba-776b9381906b",
           "spouseId": "I29",
-          "witnesses": [],
+          "witnesses": [
+            {
+              "personId": "I3",
+              "name": "Alexandre CAILLET",
+              "role": "Père de l’épouse"
+            },
+            {
+              "personId": "I4",
+              "name": "Joséphine Claire Léonie HERBILLON",
+              "role": "Mère de l’épouse"
+            },
+            {
+              "personId": "I31",
+              "name": "Pacifique Isidore MANACHE",
+              "role": "Père de l’époux"
+            },
+            {
+              "personId": "I32",
+              "name": "Elisa Eulalie NOËL",
+              "role": "Mère de l’époux"
+            }
+          ],
           "subjectOccupation": "Cordonier",
           "spouseOccupation": "Couturière ",
           "householdAddress": "",
@@ -12355,10 +12397,10 @@
       "via": ""
     },
     {
-      "ts": 1797259250643,
+      "ts": 1797259252417,
       "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
       "via": "",
-      "n": 4
+      "n": 5
     }
   ],
   "ageMargin": 1
