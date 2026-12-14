@@ -5257,7 +5257,8 @@
               "age": "25 ans",
               "occupation": "SP",
               "residence": "Braine",
-              "livesWith": "avec son mari"
+              "livesWith": "avec son mari",
+              "relation": "mère"
             }
           ],
           "subjectOccupation": "",
@@ -11374,10 +11375,10 @@
       "via": ""
     },
     {
-      "ts": 1797254411091,
+      "ts": 1797254414229,
       "msg": "Détails d’acte de Henri Georges RENAUD",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
