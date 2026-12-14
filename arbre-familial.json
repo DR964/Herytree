@@ -7477,7 +7477,8 @@
               "name": "Alexandre CAILLET",
               "role": "Père de l’époux",
               "occupation": "Charron",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "relation": "père"
             },
             {
               "personId": "I4",
@@ -7549,7 +7550,8 @@
               "name": "Alexandre CAILLET",
               "role": "Père de l’époux",
               "occupation": "Charron",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "relation": "père"
             },
             {
               "personId": "I4",
@@ -12346,10 +12348,10 @@
       "via": ""
     },
     {
-      "ts": 1797258501226,
+      "ts": 1797258503368,
       "msg": "Détails d’acte de Clément Toussaint CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
