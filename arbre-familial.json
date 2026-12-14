@@ -6485,7 +6485,8 @@
               "personId": "I33",
               "name": "Clément Toussaint CAILLET",
               "role": "Témoin",
-              "age": "42 ans"
+              "age": "42 ans",
+              "occupation": "Charpentier"
             }
           ],
           "subjectOccupation": "",
@@ -11615,9 +11616,10 @@
       "via": ""
     },
     {
-      "ts": 1797255712869,
+      "ts": 1797255716949,
       "msg": "Détails d’acte de Rose Ernest CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
