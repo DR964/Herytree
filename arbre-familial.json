@@ -7598,7 +7598,8 @@
             {
               "personId": "I307",
               "name": "Jean Pierre Oscar CHARTOGNE",
-              "role": "Père de l’époux"
+              "role": "Père de l’époux",
+              "occupation": "Jardinier"
             }
           ],
           "subjectOccupation": "SP",
@@ -7683,7 +7684,8 @@
             {
               "personId": "I307",
               "name": "Jean Pierre Oscar CHARTOGNE",
-              "role": "Père de l’époux"
+              "role": "Père de l’époux",
+              "occupation": "Jardinier"
             }
           ],
           "subjectOccupation": "Jardinier",
@@ -12123,10 +12125,10 @@
       "via": ""
     },
     {
-      "ts": 1797257859310,
+      "ts": 1797257887209,
       "msg": "Détails d’acte de Anastasie Honorine CAILLET",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
