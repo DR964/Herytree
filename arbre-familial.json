@@ -6460,7 +6460,18 @@
           "place": "Chenay (51)",
           "url": "",
           "spouseId": "",
-          "witnesses": [],
+          "witnesses": [
+            {
+              "personId": "I3",
+              "name": "Alexandre CAILLET",
+              "role": "Père"
+            },
+            {
+              "personId": "I4",
+              "name": "Joséphine Claire Léonie HERBILLON",
+              "role": "Mère"
+            }
+          ],
           "subjectOccupation": "",
           "spouseOccupation": "",
           "householdAddress": "",
@@ -11577,9 +11588,10 @@
       "via": ""
     },
     {
-      "ts": 1797255516467,
+      "ts": 1797255545739,
       "msg": "Détails d’acte de Rose Ernest CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
