@@ -7256,7 +7256,8 @@
               "name": "Mercier Adolphe",
               "role": "Témoin (hors arbre)",
               "age": "47 ans",
-              "occupation": "Instituteur"
+              "occupation": "Instituteur",
+              "residence": "Chenay (51)"
             }
           ],
           "subjectOccupation": "",
@@ -12581,10 +12582,10 @@
       "via": ""
     },
     {
-      "ts": 1797259923871,
+      "ts": 1797259928955,
       "msg": "Détails d’acte de Robert Emile CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
