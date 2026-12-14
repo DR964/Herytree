@@ -5282,7 +5282,7 @@
       "sex": "M",
       "birt": {
         "date": "01/05/1920",
-        "place": "Braine (02220)"
+        "place": "Braine (02)"
       },
       "deat": {
         "status": true,
@@ -12167,6 +12167,11 @@
     {
       "ts": 1797258167312,
       "msg": "Lieux géolocalisés",
+      "via": ""
+    },
+    {
+      "ts": 1797258201518,
+      "msg": "Modification birt.place de Henri Georges RENAUD",
       "via": ""
     }
   ],
