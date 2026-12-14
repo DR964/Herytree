@@ -6467,7 +6467,8 @@
               "role": "Père",
               "age": "36 ans",
               "occupation": "Charron",
-              "residence": "Chenay"
+              "residence": "Chenay",
+              "relation": "père"
             },
             {
               "personId": "I4",
@@ -11591,10 +11592,10 @@
       "via": ""
     },
     {
-      "ts": 1797255559115,
+      "ts": 1797255562940,
       "msg": "Détails d’acte de Rose Ernest CAILLET",
       "via": "",
-      "n": 5
+      "n": 6
     }
   ],
   "ageMargin": 1
