@@ -7208,7 +7208,9 @@
               "age": "26 ans",
               "occupation": "Charpentier",
               "residence": "Chenay (51)",
-              "relation": "père"
+              "relation": "père",
+              "status": "marié(e)",
+              "sign": "sait signer"
             },
             {
               "personId": "I13",
@@ -12647,10 +12649,10 @@
       "via": ""
     },
     {
-      "ts": 1797260055839,
+      "ts": 1797260057875,
       "msg": "Détails d’acte de Lucienne Louise CAILLET",
       "via": "",
-      "n": 7
+      "n": 8
     }
   ],
   "ageMargin": 1
