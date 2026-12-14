@@ -5242,7 +5242,8 @@
               "personId": "I500240",
               "name": "Léon Henri RENAUD",
               "role": "Père",
-              "age": "25 ans"
+              "age": "25 ans",
+              "occupation": "employer de chemin de fer"
             }
           ],
           "subjectOccupation": "",
@@ -11337,10 +11338,10 @@
       "via": ""
     },
     {
-      "ts": 1797254290563,
+      "ts": 1797254300828,
       "msg": "Détails d’acte de Henri Georges RENAUD",
       "via": "",
-      "n": 4
+      "n": 5
     }
   ],
   "ageMargin": 1
