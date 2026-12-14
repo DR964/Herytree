@@ -7589,7 +7589,8 @@
             {
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
-              "role": "Mère de l’épouse"
+              "role": "Mère de l’épouse",
+              "occupation": "SP"
             },
             {
               "personId": "I307",
@@ -7670,7 +7671,8 @@
             {
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
-              "role": "Mère de l’épouse"
+              "role": "Mère de l’épouse",
+              "occupation": "SP"
             },
             {
               "personId": "I307",
@@ -12104,10 +12106,10 @@
       "via": ""
     },
     {
-      "ts": 1797257820824,
+      "ts": 1797257834070,
       "msg": "Détails d’acte de Anastasie Honorine CAILLET",
       "via": "",
-      "n": 10
+      "n": 11
     }
   ],
   "ageMargin": 1
