@@ -7583,7 +7583,8 @@
               "personId": "I3",
               "name": "Alexandre CAILLET",
               "role": "Père de l’épouse",
-              "occupation": "Charron"
+              "occupation": "Charron",
+              "residence": "Chenay (51)"
             },
             {
               "personId": "I4",
@@ -7663,7 +7664,8 @@
               "personId": "I3",
               "name": "Alexandre CAILLET",
               "role": "Père de l’épouse",
-              "occupation": "Charron"
+              "occupation": "Charron",
+              "residence": "Chenay (51)"
             },
             {
               "personId": "I4",
@@ -12102,10 +12104,10 @@
       "via": ""
     },
     {
-      "ts": 1797257815798,
+      "ts": 1797257820824,
       "msg": "Détails d’acte de Anastasie Honorine CAILLET",
       "via": "",
-      "n": 9
+      "n": 10
     }
   ],
   "ageMargin": 1
