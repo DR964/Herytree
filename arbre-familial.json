@@ -6484,7 +6484,8 @@
             {
               "personId": "I33",
               "name": "Clément Toussaint CAILLET",
-              "role": "Témoin"
+              "role": "Témoin",
+              "age": "42 ans"
             }
           ],
           "subjectOccupation": "",
@@ -11611,6 +11612,11 @@
     {
       "ts": 1797255695399,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797255712869,
+      "msg": "Détails d’acte de Rose Ernest CAILLET",
       "via": ""
     }
   ],
