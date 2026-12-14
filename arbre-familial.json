@@ -8263,6 +8263,11 @@
               "role": "Témoin / Présent",
               "occupation": "SP",
               "residence": "Chenay (51)"
+            },
+            {
+              "personId": "",
+              "name": "",
+              "role": "Père de l’époux"
             }
           ],
           "subjectOccupation": "Vigneronne",
@@ -8378,6 +8383,11 @@
               "role": "Témoin / Présent",
               "occupation": "SP",
               "residence": "Chenay (51)"
+            },
+            {
+              "personId": "",
+              "name": "",
+              "role": "Père de l’époux"
             }
           ],
           "subjectOccupation": "Vigneron",
@@ -12390,10 +12400,10 @@
       "via": ""
     },
     {
-      "ts": 1797259019324,
+      "ts": 1797259033913,
       "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
       "via": "",
-      "n": 5
+      "n": 6
     }
   ],
   "ageMargin": 1
