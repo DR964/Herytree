@@ -6477,7 +6477,8 @@
               "age": "32 ans",
               "occupation": "Vigneronne",
               "residence": "Chenay (51)",
-              "livesWith": "avec son mari"
+              "livesWith": "avec son mari",
+              "relation": "mère"
             }
           ],
           "subjectOccupation": "",
@@ -11596,10 +11597,10 @@
       "via": ""
     },
     {
-      "ts": 1797255628854,
+      "ts": 1797255632126,
       "msg": "Détails d’acte de Rose Ernest CAILLET",
       "via": "",
-      "n": 12
+      "n": 13
     }
   ],
   "ageMargin": 1
