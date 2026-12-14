@@ -6465,7 +6465,8 @@
               "personId": "I3",
               "name": "Alexandre CAILLET",
               "role": "Père",
-              "age": "36 ans"
+              "age": "36 ans",
+              "occupation": "Charron"
             },
             {
               "personId": "I4",
@@ -11589,10 +11590,10 @@
       "via": ""
     },
     {
-      "ts": 1797255550682,
+      "ts": 1797255555886,
       "msg": "Détails d’acte de Rose Ernest CAILLET",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
