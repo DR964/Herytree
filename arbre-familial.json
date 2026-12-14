@@ -7619,7 +7619,12 @@
           "householdAddress": "Merfy (51)",
           "note": "",
           "mediaType": "url",
-          "dataUrl": ""
+          "dataUrl": "",
+          "det": {
+            "c": {
+              "age": "26 ans"
+            }
+          }
         }
       ],
       "events": [],
@@ -12073,6 +12078,11 @@
       "msg": "Détails d’acte de Henry CAILLET",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797257298984,
+      "msg": "Détails d’acte de Anastasie Honorine CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1
