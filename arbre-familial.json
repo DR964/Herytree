@@ -2620,7 +2620,13 @@
           "place": "Chenay (51)",
           "url": "",
           "spouseId": "",
-          "witnesses": [],
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "",
+              "role": "Père"
+            }
+          ],
           "subjectOccupation": "",
           "spouseOccupation": "",
           "householdAddress": "Chenay",
@@ -11454,10 +11460,10 @@
       "n": 3
     },
     {
-      "ts": 1797254906083,
+      "ts": 1797254936711,
       "msg": "Détails d’acte de Robert Clément CAILLET",
       "via": "",
-      "n": 5
+      "n": 6
     }
   ],
   "ageMargin": 1
