@@ -7255,7 +7255,8 @@
               "externalId": "EXT_1797259903671_24o",
               "name": "Mercier Adolphe",
               "role": "Témoin (hors arbre)",
-              "age": "47 ans"
+              "age": "47 ans",
+              "occupation": "Instituteur"
             }
           ],
           "subjectOccupation": "",
@@ -12580,9 +12581,10 @@
       "via": ""
     },
     {
-      "ts": 1797259919435,
+      "ts": 1797259923871,
       "msg": "Détails d’acte de Robert Emile CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
