@@ -7581,11 +7581,6 @@
               "status": "marié(e)"
             },
             {
-              "personId": "I4",
-              "name": "Joséphine Claire Léonie HERBILLON",
-              "role": "Témoin / Présent"
-            },
-            {
               "personId": "",
               "externalId": "EXT_1797000050396_glo",
               "name": "Nicolas Théotine CHARTOGNE",
@@ -7680,11 +7675,6 @@
               "occupation": "Jardinier",
               "residence": "Merfy",
               "status": "marié(e)"
-            },
-            {
-              "personId": "I4",
-              "name": "Joséphine Claire Léonie HERBILLON",
-              "role": "Témoin / Présent"
             },
             {
               "personId": "",
@@ -12144,9 +12134,10 @@
       "via": ""
     },
     {
-      "ts": 1797257733844,
+      "ts": 1797257738628,
       "msg": "Détails d’acte de Anastasie Honorine CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
