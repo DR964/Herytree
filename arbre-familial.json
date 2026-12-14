@@ -7206,7 +7206,8 @@
               "name": "Rose Ernest CAILLET",
               "role": "Père",
               "age": "26 ans",
-              "occupation": "Charpentier"
+              "occupation": "Charpentier",
+              "residence": "Chenay (51)"
             },
             {
               "personId": "I13",
@@ -12629,10 +12630,10 @@
       "via": ""
     },
     {
-      "ts": 1797259998988,
+      "ts": 1797260006441,
       "msg": "Détails d’acte de Lucienne Louise CAILLET",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
