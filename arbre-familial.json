@@ -6636,7 +6636,8 @@
               "personId": "I9",
               "name": "Marie Cécile Honorine GRIGNON",
               "role": "Mère",
-              "relation": "mère"
+              "relation": "mère",
+              "status": "marié(e)"
             }
           ],
           "subjectOccupation": "",
@@ -11719,10 +11720,10 @@
       "via": ""
     },
     {
-      "ts": 1797256261541,
+      "ts": 1797256263980,
       "msg": "Détails d’acte de Marie Elisa CAILLET",
       "via": "",
-      "n": 7
+      "n": 8
     }
   ],
   "ageMargin": 1
