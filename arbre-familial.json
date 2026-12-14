@@ -7476,7 +7476,8 @@
               "personId": "I3",
               "name": "Alexandre CAILLET",
               "role": "Père de l’époux",
-              "occupation": "Charron"
+              "occupation": "Charron",
+              "residence": "Chenay"
             },
             {
               "personId": "I4",
@@ -7547,7 +7548,8 @@
               "personId": "I3",
               "name": "Alexandre CAILLET",
               "role": "Père de l’époux",
-              "occupation": "Charron"
+              "occupation": "Charron",
+              "residence": "Chenay"
             },
             {
               "personId": "I4",
@@ -12341,6 +12343,11 @@
     {
       "ts": 1797258483055,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797258497238,
+      "msg": "Détails d’acte de Clément Toussaint CAILLET",
       "via": ""
     }
   ],
