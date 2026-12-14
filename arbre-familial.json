@@ -7032,7 +7032,8 @@
               "role": "Père de l’époux",
               "occupation": "Charpentier",
               "residence": "Chenay (51)",
-              "relation": "père"
+              "relation": "père",
+              "status": "marié(e)"
             },
             {
               "personId": "I9",
@@ -7106,7 +7107,8 @@
               "role": "Père de l’époux",
               "occupation": "Charpentier",
               "residence": "Chenay (51)",
-              "relation": "père"
+              "relation": "père",
+              "status": "marié(e)"
             },
             {
               "personId": "I9",
@@ -12834,9 +12836,10 @@
       "via": ""
     },
     {
-      "ts": 1797260825745,
+      "ts": 1797260828833,
       "msg": "Détails d’acte de Ernest Théophile CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
