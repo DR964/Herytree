@@ -7276,7 +7276,7 @@
             }
           ],
           "subjectOccupation": "Couturière ",
-          "spouseOccupation": "Cordonier",
+          "spouseOccupation": "Cordonnier",
           "householdAddress": "",
           "note": "",
           "mediaType": "url",
@@ -7358,7 +7358,7 @@
               "residence": "Hermonville (51)"
             }
           ],
-          "subjectOccupation": "Cordonier",
+          "subjectOccupation": "Cordonnier",
           "spouseOccupation": "Couturière ",
           "householdAddress": "",
           "note": "",
@@ -12465,6 +12465,11 @@
       "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
       "via": "",
       "n": 4
+    },
+    {
+      "ts": 1797259440355,
+      "msg": "Modification acte de Marie Félicie Joséphine CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1
