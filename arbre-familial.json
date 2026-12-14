@@ -8268,7 +8268,8 @@
             {
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "occupation": "SP"
             },
             {
               "personId": "",
@@ -8413,7 +8414,8 @@
             {
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "occupation": "SP"
             },
             {
               "personId": "",
@@ -12439,10 +12441,10 @@
       "via": ""
     },
     {
-      "ts": 1797258858734,
+      "ts": 1797258862263,
       "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
       "via": "",
-      "n": 7
+      "n": 8
     }
   ],
   "ageMargin": 1
