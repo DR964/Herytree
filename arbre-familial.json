@@ -5773,7 +5773,18 @@
           "place": "Chenay (51)",
           "url": "",
           "spouseId": "",
-          "witnesses": [],
+          "witnesses": [
+            {
+              "personId": "I3",
+              "name": "Alexandre CAILLET",
+              "role": "Père"
+            },
+            {
+              "personId": "I4",
+              "name": "Joséphine Claire Léonie HERBILLON",
+              "role": "Mère"
+            }
+          ],
           "subjectOccupation": "",
           "spouseOccupation": "",
           "householdAddress": "",
@@ -11983,6 +11994,11 @@
     {
       "ts": 1797257013932,
       "msg": "Ajout d'un acte sur la fiche de Henry CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797257019140,
+      "msg": "Détails d’acte de Henry CAILLET",
       "via": ""
     }
   ],
