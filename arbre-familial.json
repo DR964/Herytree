@@ -7213,7 +7213,25 @@
       "occu": "",
       "note": "Acte de naissance : Chenay, registre 2 E 163/12, acte n° 6 du 19 décembre 1896. Né le 19/12/1896 à 9h, fils d'Ernest Théophile Caillet, 32 ans, charpentier, et de Julia Mathilde Disant, 22 ans, épicière. Mention marginale : marié à Reims le 29/04/1926 (nom du conjoint illisible).",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797259657276_6bdz",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "19/12/1896",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "",
+          "mediaType": "url",
+          "dataUrl": ""
+        }
+      ],
       "events": [],
       "famc": "F10",
       "fams": []
@@ -12479,6 +12497,11 @@
     {
       "ts": 1797259443608,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797259657276,
+      "msg": "Ajout d'un acte sur la fiche de Robert Emile CAILLET",
       "via": ""
     }
   ],
