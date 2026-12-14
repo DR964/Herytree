@@ -6445,7 +6445,8 @@
               "age": "41 ans",
               "occupation": "Charron",
               "residence": "Chenay",
-              "relation": "père"
+              "relation": "père",
+              "status": "marié(e)"
             },
             {
               "personId": "I4",
@@ -11873,10 +11874,10 @@
       "via": ""
     },
     {
-      "ts": 1797256747724,
+      "ts": 1797256750498,
       "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
