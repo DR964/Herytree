@@ -7248,7 +7248,7 @@
               "role": "Témoin (hors arbre)",
               "age": "38 ans",
               "residence": "Chenay (51)",
-              "occupation": "Ma"
+              "occupation": "Maçon"
             }
           ],
           "subjectOccupation": "",
@@ -12558,9 +12558,10 @@
       "via": ""
     },
     {
-      "ts": 1797259855955,
+      "ts": 1797259857352,
       "msg": "Détails d’acte de Robert Emile CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
