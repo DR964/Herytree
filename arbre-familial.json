@@ -7031,7 +7031,8 @@
               "name": "Toussaint \"Jean Marie\" Antoine CAILLET",
               "role": "Père de l’époux",
               "occupation": "Charpentier",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "relation": "père"
             },
             {
               "personId": "I9",
@@ -7104,7 +7105,8 @@
               "name": "Toussaint \"Jean Marie\" Antoine CAILLET",
               "role": "Père de l’époux",
               "occupation": "Charpentier",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "relation": "père"
             },
             {
               "personId": "I9",
@@ -12829,6 +12831,11 @@
     {
       "ts": 1797260811201,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797260825745,
+      "msg": "Détails d’acte de Ernest Théophile CAILLET",
       "via": ""
     }
   ],
