@@ -2638,7 +2638,8 @@
               "age": "25 ans",
               "occupation": "SP",
               "relation": "mère",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "livesWith": "son époux"
             }
           ],
           "subjectOccupation": "",
@@ -11485,10 +11486,10 @@
       "via": ""
     },
     {
-      "ts": 1797255076799,
+      "ts": 1797255081274,
       "msg": "Détails d’acte de Robert Clément CAILLET",
       "via": "",
-      "n": 4
+      "n": 5
     }
   ],
   "ageMargin": 1
