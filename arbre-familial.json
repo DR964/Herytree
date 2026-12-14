@@ -7025,7 +7025,29 @@
           "place": "Chenay (51)",
           "url": "",
           "spouseId": "I21",
-          "witnesses": [],
+          "witnesses": [
+            {
+              "personId": "I8",
+              "name": "Toussaint \"Jean Marie\" Antoine CAILLET",
+              "role": "Père de l’époux"
+            },
+            {
+              "personId": "I9",
+              "name": "Marie Cécile Honorine GRIGNON",
+              "role": "Mère de l’époux"
+            },
+            {
+              "personId": "I23",
+              "name": "Clovis DISTANT",
+              "role": "Père de l’épouse",
+              "deceased": true
+            },
+            {
+              "personId": "I24",
+              "name": "Francine Rosalie PETIT",
+              "role": "Mère de l’épouse"
+            }
+          ],
           "subjectOccupation": "Charpentier",
           "spouseOccupation": "",
           "householdAddress": "",
@@ -7073,7 +7095,29 @@
           "place": "Chenay (51)",
           "url": "",
           "spouseId": "I20",
-          "witnesses": [],
+          "witnesses": [
+            {
+              "personId": "I8",
+              "name": "Toussaint \"Jean Marie\" Antoine CAILLET",
+              "role": "Père de l’époux"
+            },
+            {
+              "personId": "I9",
+              "name": "Marie Cécile Honorine GRIGNON",
+              "role": "Mère de l’époux"
+            },
+            {
+              "personId": "I23",
+              "name": "Clovis DISTANT",
+              "role": "Père de l’épouse",
+              "deceased": true
+            },
+            {
+              "personId": "I24",
+              "name": "Francine Rosalie PETIT",
+              "role": "Mère de l’épouse"
+            }
+          ],
           "subjectOccupation": "",
           "spouseOccupation": "Charpentier",
           "householdAddress": "",
@@ -12772,9 +12816,10 @@
       "via": ""
     },
     {
-      "ts": 1797260750127,
+      "ts": 1797260762874,
       "msg": "Détails d’acte de Ernest Théophile CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
