@@ -2651,6 +2651,11 @@
               "occupation": "Charpentier",
               "residence": "Chenay",
               "relation": ""
+            },
+            {
+              "personId": "",
+              "name": "",
+              "role": "Témoin"
             }
           ],
           "subjectOccupation": "",
@@ -11528,10 +11533,10 @@
       "via": ""
     },
     {
-      "ts": 1797255297214,
+      "ts": 1797255308821,
       "msg": "Détails d’acte de Robert Clément CAILLET",
       "via": "",
-      "n": 4
+      "n": 5
     }
   ],
   "ageMargin": 1
