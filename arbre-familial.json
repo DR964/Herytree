@@ -5267,7 +5267,10 @@
           "householdAddress": "Braine (51)",
           "note": "",
           "mediaType": "url",
-          "dataUrl": ""
+          "dataUrl": "",
+          "det": {
+            "num": "31"
+          }
         }
       ],
       "events": [],
@@ -11390,6 +11393,11 @@
     {
       "ts": 1797254542977,
       "msg": "Modification acte de Henri Georges RENAUD",
+      "via": ""
+    },
+    {
+      "ts": 1797254560994,
+      "msg": "Détails d’acte de Henri Georges RENAUD",
       "via": ""
     }
   ],
