@@ -5808,7 +5808,8 @@
               "name": "Charles Rémi HERBILLON",
               "role": "Témoin / Présent",
               "age": "43 ans",
-              "occupation": "Jardinier"
+              "occupation": "Jardinier",
+              "residence": "Chenay (51)"
             }
           ],
           "subjectOccupation": "",
@@ -12055,10 +12056,10 @@
       "via": ""
     },
     {
-      "ts": 1797257174511,
+      "ts": 1797257179846,
       "msg": "Détails d’acte de Henry CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
