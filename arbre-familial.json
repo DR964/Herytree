@@ -7590,7 +7590,8 @@
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
               "role": "Mère de l’épouse",
-              "occupation": "SP"
+              "occupation": "SP",
+              "residence": "Chenay (51)"
             },
             {
               "personId": "I307",
@@ -7672,7 +7673,8 @@
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
               "role": "Mère de l’épouse",
-              "occupation": "SP"
+              "occupation": "SP",
+              "residence": "Chenay (51)"
             },
             {
               "personId": "I307",
@@ -12114,6 +12116,11 @@
     {
       "ts": 1797257836664,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797257850682,
+      "msg": "Détails d’acte de Anastasie Honorine CAILLET",
       "via": ""
     }
   ],
