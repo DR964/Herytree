@@ -5790,7 +5790,8 @@
               "name": "Joséphine Claire Léonie HERBILLON",
               "role": "Mère",
               "age": "38 ans ",
-              "status": "marié(e)"
+              "status": "marié(e)",
+              "occupation": "SP"
             }
           ],
           "subjectOccupation": "",
@@ -12005,10 +12006,10 @@
       "via": ""
     },
     {
-      "ts": 1797257088425,
+      "ts": 1797257090884,
       "msg": "Détails d’acte de Henry CAILLET",
       "via": "",
-      "n": 9
+      "n": 10
     }
   ],
   "ageMargin": 1
