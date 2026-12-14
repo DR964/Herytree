@@ -7576,7 +7576,8 @@
               "personId": "I307",
               "name": "Jean Pierre Oscar CHARTAGNE",
               "role": "Témoin / Présent",
-              "occupation": "Jardinier"
+              "occupation": "Jardinier",
+              "residence": "Merfy"
             },
             {
               "personId": "I3",
@@ -7669,7 +7670,8 @@
               "personId": "I307",
               "name": "Jean Pierre Oscar CHARTAGNE",
               "role": "Témoin / Présent",
-              "occupation": "Jardinier"
+              "occupation": "Jardinier",
+              "residence": "Merfy"
             },
             {
               "personId": "I3",
@@ -12083,10 +12085,10 @@
       "n": 2
     },
     {
-      "ts": 1797257326706,
+      "ts": 1797257365828,
       "msg": "Détails d’acte de Anastasie Honorine CAILLET",
       "via": "",
-      "n": 5
+      "n": 6
     }
   ],
   "ageMargin": 1
