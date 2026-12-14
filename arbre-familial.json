@@ -7295,7 +7295,12 @@
           "householdAddress": "",
           "note": "",
           "mediaType": "url",
-          "dataUrl": ""
+          "dataUrl": "",
+          "det": {
+            "c": {
+              "age": "29 ans"
+            }
+          }
         }
       ],
       "events": [],
@@ -12423,6 +12428,11 @@
     {
       "ts": 1797259084927,
       "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797259227349,
+      "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
       "via": ""
     }
   ],
