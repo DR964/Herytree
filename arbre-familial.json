@@ -5780,7 +5780,8 @@
               "role": "Père",
               "age": "42 ans",
               "occupation": "Charron",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "relation": "père"
             },
             {
               "personId": "I4",
@@ -12000,10 +12001,10 @@
       "via": ""
     },
     {
-      "ts": 1797257043067,
+      "ts": 1797257046316,
       "msg": "Détails d’acte de Henry CAILLET",
       "via": "",
-      "n": 4
+      "n": 5
     }
   ],
   "ageMargin": 1
