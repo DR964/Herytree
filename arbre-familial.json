@@ -2667,7 +2667,7 @@
           ],
           "subjectOccupation": "",
           "spouseOccupation": "",
-          "householdAddress": "Chenay",
+          "householdAddress": "Chenay (51)",
           "note": "",
           "mediaType": "url",
           "dataUrl": "",
@@ -12206,6 +12206,11 @@
     {
       "ts": 1797258295582,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797258310349,
+      "msg": "Modification acte de Robert Clément CAILLET",
       "via": ""
     }
   ],
