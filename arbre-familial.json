@@ -7029,7 +7029,8 @@
             {
               "personId": "I8",
               "name": "Toussaint \"Jean Marie\" Antoine CAILLET",
-              "role": "Père de l’époux"
+              "role": "Père de l’époux",
+              "occupation": "Charpentier"
             },
             {
               "personId": "I9",
@@ -7099,7 +7100,8 @@
             {
               "personId": "I8",
               "name": "Toussaint \"Jean Marie\" Antoine CAILLET",
-              "role": "Père de l’époux"
+              "role": "Père de l’époux",
+              "occupation": "Charpentier"
             },
             {
               "personId": "I9",
@@ -12816,10 +12818,10 @@
       "via": ""
     },
     {
-      "ts": 1797260762874,
+      "ts": 1797260791613,
       "msg": "Détails d’acte de Ernest Théophile CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
