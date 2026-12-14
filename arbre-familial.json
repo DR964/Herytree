@@ -5763,7 +5763,25 @@
       "occu": "Charpentier",
       "note": "Acte de naissance : Chenay, registre 2 E 163/10, acte n° 3 du 24 juin 1881. Né le 24/06/1881 à 1h, fils d'Alexandre Caillet, 42 ans, charron, et de Joséphine Claire Léonie Herbillon, 38 ans. Mention marginale : décédé à Chenay le 15/02/1952.Recensement de Tinqueux 1946 (ménage n° 37) : Henri Caillet, né en 1881 à Chenay, bûcheron.",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797257013932_tmj0",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "24 JUN 1881",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "",
+          "mediaType": "url",
+          "dataUrl": ""
+        }
+      ],
       "events": [],
       "famc": "F2",
       "fams": [
@@ -11960,6 +11978,11 @@
     {
       "ts": 1797256935261,
       "msg": "Enregistrement manuel",
+      "via": ""
+    },
+    {
+      "ts": 1797257013932,
+      "msg": "Ajout d'un acte sur la fiche de Henry CAILLET",
       "via": ""
     }
   ],
