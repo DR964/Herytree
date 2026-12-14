@@ -6474,7 +6474,8 @@
               "name": "Charles Rémi HERBILLON",
               "role": "Témoin / Présent",
               "age": "42 ans",
-              "occupation": "Jardinier"
+              "occupation": "Jardinier",
+              "residence": "Chenay"
             }
           ],
           "subjectOccupation": "",
@@ -11945,10 +11946,10 @@
       "via": ""
     },
     {
-      "ts": 1797256917337,
+      "ts": 1797256920453,
       "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
