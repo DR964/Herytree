@@ -5258,7 +5258,8 @@
               "occupation": "SP",
               "residence": "Braine",
               "livesWith": "avec son mari",
-              "relation": "mère"
+              "relation": "mère",
+              "status": "marié(e)"
             }
           ],
           "subjectOccupation": "",
@@ -11375,10 +11376,10 @@
       "via": ""
     },
     {
-      "ts": 1797254487218,
+      "ts": 1797254494622,
       "msg": "Détails d’acte de Henri Georges RENAUD",
       "via": "",
-      "n": 5
+      "n": 6
     }
   ],
   "ageMargin": 1
