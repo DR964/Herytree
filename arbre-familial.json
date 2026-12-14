@@ -7229,7 +7229,7 @@
               "name": "Ernest Théophile CAILLET",
               "role": "Père",
               "age": "32 ans",
-              "occupation": "Char"
+              "occupation": "Charpentier"
             },
             {
               "personId": "I21",
@@ -12518,10 +12518,10 @@
       "via": ""
     },
     {
-      "ts": 1797259719335,
+      "ts": 1797259721026,
       "msg": "Détails d’acte de Robert Emile CAILLET",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
