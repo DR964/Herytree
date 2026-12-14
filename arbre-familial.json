@@ -11774,6 +11774,16 @@
       "msg": "Détails d’acte de Marie Elisa CAILLET",
       "via": "",
       "n": 10
+    },
+    {
+      "ts": 1797256494307,
+      "msg": "Enregistrement manuel",
+      "via": ""
+    },
+    {
+      "ts": 1797256496027,
+      "msg": "Fiche enregistrée",
+      "via": ""
     }
   ],
   "ageMargin": 1
