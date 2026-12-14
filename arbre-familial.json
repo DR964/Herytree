@@ -7599,7 +7599,8 @@
               "personId": "I307",
               "name": "Jean Pierre Oscar CHARTOGNE",
               "role": "Père de l’époux",
-              "occupation": "Jardinier"
+              "occupation": "Jardinier",
+              "residence": "Merfy (51)"
             }
           ],
           "subjectOccupation": "SP",
@@ -7685,7 +7686,8 @@
               "personId": "I307",
               "name": "Jean Pierre Oscar CHARTOGNE",
               "role": "Père de l’époux",
-              "occupation": "Jardinier"
+              "occupation": "Jardinier",
+              "residence": "Merfy (51)"
             }
           ],
           "subjectOccupation": "Jardinier",
@@ -12125,10 +12127,10 @@
       "via": ""
     },
     {
-      "ts": 1797257887209,
+      "ts": 1797257893797,
       "msg": "Détails d’acte de Anastasie Honorine CAILLET",
       "via": "",
-      "n": 4
+      "n": 5
     }
   ],
   "ageMargin": 1
