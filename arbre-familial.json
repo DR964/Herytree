@@ -7215,7 +7215,8 @@
               "role": "Mère",
               "age": "19 ans",
               "occupation": "SP",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "relation": "mère"
             }
           ],
           "subjectOccupation": "",
@@ -12644,10 +12645,10 @@
       "via": ""
     },
     {
-      "ts": 1797260045610,
+      "ts": 1797260048833,
       "msg": "Détails d’acte de Lucienne Louise CAILLET",
       "via": "",
-      "n": 4
+      "n": 5
     }
   ],
   "ageMargin": 1
