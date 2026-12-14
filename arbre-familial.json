@@ -7031,7 +7031,12 @@
           "householdAddress": "",
           "note": "",
           "mediaType": "url",
-          "dataUrl": ""
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "age": "30 ans"
+            }
+          }
         }
       ],
       "events": [],
@@ -12764,6 +12769,11 @@
     {
       "ts": 1797260746382,
       "msg": "Modification acte de Ernest Théophile CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797260750127,
+      "msg": "Détails d’acte de Ernest Théophile CAILLET",
       "via": ""
     }
   ],
