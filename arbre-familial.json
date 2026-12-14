@@ -7220,7 +7220,8 @@
               "occupation": "SP",
               "residence": "Chenay (51)",
               "relation": "mère",
-              "status": "marié(e)"
+              "status": "marié(e)",
+              "sign": "sait signer"
             }
           ],
           "subjectOccupation": "",
@@ -12649,10 +12650,10 @@
       "via": ""
     },
     {
-      "ts": 1797260059670,
+      "ts": 1797260063143,
       "msg": "Détails d’acte de Lucienne Louise CAILLET",
       "via": "",
-      "n": 9
+      "n": 10
     }
   ],
   "ageMargin": 1
