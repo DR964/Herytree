@@ -7581,12 +7581,6 @@
               "status": "marié(e)"
             },
             {
-              "personId": "I3",
-              "name": "Alexandre CAILLET",
-              "role": "Témoin / Présent",
-              "occupation": "Charron"
-            },
-            {
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
               "role": "Témoin / Présent"
@@ -7686,12 +7680,6 @@
               "occupation": "Jardinier",
               "residence": "Merfy",
               "status": "marié(e)"
-            },
-            {
-              "personId": "I3",
-              "name": "Alexandre CAILLET",
-              "role": "Témoin / Présent",
-              "occupation": "Charron"
             },
             {
               "personId": "I4",
@@ -12153,6 +12141,11 @@
     {
       "ts": 1797257606103,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797257733844,
+      "msg": "Détails d’acte de Anastasie Honorine CAILLET",
       "via": ""
     }
   ],
