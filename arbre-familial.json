@@ -7236,7 +7236,8 @@
               "externalId": "EXT_1797260151052_bm0",
               "name": "Léon François Herbillon",
               "role": "Témoin (hors arbre)",
-              "age": "33 ans"
+              "age": "33 ans",
+              "occupation": "Jardinier"
             }
           ],
           "subjectOccupation": "",
@@ -12698,6 +12699,11 @@
     {
       "ts": 1797260167236,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797260176657,
+      "msg": "Détails d’acte de Lucienne Louise CAILLET",
       "via": ""
     }
   ],
