@@ -2646,7 +2646,8 @@
             {
               "personId": "I6",
               "name": "Rose Ernest CAILLET",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "age": "33 ans"
             }
           ],
           "subjectOccupation": "",
@@ -11511,6 +11512,11 @@
     {
       "ts": 1797255185088,
       "msg": "Ajout témoin sur Robert Clément CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797255203057,
+      "msg": "Détails d’acte de Robert Clément CAILLET",
       "via": ""
     }
   ],
