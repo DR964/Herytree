@@ -5253,7 +5253,8 @@
             {
               "personId": "I500241",
               "name": "Louise Alfredine ROUSSEL",
-              "role": "Mère"
+              "role": "Mère",
+              "age": "25 ans"
             }
           ],
           "subjectOccupation": "",
@@ -11359,10 +11360,10 @@
       "via": ""
     },
     {
-      "ts": 1797254381305,
+      "ts": 1797254394117,
       "msg": "Détails d’acte de Henri Georges RENAUD",
       "via": "",
-      "n": 10
+      "n": 11
     }
   ],
   "ageMargin": 1
