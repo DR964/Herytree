@@ -6642,6 +6642,11 @@
               "occupation": "Vigneronne",
               "residence": "Chenay",
               "sign": "sait signer"
+            },
+            {
+              "personId": "I3",
+              "name": "Alexandre CAILLET",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "",
@@ -11732,6 +11737,11 @@
     {
       "ts": 1797256341189,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797256355809,
+      "msg": "Ajout témoin sur Marie Elisa CAILLET",
       "via": ""
     }
   ],
