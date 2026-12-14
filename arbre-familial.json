@@ -7467,7 +7467,7 @@
           "title": "",
           "category": "Acte de mariage",
           "customCategory": "",
-          "date": "*1864",
+          "date": "29",
           "place": "Chenay (51)",
           "url": "",
           "spouseId": "I34",
@@ -7510,7 +7510,7 @@
           "title": "",
           "category": "Acte de mariage",
           "customCategory": "",
-          "date": "*1864",
+          "date": "29",
           "place": "Chenay (51)",
           "url": "",
           "spouseId": "I33",
@@ -12266,9 +12266,10 @@
       "via": ""
     },
     {
-      "ts": 1797258389365,
+      "ts": 1797258407010,
       "msg": "Modification acte de Clément Toussaint CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
