@@ -2658,7 +2658,8 @@
               "role": "Témoin",
               "occupation": "Charpentier",
               "age": "28 ans",
-              "residence": "Chenay"
+              "residence": "Chenay",
+              "sign": "sait signer"
             }
           ],
           "subjectOccupation": "",
@@ -11536,10 +11537,10 @@
       "via": ""
     },
     {
-      "ts": 1797255343284,
+      "ts": 1797255370569,
       "msg": "Détails d’acte de Robert Clément CAILLET",
       "via": "",
-      "n": 9
+      "n": 10
     }
   ],
   "ageMargin": 1
