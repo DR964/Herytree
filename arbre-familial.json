@@ -6659,7 +6659,8 @@
               "role": "Ami du déclarant",
               "age": "32 ans",
               "occupation": "Maçon",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "sign": "sait signer"
             }
           ],
           "subjectOccupation": "",
@@ -11769,10 +11770,10 @@
       "via": ""
     },
     {
-      "ts": 1797256474465,
+      "ts": 1797256493820,
       "msg": "Détails d’acte de Marie Elisa CAILLET",
       "via": "",
-      "n": 9
+      "n": 10
     }
   ],
   "ageMargin": 1
