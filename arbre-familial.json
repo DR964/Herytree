@@ -5255,7 +5255,8 @@
               "name": "Louise Alfredine ROUSSEL",
               "role": "Mère",
               "age": "25 ans",
-              "occupation": "SP"
+              "occupation": "SP",
+              "residence": "Braine"
             }
           ],
           "subjectOccupation": "",
@@ -11372,9 +11373,10 @@
       "via": ""
     },
     {
-      "ts": 1797254404000,
+      "ts": 1797254407467,
       "msg": "Détails d’acte de Henri Georges RENAUD",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
