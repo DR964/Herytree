@@ -2634,7 +2634,8 @@
               "personId": "I500261",
               "name": "Marthe Elisa DELIGAT",
               "role": "Mère",
-              "age": "25 ans"
+              "age": "25 ans",
+              "occupation": "SP"
             }
           ],
           "subjectOccupation": "",
@@ -11470,10 +11471,10 @@
       "n": 3
     },
     {
-      "ts": 1797255045907,
+      "ts": 1797255049579,
       "msg": "Détails d’acte de Robert Clément CAILLET",
       "via": "",
-      "n": 13
+      "n": 14
     }
   ],
   "ageMargin": 1
