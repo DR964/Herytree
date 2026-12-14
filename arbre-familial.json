@@ -6675,7 +6675,7 @@
               "birth": "01/06 à 16h",
               "residence": "Chenay (51)"
             },
-            "marginal": "Décès à Paris le 24/06/"
+            "marginal": "Décès à Paris le 24/06/1966"
           }
         }
       ],
@@ -11803,10 +11803,10 @@
       "via": ""
     },
     {
-      "ts": 1797256638849,
+      "ts": 1797256641788,
       "msg": "Détails d’acte de Marie Elisa CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
