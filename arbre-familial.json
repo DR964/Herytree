@@ -7051,7 +7051,8 @@
             {
               "personId": "I24",
               "name": "Francine Rosalie PETIT",
-              "role": "Mère de l’épouse"
+              "role": "Mère de l’épouse",
+              "occupation": "Aubergiste"
             }
           ],
           "subjectOccupation": "Charpentier",
@@ -7133,7 +7134,8 @@
             {
               "personId": "I24",
               "name": "Francine Rosalie PETIT",
-              "role": "Mère de l’épouse"
+              "role": "Mère de l’épouse",
+              "occupation": "Aubergiste"
             }
           ],
           "subjectOccupation": "SP",
@@ -12861,10 +12863,10 @@
       "via": ""
     },
     {
-      "ts": 1797260891158,
+      "ts": 1797260957661,
       "msg": "Détails d’acte de Ernest Théophile CAILLET",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
