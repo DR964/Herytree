@@ -8262,7 +8262,8 @@
               "personId": "I3",
               "name": "Alexandre CAILLET",
               "role": "Témoin / Présent",
-              "occupation": "Charron"
+              "occupation": "Charron",
+              "residence": "Chenay (51)"
             },
             {
               "personId": "I4",
@@ -8406,7 +8407,8 @@
               "personId": "I3",
               "name": "Alexandre CAILLET",
               "role": "Témoin / Présent",
-              "occupation": "Charron"
+              "occupation": "Charron",
+              "residence": "Chenay (51)"
             },
             {
               "personId": "I4",
@@ -12437,10 +12439,10 @@
       "via": ""
     },
     {
-      "ts": 1797258838949,
+      "ts": 1797258858734,
       "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
       "via": "",
-      "n": 6
+      "n": 7
     }
   ],
   "ageMargin": 1
