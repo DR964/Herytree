@@ -7222,6 +7222,11 @@
               "relation": "mère",
               "status": "marié(e)",
               "sign": "sait signer"
+            },
+            {
+              "personId": "I5",
+              "name": "Aimé Louis Léon CAILLET",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "",
@@ -12654,6 +12659,11 @@
       "msg": "Détails d’acte de Lucienne Louise CAILLET",
       "via": "",
       "n": 10
+    },
+    {
+      "ts": 1797260091788,
+      "msg": "Ajout témoin sur Lucienne Louise CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1
