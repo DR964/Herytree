@@ -11090,6 +11090,10 @@
     "braine (02)": [
       49.3442899,
       3.5340221
+    ],
+    "prouilly (51)": [
+      49.29655,
+      3.848244
     ]
   },
   "changeLog": [
@@ -12890,6 +12894,22 @@
     {
       "ts": 1797261317472,
       "msg": "Détails d’acte de Clément Toussaint CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797261318777,
+      "msg": "Fiche enregistrée",
+      "via": "",
+      "n": 2
+    },
+    {
+      "ts": 1797261319095,
+      "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797261324665,
+      "msg": "Lieux géolocalisés",
       "via": ""
     }
   ],
