@@ -7212,7 +7212,8 @@
             {
               "personId": "I13",
               "name": "Léna Victorine GUILLEMART",
-              "role": "Mère"
+              "role": "Mère",
+              "age": "19 ans"
             }
           ],
           "subjectOccupation": "",
@@ -12638,6 +12639,11 @@
     {
       "ts": 1797260007987,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797260038180,
+      "msg": "Détails d’acte de Lucienne Louise CAILLET",
       "via": ""
     }
   ],
