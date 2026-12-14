@@ -6446,7 +6446,8 @@
               "occupation": "Charron",
               "residence": "Chenay",
               "relation": "père",
-              "status": "marié(e)"
+              "status": "marié(e)",
+              "sign": "sait signer"
             },
             {
               "personId": "I4",
@@ -11874,10 +11875,10 @@
       "via": ""
     },
     {
-      "ts": 1797256750498,
+      "ts": 1797256752749,
       "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
