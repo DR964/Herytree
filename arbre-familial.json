@@ -7623,8 +7623,8 @@
               "residence": "Merfy (51)"
             }
           ],
-          "subjectOccupation": "Sp",
-          "spouseOccupation": "Jardinier",
+          "subjectOccupation": "SP",
+          "spouseOccupation": "",
           "householdAddress": "Merfy (51)",
           "note": "",
           "mediaType": "url",
@@ -7729,8 +7729,8 @@
               "residence": "Merfy (51)"
             }
           ],
-          "subjectOccupation": "Jardinier",
-          "spouseOccupation": "Sp",
+          "subjectOccupation": "",
+          "spouseOccupation": "SP",
           "householdAddress": "Merfy (51)",
           "note": "",
           "mediaType": "url",
@@ -12138,9 +12138,10 @@
       "n": 2
     },
     {
-      "ts": 1797257584907,
+      "ts": 1797257586480,
       "msg": "Modification acte de Anastasie Honorine CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
