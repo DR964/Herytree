@@ -6472,7 +6472,8 @@
             {
               "personId": "I12",
               "name": "Charles Rémi HERBILLON",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "age": "42 ans"
             }
           ],
           "subjectOccupation": "",
@@ -11940,6 +11941,11 @@
     {
       "ts": 1797256893534,
       "msg": "Ajout témoin sur Aimé Louis Léon CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797256911985,
+      "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
       "via": ""
     }
   ],
