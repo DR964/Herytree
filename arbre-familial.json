@@ -7213,7 +7213,9 @@
               "personId": "I13",
               "name": "Léna Victorine GUILLEMART",
               "role": "Mère",
-              "age": "19 ans"
+              "age": "19 ans",
+              "occupation": "SP",
+              "residence": "Chenay"
             }
           ],
           "subjectOccupation": "",
@@ -12642,9 +12644,10 @@
       "via": ""
     },
     {
-      "ts": 1797260038180,
+      "ts": 1797260041410,
       "msg": "Détails d’acte de Lucienne Louise CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
