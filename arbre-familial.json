@@ -7249,6 +7249,12 @@
               "age": "38 ans",
               "residence": "Chenay (51)",
               "occupation": "Maçon"
+            },
+            {
+              "personId": "",
+              "externalId": "EXT_1797259903671_24o",
+              "name": "Mercier Adolphe",
+              "role": "Témoin (hors arbre)"
             }
           ],
           "subjectOccupation": "",
@@ -10648,6 +10654,10 @@
     {
       "id": "EXT_1797259829981_voi",
       "name": "Brachet Julien"
+    },
+    {
+      "id": "EXT_1797259903671_24o",
+      "name": "Mercier Adolphe"
     }
   ],
   "geoCache": {
@@ -12562,6 +12572,11 @@
       "msg": "Détails d’acte de Robert Emile CAILLET",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797259903671,
+      "msg": "Ajout témoin sur Robert Emile CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1
