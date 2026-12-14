@@ -6650,7 +6650,7 @@
               "age": "37 ans",
               "occupation": "Charron",
               "residence": "Chenay",
-              "relation": "oncle"
+              "relation": "oncle paternel"
             }
           ],
           "subjectOccupation": "",
@@ -11760,9 +11760,10 @@
       "via": ""
     },
     {
-      "ts": 1797256386639,
+      "ts": 1797256389617,
       "msg": "Détails d’acte de Marie Elisa CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
