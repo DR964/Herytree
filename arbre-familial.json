@@ -7260,7 +7260,8 @@
             {
               "personId": "I31",
               "name": "Pacifique Isidore MANACHE",
-              "role": "Père de l’époux"
+              "role": "Père de l’époux",
+              "occupation": "Cordonier"
             },
             {
               "personId": "I32",
@@ -7329,7 +7330,8 @@
             {
               "personId": "I31",
               "name": "Pacifique Isidore MANACHE",
-              "role": "Père de l’époux"
+              "role": "Père de l’époux",
+              "occupation": "Cordonier"
             },
             {
               "personId": "I32",
@@ -12397,10 +12399,10 @@
       "via": ""
     },
     {
-      "ts": 1797259252417,
+      "ts": 1797259260363,
       "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
       "via": "",
-      "n": 5
+      "n": 6
     }
   ],
   "ageMargin": 1
