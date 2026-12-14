@@ -7055,7 +7055,7 @@
             }
           ],
           "subjectOccupation": "Charpentier",
-          "spouseOccupation": "",
+          "spouseOccupation": "SP",
           "householdAddress": "",
           "note": "",
           "mediaType": "url",
@@ -7131,7 +7131,7 @@
               "role": "Mère de l’épouse"
             }
           ],
-          "subjectOccupation": "",
+          "subjectOccupation": "SP",
           "spouseOccupation": "Charpentier",
           "householdAddress": "",
           "note": "",
@@ -12844,6 +12844,11 @@
       "msg": "Détails d’acte de Ernest Théophile CAILLET",
       "via": "",
       "n": 4
+    },
+    {
+      "ts": 1797260865993,
+      "msg": "Modification acte de Ernest Théophile CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1
