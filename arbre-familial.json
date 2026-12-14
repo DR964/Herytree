@@ -6626,7 +6626,12 @@
           "householdAddress": "",
           "note": "",
           "mediaType": "url",
-          "dataUrl": ""
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "birth": "01/06"
+            }
+          }
         }
       ],
       "events": [],
@@ -11671,6 +11676,11 @@
       "msg": "Modification acte de Marie Elisa CAILLET",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797256077150,
+      "msg": "Détails d’acte de Marie Elisa CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1
