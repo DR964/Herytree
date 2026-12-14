@@ -7246,7 +7246,8 @@
               "externalId": "EXT_1797259829981_voi",
               "name": "Brachet Julien",
               "role": "Témoin (hors arbre)",
-              "age": "38 ans"
+              "age": "38 ans",
+              "residence": "Chenay (51)"
             }
           ],
           "subjectOccupation": "",
@@ -12545,9 +12546,10 @@
       "via": ""
     },
     {
-      "ts": 1797259837462,
+      "ts": 1797259842375,
       "msg": "Détails d’acte de Robert Emile CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
