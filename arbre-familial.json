@@ -5792,7 +5792,8 @@
               "age": "38 ans ",
               "status": "marié(e)",
               "occupation": "SP",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "sign": "sait signer"
             }
           ],
           "subjectOccupation": "",
@@ -12011,6 +12012,11 @@
       "msg": "Détails d’acte de Henry CAILLET",
       "via": "",
       "n": 11
+    },
+    {
+      "ts": 1797257104763,
+      "msg": "Mise à jour de l’arbre familial",
+      "via": ""
     }
   ],
   "ageMargin": 1
