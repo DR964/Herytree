@@ -6443,7 +6443,8 @@
               "name": "Alexandre CAILLET",
               "role": "Père",
               "age": "41 ans",
-              "occupation": "Charron"
+              "occupation": "Charron",
+              "residence": "Chenay"
             },
             {
               "personId": "I4",
@@ -11868,6 +11869,11 @@
     {
       "ts": 1797256726837,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797256744681,
+      "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
       "via": ""
     }
   ],
