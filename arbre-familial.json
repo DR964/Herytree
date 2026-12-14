@@ -8251,14 +8251,6 @@
               "sign": "sait signer"
             },
             {
-              "personId": "I309",
-              "name": "Joseph Henri JONOT",
-              "role": "Témoin / Présent",
-              "occupation": "Vigneron ",
-              "residence": "Thil (51)",
-              "sign": "sait signer"
-            },
-            {
               "personId": "I3",
               "name": "Alexandre CAILLET",
               "role": "Témoin / Présent",
@@ -8394,14 +8386,6 @@
               "name": "Marguerite Mélanie JUIART VUIART",
               "role": "Témoin / Présent",
               "occupation": "Vigneronne",
-              "residence": "Thil (51)",
-              "sign": "sait signer"
-            },
-            {
-              "personId": "I309",
-              "name": "Joseph Henri JONOT",
-              "role": "Témoin / Présent",
-              "occupation": "Vigneron ",
               "residence": "Thil (51)",
               "sign": "sait signer"
             },
@@ -12451,6 +12435,11 @@
     {
       "ts": 1797258868862,
       "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797258992683,
+      "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
       "via": ""
     }
   ],
