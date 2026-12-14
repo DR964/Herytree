@@ -6465,7 +6465,8 @@
               "name": "Toussaint \"Jean Marie\" Antoine CAILLET",
               "role": "Témoin / Présent",
               "age": "48 ans",
-              "occupation": "Charpentier"
+              "occupation": "Charpentier",
+              "residence": "Chenay "
             }
           ],
           "subjectOccupation": "",
@@ -11925,9 +11926,10 @@
       "via": ""
     },
     {
-      "ts": 1797256869314,
+      "ts": 1797256871630,
       "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
