@@ -6758,7 +6758,7 @@
               "status": "marié(e)",
               "age": "38 ans",
               "occupation": "Vigneronne",
-              "residence": "Chenay",
+              "residence": "Chenay (51)",
               "sign": "sait signer"
             },
             {
@@ -12133,9 +12133,10 @@
       "n": 5
     },
     {
-      "ts": 1797257992017,
+      "ts": 1797257997079,
       "msg": "Détails d’acte de Marie Elisa CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
