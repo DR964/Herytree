@@ -7465,12 +7465,12 @@
         {
           "id": "DOC_1797258385552_pwvf",
           "title": "",
-          "category": "Acte de naissance",
+          "category": "Acte de mariage",
           "customCategory": "",
           "date": "*1864",
           "place": "Chenay (51)",
           "url": "",
-          "spouseId": "",
+          "spouseId": "I34",
           "witnesses": [],
           "subjectOccupation": "",
           "spouseOccupation": "",
@@ -7504,7 +7504,26 @@
       "occu": "sp",
       "note": "",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797258385552_pwvf",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "*1864",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "I33",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "",
+          "mediaType": "url",
+          "dataUrl": "",
+          "_mirrorOfPersonId": "I33"
+        }
+      ],
       "events": [],
       "famc": "F18",
       "fams": [
@@ -12244,6 +12263,11 @@
     {
       "ts": 1797258385552,
       "msg": "Ajout d'un acte sur la fiche de Clément Toussaint CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797258389365,
+      "msg": "Modification acte de Clément Toussaint CAILLET",
       "via": ""
     }
   ],
