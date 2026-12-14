@@ -7581,12 +7581,6 @@
               "status": "marié(e)"
             },
             {
-              "personId": "",
-              "externalId": "EXT_1797000068830_7uu",
-              "name": "Laurent DUBOIS",
-              "role": "Témoin (hors arbre)"
-            },
-            {
               "personId": "I33",
               "name": "Clément Toussaint CAILLET",
               "role": "Témoin / Présent",
@@ -7669,12 +7663,6 @@
               "occupation": "Jardinier",
               "residence": "Merfy",
               "status": "marié(e)"
-            },
-            {
-              "personId": "",
-              "externalId": "EXT_1797000068830_7uu",
-              "name": "Laurent DUBOIS",
-              "role": "Témoin (hors arbre)"
             },
             {
               "personId": "I33",
@@ -12122,10 +12110,10 @@
       "via": ""
     },
     {
-      "ts": 1797257742291,
+      "ts": 1797257744418,
       "msg": "Détails d’acte de Anastasie Honorine CAILLET",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
