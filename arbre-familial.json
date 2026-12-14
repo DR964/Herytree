@@ -6638,7 +6638,8 @@
               "role": "Mère",
               "relation": "mère",
               "status": "marié(e)",
-              "age": "38 ans"
+              "age": "38 ans",
+              "occupation": "Vigneronne"
             }
           ],
           "subjectOccupation": "",
@@ -11721,10 +11722,10 @@
       "via": ""
     },
     {
-      "ts": 1797256325997,
+      "ts": 1797256330902,
       "msg": "Détails d’acte de Marie Elisa CAILLET",
       "via": "",
-      "n": 10
+      "n": 11
     }
   ],
   "ageMargin": 1
