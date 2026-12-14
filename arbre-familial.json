@@ -6492,7 +6492,8 @@
               "personId": "I12",
               "name": "Charles Rémi HERBILLON",
               "role": "Témoin",
-              "age": "36 ans"
+              "age": "36 ans",
+              "occupation": "Jardinier"
             }
           ],
           "subjectOccupation": "",
@@ -11622,10 +11623,10 @@
       "via": ""
     },
     {
-      "ts": 1797255768960,
+      "ts": 1797255800207,
       "msg": "Détails d’acte de Rose Ernest CAILLET",
       "via": "",
-      "n": 5
+      "n": 6
     }
   ],
   "ageMargin": 1
