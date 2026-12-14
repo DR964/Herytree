@@ -8265,8 +8265,8 @@
               "residence": "Chenay (51)"
             },
             {
-              "personId": "",
-              "name": "",
+              "personId": "I309",
+              "name": "Joseph Henri JONOT",
               "role": "Père de l’époux"
             }
           ],
@@ -8385,8 +8385,8 @@
               "residence": "Chenay (51)"
             },
             {
-              "personId": "",
-              "name": "",
+              "personId": "I309",
+              "name": "Joseph Henri JONOT",
               "role": "Père de l’époux"
             }
           ],
@@ -12400,10 +12400,10 @@
       "via": ""
     },
     {
-      "ts": 1797259033913,
+      "ts": 1797259064699,
       "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
       "via": "",
-      "n": 6
+      "n": 7
     }
   ],
   "ageMargin": 1
