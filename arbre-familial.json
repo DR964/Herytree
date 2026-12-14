@@ -6658,7 +6658,8 @@
               "name": "Charles Ponce Gilbert",
               "role": "Ami du déclarant",
               "age": "32 ans",
-              "occupation": "Maçon"
+              "occupation": "Maçon",
+              "residence": "Chenay (51)"
             }
           ],
           "subjectOccupation": "",
@@ -11768,10 +11769,10 @@
       "via": ""
     },
     {
-      "ts": 1797256470285,
+      "ts": 1797256474465,
       "msg": "Détails d’acte de Marie Elisa CAILLET",
       "via": "",
-      "n": 8
+      "n": 9
     }
   ],
   "ageMargin": 1
