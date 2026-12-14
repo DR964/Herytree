@@ -7261,7 +7261,7 @@
               "personId": "I31",
               "name": "Pacifique Isidore MANACHE",
               "role": "Père de l’époux",
-              "occupation": "Cordonier"
+              "occupation": "Cordonnier"
             },
             {
               "personId": "I32",
@@ -7331,7 +7331,7 @@
               "personId": "I31",
               "name": "Pacifique Isidore MANACHE",
               "role": "Père de l’époux",
-              "occupation": "Cordonier"
+              "occupation": "Cordonnier"
             },
             {
               "personId": "I32",
@@ -12407,6 +12407,11 @@
     {
       "ts": 1797259261340,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797259276278,
+      "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
       "via": ""
     }
   ],
