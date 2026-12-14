@@ -8268,7 +8268,8 @@
               "personId": "I309",
               "name": "Joseph Henri JONOT",
               "role": "Père de l’époux",
-              "occupation": "Vigneron "
+              "occupation": "Vigneron ",
+              "residence": "Thil (51)"
             }
           ],
           "subjectOccupation": "Vigneronne",
@@ -8389,7 +8390,8 @@
               "personId": "I309",
               "name": "Joseph Henri JONOT",
               "role": "Père de l’époux",
-              "occupation": "Vigneron "
+              "occupation": "Vigneron ",
+              "residence": "Thil (51)"
             }
           ],
           "subjectOccupation": "Vigneron",
@@ -12413,9 +12415,10 @@
       "via": ""
     },
     {
-      "ts": 1797259078814,
+      "ts": 1797259084178,
       "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
