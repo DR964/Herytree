@@ -5264,7 +5264,7 @@
           ],
           "subjectOccupation": "",
           "spouseOccupation": "",
-          "householdAddress": "",
+          "householdAddress": "Braine (51)",
           "note": "",
           "mediaType": "url",
           "dataUrl": ""
@@ -11386,6 +11386,11 @@
       "msg": "Acte enregistré",
       "via": "",
       "n": 4
+    },
+    {
+      "ts": 1797254542977,
+      "msg": "Modification acte de Henri Georges RENAUD",
+      "via": ""
     }
   ],
   "ageMargin": 1
