@@ -7235,7 +7235,8 @@
             {
               "personId": "I21",
               "name": "Julia Mathilde DISTANT",
-              "role": "Mère"
+              "role": "Mère",
+              "age": "22 ans "
             }
           ],
           "subjectOccupation": "",
@@ -12519,10 +12520,10 @@
       "via": ""
     },
     {
-      "ts": 1797259724641,
+      "ts": 1797259785130,
       "msg": "Détails d’acte de Robert Emile CAILLET",
       "via": "",
-      "n": 5
+      "n": 6
     }
   ],
   "ageMargin": 1
