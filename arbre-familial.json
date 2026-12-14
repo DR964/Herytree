@@ -6626,7 +6626,8 @@
               "name": "Toussaint \"Jean Marie\" Antoine CAILLET",
               "role": "Père",
               "age": "43 ans",
-              "occupation": "Charpentier"
+              "occupation": "Charpentier",
+              "residence": "Chenay"
             },
             {
               "personId": "I9",
@@ -11703,10 +11704,10 @@
       "via": ""
     },
     {
-      "ts": 1797256167251,
+      "ts": 1797256171719,
       "msg": "Détails d’acte de Marie Elisa CAILLET",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
