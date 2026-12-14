@@ -7578,6 +7578,21 @@
               "role": "Mère de l’époux",
               "occupation": "SP",
               "residence": "Merfy (51)"
+            },
+            {
+              "personId": "I3",
+              "name": "Alexandre CAILLET",
+              "role": "Père de l’épouse"
+            },
+            {
+              "personId": "I4",
+              "name": "Joséphine Claire Léonie HERBILLON",
+              "role": "Mère de l’épouse"
+            },
+            {
+              "personId": "I307",
+              "name": "Jean Pierre Oscar CHARTOGNE",
+              "role": "Père de l’époux"
             }
           ],
           "subjectOccupation": "SP",
@@ -7642,6 +7657,21 @@
               "role": "Mère de l’époux",
               "occupation": "SP",
               "residence": "Merfy (51)"
+            },
+            {
+              "personId": "I3",
+              "name": "Alexandre CAILLET",
+              "role": "Père de l’épouse"
+            },
+            {
+              "personId": "I4",
+              "name": "Joséphine Claire Léonie HERBILLON",
+              "role": "Mère de l’épouse"
+            },
+            {
+              "personId": "I307",
+              "name": "Jean Pierre Oscar CHARTOGNE",
+              "role": "Père de l’époux"
             }
           ],
           "subjectOccupation": "Jardinier",
@@ -12070,10 +12100,10 @@
       "via": ""
     },
     {
-      "ts": 1797257802415,
+      "ts": 1797257806222,
       "msg": "Détails d’acte de Anastasie Honorine CAILLET",
       "via": "",
-      "n": 7
+      "n": 8
     }
   ],
   "ageMargin": 1
