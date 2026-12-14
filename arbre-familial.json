@@ -7623,7 +7623,8 @@
           "det": {
             "c": {
               "age": "26 ans",
-              "birth": "Jardinier"
+              "birth": "Jardinier",
+              "residence": "Merfy (15"
             }
           }
         }
@@ -12081,10 +12082,10 @@
       "n": 2
     },
     {
-      "ts": 1797257304148,
+      "ts": 1797257308238,
       "msg": "Détails d’acte de Anastasie Honorine CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
