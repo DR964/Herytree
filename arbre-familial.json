@@ -6649,7 +6649,8 @@
               "role": "Témoin / Présent",
               "age": "37 ans",
               "occupation": "Charron",
-              "residence": "Chenay"
+              "residence": "Chenay",
+              "relation": "oncle"
             }
           ],
           "subjectOccupation": "",
@@ -11756,6 +11757,11 @@
     {
       "ts": 1797256372920,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797256386639,
+      "msg": "Détails d’acte de Marie Elisa CAILLET",
       "via": ""
     }
   ],
