@@ -2610,7 +2610,25 @@
       "occu": "",
       "note": "Acte de naissance : Chenay, registre 2 E 163/13, acte n° 1 du 19 septembre 1908. Né le 19/09/1908 à 1h, fils d'Henri Caillet, 27 ans, charron, et de Marthe Elisa Deligot, 25 ans. Mention marginale : marié le 16/04/1938 avec Cécile Hélène France Bagary.\nActe de décès : acte INSEE n° 36 du 03/11/1995 à Tinqueux.",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797254833406_hb5i",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "19 SEP 1908",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "",
+          "mediaType": "url",
+          "dataUrl": ""
+        }
+      ],
       "events": [],
       "famc": "F500112",
       "fams": [
@@ -11418,6 +11436,11 @@
     {
       "ts": 1797254783778,
       "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797254833406,
+      "msg": "Ajout d'un acte sur la fiche de Robert Clément CAILLET",
       "via": ""
     }
   ],
