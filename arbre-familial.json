@@ -6629,7 +6629,8 @@
               "occupation": "Charpentier",
               "residence": "Chenay",
               "birth": "domicile familiale à Chenay",
-              "relation": "père"
+              "relation": "père",
+              "status": "mar"
             },
             {
               "personId": "I9",
@@ -11717,10 +11718,10 @@
       "via": ""
     },
     {
-      "ts": 1797256233681,
+      "ts": 1797256257083,
       "msg": "Détails d’acte de Marie Elisa CAILLET",
       "via": "",
-      "n": 4
+      "n": 5
     }
   ],
   "ageMargin": 1
