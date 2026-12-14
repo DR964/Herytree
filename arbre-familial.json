@@ -2640,7 +2640,8 @@
               "relation": "mère",
               "residence": "Chenay (51)",
               "livesWith": "son époux",
-              "birth": "Chenay (51)"
+              "birth": "Chenay (51)",
+              "status": "marié(e)"
             }
           ],
           "subjectOccupation": "",
@@ -11487,10 +11488,10 @@
       "via": ""
     },
     {
-      "ts": 1797255088220,
+      "ts": 1797255093424,
       "msg": "Détails d’acte de Robert Clément CAILLET",
       "via": "",
-      "n": 6
+      "n": 7
     }
   ],
   "ageMargin": 1
