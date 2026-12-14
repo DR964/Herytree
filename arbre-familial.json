@@ -8266,12 +8266,6 @@
             },
             {
               "personId": "",
-              "externalId": "EXT_1797000861821_90y",
-              "name": "Pierre Eusène Jonot",
-              "role": "Témoin (hors arbre)"
-            },
-            {
-              "personId": "",
               "externalId": "EXT_1797000947971_vrb",
               "name": "Octave De Muizon",
               "role": "Témoin (hors arbre)"
@@ -8402,12 +8396,6 @@
               "role": "Témoin / Présent",
               "occupation": "SP",
               "residence": "Chenay (51)"
-            },
-            {
-              "personId": "",
-              "externalId": "EXT_1797000861821_90y",
-              "name": "Pierre Eusène Jonot",
-              "role": "Témoin (hors arbre)"
             },
             {
               "personId": "",
@@ -12438,9 +12426,10 @@
       "via": ""
     },
     {
-      "ts": 1797258992683,
+      "ts": 1797259011315,
       "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
