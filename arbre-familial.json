@@ -7065,7 +7065,8 @@
           "det": {
             "s": {
               "age": "30 ans",
-              "withParents": "oui"
+              "withParents": "oui",
+              "residence": "Chenay (51"
             },
             "c": {
               "age": "20 ans",
@@ -12876,9 +12877,10 @@
       "via": ""
     },
     {
-      "ts": 1797260967819,
+      "ts": 1797260987673,
       "msg": "Détails d’acte de Ernest Théophile CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
