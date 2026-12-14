@@ -7248,30 +7248,6 @@
           "spouseId": "I30",
           "witnesses": [
             {
-              "personId": "I32",
-              "name": "Elisa Eulalie NOËL",
-              "role": "Témoin / Présent",
-              "occupation": "sp"
-            },
-            {
-              "personId": "I3",
-              "name": "Alexandre CAILLET",
-              "role": "Témoin / Présent",
-              "occupation": "Charron"
-            },
-            {
-              "personId": "I4",
-              "name": "Joséphine Claire Léonie HERBILLON",
-              "role": "Témoin / Présent",
-              "occupation": "Sp"
-            },
-            {
-              "personId": "",
-              "externalId": "EXT_1797001966224_mtj",
-              "name": "Jean François NOEL",
-              "role": "Témoin (hors arbre)"
-            },
-            {
               "personId": "",
               "externalId": "EXT_1797002006943_x4w",
               "name": "Eugéne Nicaise",
@@ -7332,30 +7308,6 @@
           "url": "https://archives.marne.fr/ark:/86869/jt4b2pq6s3xk/3e3ad25e-c452-481c-a6ba-776b9381906b",
           "spouseId": "I29",
           "witnesses": [
-            {
-              "personId": "I32",
-              "name": "Elisa Eulalie NOËL",
-              "role": "Témoin / Présent",
-              "occupation": "sp"
-            },
-            {
-              "personId": "I3",
-              "name": "Alexandre CAILLET",
-              "role": "Témoin / Présent",
-              "occupation": "Charron"
-            },
-            {
-              "personId": "I4",
-              "name": "Joséphine Claire Léonie HERBILLON",
-              "role": "Témoin / Présent",
-              "occupation": "Sp"
-            },
-            {
-              "personId": "",
-              "externalId": "EXT_1797001966224_mtj",
-              "name": "Jean François NOEL",
-              "role": "Témoin (hors arbre)"
-            },
             {
               "personId": "",
               "externalId": "EXT_1797002006943_x4w",
@@ -12429,9 +12381,10 @@
       "via": ""
     },
     {
-      "ts": 1797259244865,
+      "ts": 1797259248539,
       "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
