@@ -7487,7 +7487,8 @@
               "name": "Joséphine Claire Léonie HERBILLON",
               "role": "Mère de l’époux",
               "occupation": "Vigneronne",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "sign": "sait signer"
             },
             {
               "personId": "I35",
@@ -7564,7 +7565,8 @@
               "name": "Joséphine Claire Léonie HERBILLON",
               "role": "Mère de l’époux",
               "occupation": "Vigneronne",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "sign": "sait signer"
             },
             {
               "personId": "I35",
@@ -12356,10 +12358,10 @@
       "via": ""
     },
     {
-      "ts": 1797258521853,
+      "ts": 1797258525353,
       "msg": "Détails d’acte de Clément Toussaint CAILLET",
       "via": "",
-      "n": 7
+      "n": 8
     }
   ],
   "ageMargin": 1
