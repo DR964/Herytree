@@ -6474,7 +6474,8 @@
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
               "role": "Mère",
-              "age": "32 ans"
+              "age": "32 ans",
+              "occupation": "Vigneronne"
             }
           ],
           "subjectOccupation": "",
@@ -11593,10 +11594,10 @@
       "via": ""
     },
     {
-      "ts": 1797255598643,
+      "ts": 1797255602569,
       "msg": "Détails d’acte de Rose Ernest CAILLET",
       "via": "",
-      "n": 7
+      "n": 8
     }
   ],
   "ageMargin": 1
