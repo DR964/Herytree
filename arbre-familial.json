@@ -2637,7 +2637,8 @@
               "role": "Mère",
               "age": "25 ans",
               "occupation": "SP",
-              "relation": "mère"
+              "relation": "mère",
+              "residence": "Chenay (15"
             }
           ],
           "subjectOccupation": "",
@@ -11484,10 +11485,10 @@
       "via": ""
     },
     {
-      "ts": 1797255069714,
+      "ts": 1797255074928,
       "msg": "Détails d’acte de Robert Clément CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
