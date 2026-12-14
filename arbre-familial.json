@@ -6744,7 +6744,7 @@
               "role": "Père",
               "age": "43 ans",
               "occupation": "Charpentier",
-              "residence": "Chenay",
+              "residence": "Chenay (51)",
               "birth": "",
               "relation": "père",
               "status": "marié(e)",
@@ -12131,6 +12131,11 @@
       "msg": "Détails d’acte de Anastasie Honorine CAILLET",
       "via": "",
       "n": 5
+    },
+    {
+      "ts": 1797257992017,
+      "msg": "Détails d’acte de Marie Elisa CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1
