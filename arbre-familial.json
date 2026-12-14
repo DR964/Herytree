@@ -6648,7 +6648,8 @@
               "name": "Alexandre CAILLET",
               "role": "Témoin / Présent",
               "age": "37 ans",
-              "occupation": "Charron"
+              "occupation": "Charron",
+              "residence": "Chenay"
             }
           ],
           "subjectOccupation": "",
@@ -11747,10 +11748,10 @@
       "via": ""
     },
     {
-      "ts": 1797256366348,
+      "ts": 1797256370580,
       "msg": "Détails d’acte de Marie Elisa CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
