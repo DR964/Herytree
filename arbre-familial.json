@@ -2655,7 +2655,8 @@
             {
               "personId": "I5",
               "name": "Aimé Louis Léon CAILLET",
-              "role": "Témoin"
+              "role": "Témoin",
+              "occupation": "Charpentier"
             }
           ],
           "subjectOccupation": "",
@@ -11533,10 +11534,10 @@
       "via": ""
     },
     {
-      "ts": 1797255319179,
+      "ts": 1797255325582,
       "msg": "Détails d’acte de Robert Clément CAILLET",
       "via": "",
-      "n": 6
+      "n": 7
     }
   ],
   "ageMargin": 1
