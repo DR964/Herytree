@@ -7286,7 +7286,8 @@
               "age": "29 ans"
             },
             "s": {
-              "age": "27 ans"
+              "age": "27 ans",
+              "birth": "Chenay (51)"
             }
           }
         }
@@ -12446,10 +12447,10 @@
       "via": ""
     },
     {
-      "ts": 1797259349896,
+      "ts": 1797259375226,
       "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
       "via": "",
-      "n": 4
+      "n": 5
     }
   ],
   "ageMargin": 1
