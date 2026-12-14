@@ -7581,12 +7581,6 @@
               "status": "marié(e)"
             },
             {
-              "personId": "",
-              "externalId": "EXT_1797000140089_ibn",
-              "name": "Antoine Joseph Houfsart",
-              "role": "Témoin (hors arbre)"
-            },
-            {
               "personId": "I308",
               "name": "Marie Victor DUBOIS",
               "role": "Mère de l’époux",
@@ -7657,12 +7651,6 @@
               "occupation": "Jardinier",
               "residence": "Merfy",
               "status": "marié(e)"
-            },
-            {
-              "personId": "",
-              "externalId": "EXT_1797000140089_ibn",
-              "name": "Antoine Joseph Houfsart",
-              "role": "Témoin (hors arbre)"
             },
             {
               "personId": "I308",
@@ -12098,10 +12086,10 @@
       "via": ""
     },
     {
-      "ts": 1797257789347,
+      "ts": 1797257792183,
       "msg": "Détails d’acte de Anastasie Honorine CAILLET",
       "via": "",
-      "n": 5
+      "n": 6
     }
   ],
   "ageMargin": 1
