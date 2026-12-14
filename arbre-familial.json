@@ -6628,7 +6628,7 @@
               "age": "43 ans",
               "occupation": "Charpentier",
               "residence": "Chenay",
-              "birth": ""
+              "birth": "domicile familiale à Chenay"
             },
             {
               "personId": "I9",
@@ -11716,10 +11716,10 @@
       "via": ""
     },
     {
-      "ts": 1797256221627,
+      "ts": 1797256227240,
       "msg": "Détails d’acte de Marie Elisa CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
