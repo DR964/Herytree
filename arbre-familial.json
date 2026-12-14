@@ -8438,7 +8438,8 @@
           "dataUrl": "",
           "det": {
             "s": {
-              "age": "28 ans"
+              "age": "28 ans",
+              "residence": "Thil 51)"
             }
           }
         }
@@ -12414,6 +12415,11 @@
     {
       "ts": 1797258761556,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797258779275,
+      "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
       "via": ""
     }
   ],
