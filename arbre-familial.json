@@ -6487,7 +6487,7 @@
               "role": "Témoin",
               "age": "42 ans",
               "occupation": "Charpentier",
-              "relation": "oncle"
+              "relation": "oncle paternel"
             },
             {
               "personId": "I12",
@@ -11637,9 +11637,10 @@
       "n": 2
     },
     {
-      "ts": 1797255983681,
+      "ts": 1797255986308,
       "msg": "Détails d’acte de Rose Ernest CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
