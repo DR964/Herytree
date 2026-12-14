@@ -6502,7 +6502,7 @@
               "role": "Père",
               "age": "41 ans",
               "occupation": "Charron",
-              "residence": "Chenay",
+              "residence": "Chenay (51)",
               "relation": "père",
               "status": "marié(e)",
               "sign": "sait signer"
@@ -12148,6 +12148,11 @@
       "msg": "Détails d’acte de Robert Clément CAILLET",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797258094271,
+      "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1
