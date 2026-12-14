@@ -8269,7 +8269,8 @@
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
               "role": "Témoin / Présent",
-              "occupation": "SP"
+              "occupation": "SP",
+              "residence": "Chenay (51)"
             },
             {
               "personId": "",
@@ -8415,7 +8416,8 @@
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
               "role": "Témoin / Présent",
-              "occupation": "SP"
+              "occupation": "SP",
+              "residence": "Chenay (51)"
             },
             {
               "personId": "",
@@ -12441,10 +12443,10 @@
       "via": ""
     },
     {
-      "ts": 1797258862263,
+      "ts": 1797258868107,
       "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
       "via": "",
-      "n": 8
+      "n": 9
     }
   ],
   "ageMargin": 1
