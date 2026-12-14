@@ -8267,7 +8267,8 @@
             {
               "personId": "I309",
               "name": "Joseph Henri JONOT",
-              "role": "Père de l’époux"
+              "role": "Père de l’époux",
+              "occupation": "Vigneron "
             }
           ],
           "subjectOccupation": "Vigneronne",
@@ -8387,7 +8388,8 @@
             {
               "personId": "I309",
               "name": "Joseph Henri JONOT",
-              "role": "Père de l’époux"
+              "role": "Père de l’époux",
+              "occupation": "Vigneron "
             }
           ],
           "subjectOccupation": "Vigneron",
@@ -12408,6 +12410,11 @@
     {
       "ts": 1797259066122,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797259078814,
+      "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
       "via": ""
     }
   ],
