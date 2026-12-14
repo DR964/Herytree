@@ -7200,7 +7200,18 @@
           "place": "Chenay (51)",
           "url": "",
           "spouseId": "",
-          "witnesses": [],
+          "witnesses": [
+            {
+              "personId": "I6",
+              "name": "Rose Ernest CAILLET",
+              "role": "Père"
+            },
+            {
+              "personId": "I13",
+              "name": "Léna Victorine GUILLEMART",
+              "role": "Mère"
+            }
+          ],
           "subjectOccupation": "",
           "spouseOccupation": "",
           "householdAddress": "",
@@ -12613,6 +12624,11 @@
     {
       "ts": 1797259974714,
       "msg": "Ajout d'un acte sur la fiche de Lucienne Louise CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797259989566,
+      "msg": "Détails d’acte de Lucienne Louise CAILLET",
       "via": ""
     }
   ],
