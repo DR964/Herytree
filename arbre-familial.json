@@ -8253,7 +8253,8 @@
               "personId": "I309",
               "name": "Joseph Henri JONOT",
               "role": "Témoin / Présent",
-              "occupation": "Vigneron "
+              "occupation": "Vigneron ",
+              "residence": "Thi"
             },
             {
               "personId": "I3",
@@ -8394,7 +8395,8 @@
               "personId": "I309",
               "name": "Joseph Henri JONOT",
               "role": "Témoin / Présent",
-              "occupation": "Vigneron "
+              "occupation": "Vigneron ",
+              "residence": "Thi"
             },
             {
               "personId": "I3",
@@ -12431,9 +12433,10 @@
       "via": ""
     },
     {
-      "ts": 1797258819980,
+      "ts": 1797258824634,
       "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
