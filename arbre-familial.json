@@ -6646,7 +6646,8 @@
             {
               "personId": "I3",
               "name": "Alexandre CAILLET",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "age": "37 ans"
             }
           ],
           "subjectOccupation": "",
@@ -11742,6 +11743,11 @@
     {
       "ts": 1797256355809,
       "msg": "Ajout témoin sur Marie Elisa CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797256363286,
+      "msg": "Détails d’acte de Marie Elisa CAILLET",
       "via": ""
     }
   ],
