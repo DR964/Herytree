@@ -7064,6 +7064,9 @@
             "s": {
               "age": "30 ans",
               "withParents": "oui"
+            },
+            "c": {
+              "age": "20 ans"
             }
           }
         }
@@ -12853,6 +12856,11 @@
     {
       "ts": 1797260869913,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797260882957,
+      "msg": "Détails d’acte de Ernest Théophile CAILLET",
       "via": ""
     }
   ],
