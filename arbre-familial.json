@@ -7582,7 +7582,8 @@
             {
               "personId": "I3",
               "name": "Alexandre CAILLET",
-              "role": "Père de l’épouse"
+              "role": "Père de l’épouse",
+              "occupation": "Charron"
             },
             {
               "personId": "I4",
@@ -7661,7 +7662,8 @@
             {
               "personId": "I3",
               "name": "Alexandre CAILLET",
-              "role": "Père de l’épouse"
+              "role": "Père de l’épouse",
+              "occupation": "Charron"
             },
             {
               "personId": "I4",
@@ -12100,10 +12102,10 @@
       "via": ""
     },
     {
-      "ts": 1797257806222,
+      "ts": 1797257815798,
       "msg": "Détails d’acte de Anastasie Honorine CAILLET",
       "via": "",
-      "n": 8
+      "n": 9
     }
   ],
   "ageMargin": 1
