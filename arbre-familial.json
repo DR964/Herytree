@@ -8263,12 +8263,6 @@
               "role": "Témoin / Présent",
               "occupation": "SP",
               "residence": "Chenay (51)"
-            },
-            {
-              "personId": "",
-              "externalId": "EXT_1797000981807_l0g",
-              "name": "Bourlard Ernest",
-              "role": "Témoin (hors arbre)"
             }
           ],
           "subjectOccupation": "Vigneronne",
@@ -8384,12 +8378,6 @@
               "role": "Témoin / Présent",
               "occupation": "SP",
               "residence": "Chenay (51)"
-            },
-            {
-              "personId": "",
-              "externalId": "EXT_1797000981807_l0g",
-              "name": "Bourlard Ernest",
-              "role": "Témoin (hors arbre)"
             }
           ],
           "subjectOccupation": "Vigneron",
@@ -12402,10 +12390,10 @@
       "via": ""
     },
     {
-      "ts": 1797259017504,
+      "ts": 1797259019324,
       "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
       "via": "",
-      "n": 4
+      "n": 5
     }
   ],
   "ageMargin": 1
