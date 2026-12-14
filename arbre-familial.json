@@ -7480,7 +7480,8 @@
           "dataUrl": "",
           "det": {
             "s": {
-              "age": "24 ans"
+              "age": "24 ans",
+              "residence": "Chenay"
             }
           }
         }
@@ -12277,9 +12278,10 @@
       "n": 4
     },
     {
-      "ts": 1797258444529,
+      "ts": 1797258454328,
       "msg": "Détails d’acte de Clément Toussaint CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
