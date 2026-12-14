@@ -7582,12 +7582,6 @@
             },
             {
               "personId": "",
-              "externalId": "EXT_1797000050396_glo",
-              "name": "Nicolas Théotine CHARTOGNE",
-              "role": "Témoin (hors arbre)"
-            },
-            {
-              "personId": "",
               "externalId": "EXT_1797000068830_7uu",
               "name": "Laurent DUBOIS",
               "role": "Témoin (hors arbre)"
@@ -7675,12 +7669,6 @@
               "occupation": "Jardinier",
               "residence": "Merfy",
               "status": "marié(e)"
-            },
-            {
-              "personId": "",
-              "externalId": "EXT_1797000050396_glo",
-              "name": "Nicolas Théotine CHARTOGNE",
-              "role": "Témoin (hors arbre)"
             },
             {
               "personId": "",
@@ -12134,10 +12122,10 @@
       "via": ""
     },
     {
-      "ts": 1797257738628,
+      "ts": 1797257742291,
       "msg": "Détails d’acte de Anastasie Honorine CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
