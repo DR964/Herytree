@@ -7238,7 +7238,8 @@
               "role": "Mère",
               "age": "22 ans ",
               "occupation": "Epicière",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "relation": "mère"
             }
           ],
           "subjectOccupation": "",
@@ -12522,10 +12523,10 @@
       "via": ""
     },
     {
-      "ts": 1797259793445,
+      "ts": 1797259798968,
       "msg": "Détails d’acte de Robert Emile CAILLET",
       "via": "",
-      "n": 8
+      "n": 9
     }
   ],
   "ageMargin": 1
