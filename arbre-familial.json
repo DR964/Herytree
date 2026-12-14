@@ -7226,7 +7226,8 @@
             {
               "personId": "I5",
               "name": "Aimé Louis Léon CAILLET",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "age": "21 ans "
             }
           ],
           "subjectOccupation": "",
@@ -12663,6 +12664,11 @@
     {
       "ts": 1797260091788,
       "msg": "Ajout témoin sur Lucienne Louise CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797260109913,
+      "msg": "Détails d’acte de Lucienne Louise CAILLET",
       "via": ""
     }
   ],
