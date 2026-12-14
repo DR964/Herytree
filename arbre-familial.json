@@ -6437,7 +6437,18 @@
           "place": "Chenay (51)",
           "url": "",
           "spouseId": "",
-          "witnesses": [],
+          "witnesses": [
+            {
+              "personId": "I3",
+              "name": "Alexandre CAILLET",
+              "role": "Père"
+            },
+            {
+              "personId": "I4",
+              "name": "Joséphine Claire Léonie HERBILLON",
+              "role": "Mère"
+            }
+          ],
           "subjectOccupation": "",
           "spouseOccupation": "",
           "householdAddress": "",
@@ -11834,6 +11845,11 @@
     {
       "ts": 1797256696395,
       "msg": "Ajout d'un acte sur la fiche de Aimé Louis Léon CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797256703840,
+      "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
       "via": ""
     }
   ],
