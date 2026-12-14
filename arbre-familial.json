@@ -7223,7 +7223,18 @@
           "place": "Chenay (51)",
           "url": "",
           "spouseId": "",
-          "witnesses": [],
+          "witnesses": [
+            {
+              "personId": "I20",
+              "name": "Ernest Théophile CAILLET",
+              "role": "Père"
+            },
+            {
+              "personId": "I21",
+              "name": "Julia Mathilde DISTANT",
+              "role": "Mère"
+            }
+          ],
           "subjectOccupation": "",
           "spouseOccupation": "",
           "householdAddress": "",
@@ -12502,6 +12513,11 @@
     {
       "ts": 1797259657276,
       "msg": "Ajout d'un acte sur la fiche de Robert Emile CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797259696101,
+      "msg": "Détails d’acte de Robert Emile CAILLET",
       "via": ""
     }
   ],
