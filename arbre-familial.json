@@ -8265,12 +8265,6 @@
               "residence": "Chenay (51)"
             },
             {
-              "personId": "",
-              "externalId": "EXT_1797000947971_vrb",
-              "name": "Octave De Muizon",
-              "role": "Témoin (hors arbre)"
-            },
-            {
               "personId": "I33",
               "name": "Clément Toussaint CAILLET",
               "role": "Témoin / Présent",
@@ -8396,12 +8390,6 @@
               "role": "Témoin / Présent",
               "occupation": "SP",
               "residence": "Chenay (51)"
-            },
-            {
-              "personId": "",
-              "externalId": "EXT_1797000947971_vrb",
-              "name": "Octave De Muizon",
-              "role": "Témoin (hors arbre)"
             },
             {
               "personId": "I33",
@@ -12426,10 +12414,10 @@
       "via": ""
     },
     {
-      "ts": 1797259011315,
+      "ts": 1797259013475,
       "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
