@@ -7019,12 +7019,12 @@
         {
           "id": "DOC_1797260678972_xphv",
           "title": "",
-          "category": "Acte de naissance",
+          "category": "Acte de mariage",
           "customCategory": "",
           "date": "21/01/1864",
           "place": "Chenay (51)",
           "url": "",
-          "spouseId": "",
+          "spouseId": "I21",
           "witnesses": [],
           "subjectOccupation": "",
           "spouseOccupation": "",
@@ -7058,7 +7058,26 @@
       "occu": "SP au mariage puis Epicière",
       "note": "a un cousin Alphonse petit (1841/42) manoeuvre à Chenay",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797260678972_xphv",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "21/01/1864",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "I20",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "",
+          "mediaType": "url",
+          "dataUrl": "",
+          "_mirrorOfPersonId": "I20"
+        }
+      ],
       "events": [],
       "famc": "F12",
       "fams": [
@@ -12729,6 +12748,11 @@
     {
       "ts": 1797260678972,
       "msg": "Ajout d'un acte sur la fiche de Ernest Théophile CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797260683377,
+      "msg": "Modification acte de Ernest Théophile CAILLET",
       "via": ""
     }
   ],
