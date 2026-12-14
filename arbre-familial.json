@@ -7475,7 +7475,8 @@
             {
               "personId": "I3",
               "name": "Alexandre CAILLET",
-              "role": "Père de l’époux"
+              "role": "Père de l’époux",
+              "occupation": "Charron"
             },
             {
               "personId": "I4",
@@ -7545,7 +7546,8 @@
             {
               "personId": "I3",
               "name": "Alexandre CAILLET",
-              "role": "Père de l’époux"
+              "role": "Père de l’époux",
+              "occupation": "Charron"
             },
             {
               "personId": "I4",
@@ -12331,9 +12333,10 @@
       "via": ""
     },
     {
-      "ts": 1797258473819,
+      "ts": 1797258479449,
       "msg": "Détails d’acte de Clément Toussaint CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
