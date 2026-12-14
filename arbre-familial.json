@@ -6464,7 +6464,8 @@
               "personId": "I8",
               "name": "Toussaint \"Jean Marie\" Antoine CAILLET",
               "role": "Témoin / Présent",
-              "age": "48 ans"
+              "age": "48 ans",
+              "occupation": "Charpentier"
             }
           ],
           "subjectOccupation": "",
@@ -11921,6 +11922,11 @@
     {
       "ts": 1797256864161,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797256869314,
+      "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
       "via": ""
     }
   ],
