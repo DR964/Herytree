@@ -7030,7 +7030,8 @@
               "personId": "I8",
               "name": "Toussaint \"Jean Marie\" Antoine CAILLET",
               "role": "Père de l’époux",
-              "occupation": "Charpentier"
+              "occupation": "Charpentier",
+              "residence": "Chenay (51)"
             },
             {
               "personId": "I9",
@@ -7102,7 +7103,8 @@
               "personId": "I8",
               "name": "Toussaint \"Jean Marie\" Antoine CAILLET",
               "role": "Père de l’époux",
-              "occupation": "Charpentier"
+              "occupation": "Charpentier",
+              "residence": "Chenay (51)"
             },
             {
               "personId": "I9",
@@ -12819,10 +12821,10 @@
       "via": ""
     },
     {
-      "ts": 1797260802415,
+      "ts": 1797260810040,
       "msg": "Détails d’acte de Ernest Théophile CAILLET",
       "via": "",
-      "n": 4
+      "n": 5
     }
   ],
   "ageMargin": 1
