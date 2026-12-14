@@ -7485,7 +7485,8 @@
             {
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
-              "role": "Mère de l’époux"
+              "role": "Mère de l’époux",
+              "occupation": "Vigneronne"
             },
             {
               "personId": "I35",
@@ -7560,7 +7561,8 @@
             {
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
-              "role": "Mère de l’époux"
+              "role": "Mère de l’époux",
+              "occupation": "Vigneronne"
             },
             {
               "personId": "I35",
@@ -12352,10 +12354,10 @@
       "via": ""
     },
     {
-      "ts": 1797258508996,
+      "ts": 1797258517751,
       "msg": "Détails d’acte de Clément Toussaint CAILLET",
       "via": "",
-      "n": 5
+      "n": 6
     }
   ],
   "ageMargin": 1
