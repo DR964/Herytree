@@ -2625,7 +2625,8 @@
               "personId": "I500257",
               "name": "Henry CAILLET",
               "role": "Père",
-              "age": "27 ans"
+              "age": "27 ans",
+              "occupation": "Charron"
             },
             {
               "personId": "I500261",
@@ -11466,10 +11467,10 @@
       "n": 3
     },
     {
-      "ts": 1797254945113,
+      "ts": 1797254950159,
       "msg": "Détails d’acte de Robert Clément CAILLET",
       "via": "",
-      "n": 9
+      "n": 10
     }
   ],
   "ageMargin": 1
