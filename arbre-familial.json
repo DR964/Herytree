@@ -2657,7 +2657,8 @@
               "name": "Aimé Louis Léon CAILLET",
               "role": "Témoin",
               "occupation": "Charpentier",
-              "age": "28 ans"
+              "age": "28 ans",
+              "residence": "Chenay"
             }
           ],
           "subjectOccupation": "",
@@ -11535,10 +11536,10 @@
       "via": ""
     },
     {
-      "ts": 1797255339440,
+      "ts": 1797255343284,
       "msg": "Détails d’acte de Robert Clément CAILLET",
       "via": "",
-      "n": 8
+      "n": 9
     }
   ],
   "ageMargin": 1
