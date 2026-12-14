@@ -11628,6 +11628,11 @@
       "msg": "Détails d’acte de Rose Ernest CAILLET",
       "via": "",
       "n": 12
+    },
+    {
+      "ts": 1797255922484,
+      "msg": "Enregistrement manuel",
+      "via": ""
     }
   ],
   "ageMargin": 1
