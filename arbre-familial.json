@@ -7477,7 +7477,12 @@
           "householdAddress": "",
           "note": "",
           "mediaType": "url",
-          "dataUrl": ""
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "age": "24 ans"
+            }
+          }
         }
       ],
       "events": [],
@@ -12270,6 +12275,11 @@
       "msg": "Modification acte de Clément Toussaint CAILLET",
       "via": "",
       "n": 4
+    },
+    {
+      "ts": 1797258444529,
+      "msg": "Détails d’acte de Clément Toussaint CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1
