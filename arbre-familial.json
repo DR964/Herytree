@@ -2629,7 +2629,8 @@
               "occupation": "Charron",
               "residence": "Chenay (51)",
               "relation": "père",
-              "status": "marié(e)"
+              "status": "marié(e)",
+              "sign": "sait signer"
             },
             {
               "personId": "I500261",
@@ -11539,10 +11540,10 @@
       "via": ""
     },
     {
-      "ts": 1797255377105,
+      "ts": 1797255380469,
       "msg": "Détails d’acte de Robert Clément CAILLET",
       "via": "",
-      "n": 12
+      "n": 13
     }
   ],
   "ageMargin": 1
