@@ -7501,7 +7501,8 @@
             {
               "personId": "I36",
               "name": "Adelle Eugénie ECART",
-              "role": "Mère de l’épouse"
+              "role": "Mère de l’épouse",
+              "deceased": true
             }
           ],
           "subjectOccupation": "Charpentier",
@@ -7586,7 +7587,8 @@
             {
               "personId": "I36",
               "name": "Adelle Eugénie ECART",
-              "role": "Mère de l’épouse"
+              "role": "Mère de l’épouse",
+              "deceased": true
             }
           ],
           "subjectOccupation": "SP",
@@ -12394,9 +12396,10 @@
       "via": ""
     },
     {
-      "ts": 1797258610579,
+      "ts": 1797258619028,
       "msg": "Détails d’acte de Clément Toussaint CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
