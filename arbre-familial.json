@@ -7039,7 +7039,8 @@
               "personId": "I9",
               "name": "Marie Cécile Honorine GRIGNON",
               "role": "Mère de l’époux",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "relation": "mère"
             },
             {
               "personId": "I23",
@@ -7115,7 +7116,8 @@
               "personId": "I9",
               "name": "Marie Cécile Honorine GRIGNON",
               "role": "Mère de l’époux",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "relation": "mère"
             },
             {
               "personId": "I23",
@@ -12838,10 +12840,10 @@
       "via": ""
     },
     {
-      "ts": 1797260844429,
+      "ts": 1797260847401,
       "msg": "Détails d’acte de Ernest Théophile CAILLET",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
