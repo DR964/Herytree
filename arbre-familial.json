@@ -7471,7 +7471,28 @@
           "place": "Chenay (51)",
           "url": "",
           "spouseId": "I34",
-          "witnesses": [],
+          "witnesses": [
+            {
+              "personId": "I3",
+              "name": "Alexandre CAILLET",
+              "role": "Père de l’époux"
+            },
+            {
+              "personId": "I4",
+              "name": "Joséphine Claire Léonie HERBILLON",
+              "role": "Mère de l’époux"
+            },
+            {
+              "personId": "I35",
+              "name": "Jean Marie Désiré QUARRÉ",
+              "role": "Père de l’épouse"
+            },
+            {
+              "personId": "I36",
+              "name": "Adelle Eugénie ECART",
+              "role": "Mère de l’épouse"
+            }
+          ],
           "subjectOccupation": "Charpentier",
           "spouseOccupation": "",
           "householdAddress": "",
@@ -7520,7 +7541,28 @@
           "place": "Chenay (51)",
           "url": "",
           "spouseId": "I33",
-          "witnesses": [],
+          "witnesses": [
+            {
+              "personId": "I3",
+              "name": "Alexandre CAILLET",
+              "role": "Père de l’époux"
+            },
+            {
+              "personId": "I4",
+              "name": "Joséphine Claire Léonie HERBILLON",
+              "role": "Mère de l’époux"
+            },
+            {
+              "personId": "I35",
+              "name": "Jean Marie Désiré QUARRÉ",
+              "role": "Père de l’épouse"
+            },
+            {
+              "personId": "I36",
+              "name": "Adelle Eugénie ECART",
+              "role": "Mère de l’épouse"
+            }
+          ],
           "subjectOccupation": "",
           "spouseOccupation": "Charpentier",
           "householdAddress": "",
@@ -12286,6 +12328,11 @@
     {
       "ts": 1797258454869,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797258473819,
+      "msg": "Détails d’acte de Clément Toussaint CAILLET",
       "via": ""
     }
   ],
