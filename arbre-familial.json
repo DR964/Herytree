@@ -7235,7 +7235,8 @@
               "personId": "",
               "externalId": "EXT_1797260151052_bm0",
               "name": "Léon François Herbillon",
-              "role": "Témoin (hors arbre)"
+              "role": "Témoin (hors arbre)",
+              "age": "33 ans"
             }
           ],
           "subjectOccupation": "",
@@ -12687,6 +12688,11 @@
     {
       "ts": 1797260151052,
       "msg": "Ajout témoin sur Lucienne Louise CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797260163246,
+      "msg": "Détails d’acte de Lucienne Louise CAILLET",
       "via": ""
     }
   ],
