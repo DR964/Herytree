@@ -5237,7 +5237,13 @@
           "place": "Braine (02220)",
           "url": "",
           "spouseId": "",
-          "witnesses": [],
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "",
+              "role": "Père"
+            }
+          ],
           "subjectOccupation": "",
           "spouseOccupation": "",
           "householdAddress": "",
@@ -11327,6 +11333,11 @@
     {
       "ts": 1797254221431,
       "msg": "Ajout d'un acte sur la fiche de Henri Georges RENAUD",
+      "via": ""
+    },
+    {
+      "ts": 1797254260940,
+      "msg": "Détails d’acte de Henri Georges RENAUD",
       "via": ""
     }
   ],
