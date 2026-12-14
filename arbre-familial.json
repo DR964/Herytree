@@ -7618,7 +7618,8 @@
             {
               "personId": "I308",
               "name": "Marie Victor DUBOIS",
-              "role": "Mère de l’époux"
+              "role": "Mère de l’époux",
+              "occupation": "SP"
             }
           ],
           "subjectOccupation": "",
@@ -7718,7 +7719,8 @@
             {
               "personId": "I308",
               "name": "Marie Victor DUBOIS",
-              "role": "Mère de l’époux"
+              "role": "Mère de l’époux",
+              "occupation": "SP"
             }
           ],
           "subjectOccupation": "Jardinier",
@@ -12110,6 +12112,11 @@
     {
       "ts": 1797257427153,
       "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797257468055,
+      "msg": "Détails d’acte de Anastasie Honorine CAILLET",
       "via": ""
     }
   ],
