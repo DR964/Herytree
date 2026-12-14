@@ -7227,7 +7227,8 @@
               "personId": "I5",
               "name": "Aimé Louis Léon CAILLET",
               "role": "Témoin / Présent",
-              "age": "21 ans "
+              "age": "21 ans ",
+              "occupation": "Charpentier"
             }
           ],
           "subjectOccupation": "",
@@ -12667,9 +12668,10 @@
       "via": ""
     },
     {
-      "ts": 1797260109913,
+      "ts": 1797260113870,
       "msg": "Détails d’acte de Lucienne Louise CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
