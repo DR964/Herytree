@@ -2628,7 +2628,8 @@
           "mediaType": "url",
           "dataUrl": "",
           "det": {
-            "num": ", acte n° 1"
+            "num": ", acte n° 1",
+            "cote": "registre 2 E 163/13"
           }
         }
       ],
@@ -11453,10 +11454,10 @@
       "n": 3
     },
     {
-      "ts": 1797254897291,
+      "ts": 1797254898854,
       "msg": "Détails d’acte de Robert Clément CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
