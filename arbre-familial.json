@@ -8247,7 +8247,8 @@
               "name": "Marguerite Mélanie JUIART VUIART",
               "role": "Témoin / Présent",
               "occupation": "Vigneronne",
-              "residence": "Thil (51)"
+              "residence": "Thil (51)",
+              "sign": "sait signer"
             },
             {
               "personId": "I309",
@@ -8390,7 +8391,8 @@
               "name": "Marguerite Mélanie JUIART VUIART",
               "role": "Témoin / Présent",
               "occupation": "Vigneronne",
-              "residence": "Thil (51)"
+              "residence": "Thil (51)",
+              "sign": "sait signer"
             },
             {
               "personId": "I309",
@@ -12435,10 +12437,10 @@
       "via": ""
     },
     {
-      "ts": 1797258835282,
+      "ts": 1797258838949,
       "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
       "via": "",
-      "n": 5
+      "n": 6
     }
   ],
   "ageMargin": 1
