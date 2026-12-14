@@ -7228,7 +7228,8 @@
               "name": "Aimé Louis Léon CAILLET",
               "role": "Témoin / Présent",
               "age": "21 ans ",
-              "occupation": "Charpentier"
+              "occupation": "Charpentier",
+              "residence": "Chenay (51)"
             }
           ],
           "subjectOccupation": "",
@@ -12668,10 +12669,10 @@
       "via": ""
     },
     {
-      "ts": 1797260113870,
+      "ts": 1797260117118,
       "msg": "Détails d’acte de Lucienne Louise CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
