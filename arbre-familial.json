@@ -6237,7 +6237,7 @@
         {
           "id": "DOC_1796997334353_mdbt",
           "title": "",
-          "category": "Fiche matricule",
+          "category": "Acte de naissance",
           "customCategory": "",
           "date": "13/02/1839 à 2h",
           "place": "Chenay (51)",
@@ -11272,9 +11272,10 @@
       "via": ""
     },
     {
-      "ts": 1797247713752,
+      "ts": 1797247734157,
       "msg": "Modification acte de Alexandre CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ]
 }
