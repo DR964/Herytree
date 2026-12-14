@@ -7472,7 +7472,7 @@
           "url": "",
           "spouseId": "I34",
           "witnesses": [],
-          "subjectOccupation": "",
+          "subjectOccupation": "Charpentier",
           "spouseOccupation": "",
           "householdAddress": "",
           "note": "",
@@ -7516,7 +7516,7 @@
           "spouseId": "I33",
           "witnesses": [],
           "subjectOccupation": "",
-          "spouseOccupation": "",
+          "spouseOccupation": "Charpentier",
           "householdAddress": "",
           "note": "",
           "mediaType": "url",
@@ -12266,10 +12266,10 @@
       "via": ""
     },
     {
-      "ts": 1797258410288,
+      "ts": 1797258440444,
       "msg": "Modification acte de Clément Toussaint CAILLET",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
