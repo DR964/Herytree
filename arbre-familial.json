@@ -6620,7 +6620,18 @@
           "place": "Chenay (51)",
           "url": "",
           "spouseId": "",
-          "witnesses": [],
+          "witnesses": [
+            {
+              "personId": "I8",
+              "name": "Toussaint \"Jean Marie\" Antoine CAILLET",
+              "role": "Père"
+            },
+            {
+              "personId": "I9",
+              "name": "Marie Cécile Honorine GRIGNON",
+              "role": "Mère"
+            }
+          ],
           "subjectOccupation": "",
           "spouseOccupation": "",
           "householdAddress": "Chenay (51)",
@@ -11687,6 +11698,11 @@
     {
       "ts": 1797256103111,
       "msg": "Modification acte de Marie Elisa CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797256131506,
+      "msg": "Détails d’acte de Marie Elisa CAILLET",
       "via": ""
     }
   ],
