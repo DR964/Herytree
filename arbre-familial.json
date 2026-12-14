@@ -7717,7 +7717,7 @@
           "det": {
             "s": {
               "age": "24 ans",
-              "residence": "Chenay"
+              "residence": "Chenay (51)"
             },
             "c": {
               "age": "21 ans",
@@ -12881,6 +12881,16 @@
       "msg": "Détails d’acte de Ernest Théophile CAILLET",
       "via": "",
       "n": 3
+    },
+    {
+      "ts": 1797261284579,
+      "msg": "Lieux géolocalisés",
+      "via": ""
+    },
+    {
+      "ts": 1797261317472,
+      "msg": "Détails d’acte de Clément Toussaint CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1
