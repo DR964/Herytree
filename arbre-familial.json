@@ -5269,7 +5269,8 @@
           "mediaType": "url",
           "dataUrl": "",
           "det": {
-            "num": "31"
+            "num": "31",
+            "marginal": "mariage"
           }
         }
       ],
@@ -11396,9 +11397,10 @@
       "via": ""
     },
     {
-      "ts": 1797254560994,
+      "ts": 1797254578062,
       "msg": "Détails d’acte de Henri Georges RENAUD",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
