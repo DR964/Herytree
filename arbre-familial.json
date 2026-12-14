@@ -7258,7 +7258,8 @@
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
               "role": "Mère de l’épouse",
-              "occupation": "SP"
+              "occupation": "SP",
+              "residence": "Chenay (51)"
             },
             {
               "personId": "I31",
@@ -7336,7 +7337,8 @@
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
               "role": "Mère de l’épouse",
-              "occupation": "SP"
+              "occupation": "SP",
+              "residence": "Chenay (51)"
             },
             {
               "personId": "I31",
@@ -12444,10 +12446,10 @@
       "via": ""
     },
     {
-      "ts": 1797259346179,
+      "ts": 1797259349896,
       "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
