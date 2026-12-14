@@ -6494,7 +6494,7 @@
               "role": "Témoin",
               "age": "36 ans",
               "occupation": "Jardinier",
-              "residence": "Chenay"
+              "residence": "Chenay (51)"
             }
           ],
           "subjectOccupation": "",
@@ -11624,10 +11624,10 @@
       "via": ""
     },
     {
-      "ts": 1797255804088,
+      "ts": 1797255807836,
       "msg": "Détails d’acte de Rose Ernest CAILLET",
       "via": "",
-      "n": 7
+      "n": 8
     }
   ],
   "ageMargin": 1
