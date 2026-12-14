@@ -5809,7 +5809,8 @@
               "role": "Témoin / Présent",
               "age": "43 ans",
               "occupation": "Jardinier",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "sign": "sait signer"
             }
           ],
           "subjectOccupation": "",
@@ -12064,6 +12065,11 @@
     {
       "ts": 1797257181079,
       "msg": "Enregistrement manuel",
+      "via": ""
+    },
+    {
+      "ts": 1797257191266,
+      "msg": "Détails d’acte de Henry CAILLET",
       "via": ""
     }
   ],
