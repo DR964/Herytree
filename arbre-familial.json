@@ -6463,7 +6463,8 @@
             {
               "personId": "I8",
               "name": "Toussaint \"Jean Marie\" Antoine CAILLET",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "age": "48 ans"
             }
           ],
           "subjectOccupation": "",
@@ -11910,6 +11911,11 @@
     {
       "ts": 1797256846331,
       "msg": "Ajout témoin sur Aimé Louis Léon CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797256855722,
+      "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
       "via": ""
     }
   ],
