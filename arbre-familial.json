@@ -7261,7 +7261,8 @@
               "personId": "I31",
               "name": "Pacifique Isidore MANACHE",
               "role": "Père de l’époux",
-              "occupation": "Cordonnier"
+              "occupation": "Cordonnier",
+              "residence": "Hermonville"
             },
             {
               "personId": "I32",
@@ -7331,7 +7332,8 @@
               "personId": "I31",
               "name": "Pacifique Isidore MANACHE",
               "role": "Père de l’époux",
-              "occupation": "Cordonnier"
+              "occupation": "Cordonnier",
+              "residence": "Hermonville"
             },
             {
               "personId": "I32",
@@ -12410,9 +12412,10 @@
       "via": ""
     },
     {
-      "ts": 1797259276278,
+      "ts": 1797259279964,
       "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
