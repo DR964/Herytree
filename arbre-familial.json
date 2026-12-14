@@ -7052,7 +7052,8 @@
               "personId": "I24",
               "name": "Francine Rosalie PETIT",
               "role": "Mère de l’épouse",
-              "occupation": "Aubergiste"
+              "occupation": "Aubergiste",
+              "residence": "Chenay (51)"
             }
           ],
           "subjectOccupation": "Charpentier",
@@ -7135,7 +7136,8 @@
               "personId": "I24",
               "name": "Francine Rosalie PETIT",
               "role": "Mère de l’épouse",
-              "occupation": "Aubergiste"
+              "occupation": "Aubergiste",
+              "residence": "Chenay (51)"
             }
           ],
           "subjectOccupation": "SP",
@@ -12871,6 +12873,11 @@
     {
       "ts": 1797260959719,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797260967819,
+      "msg": "Détails d’acte de Ernest Théophile CAILLET",
       "via": ""
     }
   ],
