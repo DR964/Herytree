@@ -7250,7 +7250,8 @@
             {
               "personId": "I3",
               "name": "Alexandre CAILLET",
-              "role": "Père de l’épouse"
+              "role": "Père de l’épouse",
+              "occupation": "Charron"
             },
             {
               "personId": "I4",
@@ -7325,7 +7326,8 @@
             {
               "personId": "I3",
               "name": "Alexandre CAILLET",
-              "role": "Père de l’épouse"
+              "role": "Père de l’épouse",
+              "occupation": "Charron"
             },
             {
               "personId": "I4",
@@ -12435,6 +12437,11 @@
     {
       "ts": 1797259323473,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797259339458,
+      "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
       "via": ""
     }
   ],
