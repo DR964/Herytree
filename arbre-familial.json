@@ -5300,7 +5300,7 @@
           "category": "Acte de naissance",
           "customCategory": "",
           "date": "01/05/1920",
-          "place": "Braine (02220)",
+          "place": "Braine (02)",
           "url": "",
           "spouseId": "",
           "witnesses": [
@@ -12172,6 +12172,11 @@
     {
       "ts": 1797258201518,
       "msg": "Modification birt.place de Henri Georges RENAUD",
+      "via": ""
+    },
+    {
+      "ts": 1797258210455,
+      "msg": "Modification acte de Henri Georges RENAUD",
       "via": ""
     }
   ],
