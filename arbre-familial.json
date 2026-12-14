@@ -6266,8 +6266,7 @@
       "events": [],
       "famc": "F4",
       "fams": [
-        "F2",
-        "F3"
+        "F2"
       ]
     },
     "I4": {
@@ -6292,8 +6291,7 @@
       "events": [],
       "famc": "F6",
       "fams": [
-        "F2",
-        "F3"
+        "F2"
       ]
     },
     "I5": {
@@ -9716,21 +9714,6 @@
         "place": ""
       }
     },
-    "F3": {
-      "id": "F3",
-      "husb": "I3",
-      "wife": "I4",
-      "children": [],
-      "unionType": "marriage",
-      "marr": {
-        "date": "",
-        "place": ""
-      },
-      "div": {
-        "date": "",
-        "place": ""
-      }
-    },
     "F4": {
       "id": "F4",
       "husb": "I7",
@@ -11281,6 +11264,11 @@
     {
       "ts": 1797247356149,
       "msg": "Changement de relation de conception pour Aimé Louis Léon CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797247359939,
+      "msg": "Suppression relation F3",
       "via": ""
     }
   ]
