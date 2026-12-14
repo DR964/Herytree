@@ -6623,7 +6623,7 @@
           "witnesses": [],
           "subjectOccupation": "",
           "spouseOccupation": "",
-          "householdAddress": "",
+          "householdAddress": "Chenay (51)",
           "note": "",
           "mediaType": "url",
           "dataUrl": "",
@@ -11683,6 +11683,11 @@
       "msg": "Détails d’acte de Marie Elisa CAILLET",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797256103111,
+      "msg": "Modification acte de Marie Elisa CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1
