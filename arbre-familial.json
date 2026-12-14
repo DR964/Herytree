@@ -7503,7 +7503,7 @@
             }
           ],
           "subjectOccupation": "Charpentier",
-          "spouseOccupation": "",
+          "spouseOccupation": "SP",
           "householdAddress": "",
           "note": "",
           "mediaType": "url",
@@ -7585,7 +7585,7 @@
               "role": "Mère de l’épouse"
             }
           ],
-          "subjectOccupation": "",
+          "subjectOccupation": "SP",
           "spouseOccupation": "Charpentier",
           "householdAddress": "",
           "note": "",
@@ -12368,6 +12368,11 @@
       "msg": "Détails d’acte de Clément Toussaint CAILLET",
       "via": "",
       "n": 11
+    },
+    {
+      "ts": 1797258566639,
+      "msg": "Modification acte de Clément Toussaint CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1
