@@ -5246,7 +5246,8 @@
               "occupation": "employer aux chemins de fer",
               "residence": "Braine",
               "livesWith": "",
-              "relation": "père"
+              "relation": "père",
+              "status": "marié"
             }
           ],
           "subjectOccupation": "",
@@ -11352,10 +11353,10 @@
       "via": ""
     },
     {
-      "ts": 1797254348828,
+      "ts": 1797254363160,
       "msg": "Détails d’acte de Henri Georges RENAUD",
       "via": "",
-      "n": 6
+      "n": 7
     }
   ],
   "ageMargin": 1
