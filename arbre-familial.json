@@ -5806,7 +5806,8 @@
             {
               "personId": "I12",
               "name": "Charles Rémi HERBILLON",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "age": "43 ans"
             }
           ],
           "subjectOccupation": "",
@@ -12050,6 +12051,11 @@
     {
       "ts": 1797257161388,
       "msg": "Ajout témoin sur Henry CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797257170906,
+      "msg": "Détails d’acte de Henry CAILLET",
       "via": ""
     }
   ],
