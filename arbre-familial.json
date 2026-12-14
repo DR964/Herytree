@@ -6486,7 +6486,8 @@
               "name": "Toussaint \"Jean Marie\" Antoine CAILLET",
               "role": "Témoin",
               "age": "42 ans",
-              "occupation": "Charpentier"
+              "occupation": "Charpentier",
+              "relation": "oncle"
             },
             {
               "personId": "I12",
@@ -11634,6 +11635,11 @@
       "msg": "Enregistrement manuel",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797255983681,
+      "msg": "Détails d’acte de Rose Ernest CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1
