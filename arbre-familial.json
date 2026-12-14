@@ -11497,6 +11497,11 @@
       "ts": 1797255114177,
       "msg": "Enregistrement manuel",
       "via": ""
+    },
+    {
+      "ts": 1797255115571,
+      "msg": "Acte enregistré",
+      "via": ""
     }
   ],
   "ageMargin": 1
