@@ -7257,7 +7257,8 @@
             {
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
-              "role": "Mère de l’épouse"
+              "role": "Mère de l’épouse",
+              "occupation": "SP"
             },
             {
               "personId": "I31",
@@ -7334,7 +7335,8 @@
             {
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
-              "role": "Mère de l’épouse"
+              "role": "Mère de l’épouse",
+              "occupation": "SP"
             },
             {
               "personId": "I31",
@@ -12442,10 +12444,10 @@
       "via": ""
     },
     {
-      "ts": 1797259342939,
+      "ts": 1797259346179,
       "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
