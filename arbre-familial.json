@@ -6442,7 +6442,8 @@
               "personId": "I3",
               "name": "Alexandre CAILLET",
               "role": "Père",
-              "age": "41 ans"
+              "age": "41 ans",
+              "occupation": "Charron"
             },
             {
               "personId": "I4",
@@ -11859,9 +11860,10 @@
       "via": ""
     },
     {
-      "ts": 1797256719611,
+      "ts": 1797256725713,
       "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
