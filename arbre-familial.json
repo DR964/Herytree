@@ -5802,6 +5802,11 @@
               "age": "49 ans ",
               "occupation": "Charpentier",
               "residence": "Chenay (51)"
+            },
+            {
+              "personId": "I12",
+              "name": "Charles Rémi HERBILLON",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "",
@@ -12040,6 +12045,11 @@
     {
       "ts": 1797257145856,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797257161388,
+      "msg": "Ajout témoin sur Henry CAILLET",
       "via": ""
     }
   ],
