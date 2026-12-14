@@ -6292,7 +6292,8 @@
       "events": [],
       "famc": "F6",
       "fams": [
-        "F2"
+        "F2",
+        "F3"
       ]
     },
     "I5": {
@@ -9717,7 +9718,7 @@
     "F3": {
       "id": "F3",
       "husb": "I3",
-      "wife": "",
+      "wife": "I4",
       "children": [
         "I5"
       ],
@@ -11271,6 +11272,11 @@
     {
       "ts": 1797247288580,
       "msg": "Suppression relation F3",
+      "via": ""
+    },
+    {
+      "ts": 1797247304975,
+      "msg": "Liaison mother entre Aimé Louis Léon CAILLET et Joséphine Claire Léonie HERBILLON",
       "via": ""
     }
   ]
