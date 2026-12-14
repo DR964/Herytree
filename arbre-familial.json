@@ -7230,6 +7230,12 @@
               "age": "21 ans ",
               "occupation": "Charpentier",
               "residence": "Chenay (51)"
+            },
+            {
+              "personId": "",
+              "externalId": "EXT_1797260151052_bm0",
+              "name": "Léon François Herbillon",
+              "role": "Témoin (hors arbre)"
             }
           ],
           "subjectOccupation": "",
@@ -10710,6 +10716,10 @@
     {
       "id": "EXT_1797259903671_24o",
       "name": "Mercier Adolphe"
+    },
+    {
+      "id": "EXT_1797260151052_bm0",
+      "name": "Léon François Herbillon"
     }
   ],
   "geoCache": {
@@ -12673,6 +12683,11 @@
       "msg": "Détails d’acte de Lucienne Louise CAILLET",
       "via": "",
       "n": 3
+    },
+    {
+      "ts": 1797260151052,
+      "msg": "Ajout témoin sur Lucienne Louise CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1
