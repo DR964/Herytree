@@ -2647,7 +2647,8 @@
               "personId": "I6",
               "name": "Rose Ernest CAILLET",
               "role": "Témoin / Présent",
-              "age": "33 ans"
+              "age": "33 ans",
+              "occupation": "Charpentier"
             }
           ],
           "subjectOccupation": "",
@@ -11522,6 +11523,11 @@
     {
       "ts": 1797255207844,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797255216630,
+      "msg": "Détails d’acte de Robert Clément CAILLET",
       "via": ""
     }
   ],
