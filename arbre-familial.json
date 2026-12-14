@@ -7267,7 +7267,8 @@
             {
               "personId": "I32",
               "name": "Elisa Eulalie NOËL",
-              "role": "Mère de l’époux"
+              "role": "Mère de l’époux",
+              "residence": "Hermonville (51)"
             }
           ],
           "subjectOccupation": "Couturière ",
@@ -7338,7 +7339,8 @@
             {
               "personId": "I32",
               "name": "Elisa Eulalie NOËL",
-              "role": "Mère de l’époux"
+              "role": "Mère de l’époux",
+              "residence": "Hermonville (51)"
             }
           ],
           "subjectOccupation": "Cordonier",
@@ -12412,10 +12414,10 @@
       "via": ""
     },
     {
-      "ts": 1797259293978,
+      "ts": 1797259302637,
       "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
