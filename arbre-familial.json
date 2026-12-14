@@ -6630,7 +6630,7 @@
               "residence": "Chenay",
               "birth": "domicile familiale à Chenay",
               "relation": "père",
-              "status": "mar"
+              "status": "marié(e)"
             },
             {
               "personId": "I9",
@@ -11718,10 +11718,10 @@
       "via": ""
     },
     {
-      "ts": 1797256257083,
+      "ts": 1797256259549,
       "msg": "Détails d’acte de Marie Elisa CAILLET",
       "via": "",
-      "n": 5
+      "n": 6
     }
   ],
   "ageMargin": 1
