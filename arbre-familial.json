@@ -8265,12 +8265,6 @@
               "residence": "Chenay (51)"
             },
             {
-              "personId": "I33",
-              "name": "Clément Toussaint CAILLET",
-              "role": "Témoin / Présent",
-              "occupation": "Charpentier"
-            },
-            {
               "personId": "",
               "externalId": "EXT_1797000981807_l0g",
               "name": "Bourlard Ernest",
@@ -8390,12 +8384,6 @@
               "role": "Témoin / Présent",
               "occupation": "SP",
               "residence": "Chenay (51)"
-            },
-            {
-              "personId": "I33",
-              "name": "Clément Toussaint CAILLET",
-              "role": "Témoin / Présent",
-              "occupation": "Charpentier"
             },
             {
               "personId": "",
@@ -12414,10 +12402,10 @@
       "via": ""
     },
     {
-      "ts": 1797259013475,
+      "ts": 1797259017504,
       "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
