@@ -5244,7 +5244,8 @@
               "role": "Père",
               "age": "25 ans",
               "occupation": "employer aux chemins de fer",
-              "residence": "Braine"
+              "residence": "Braine",
+              "livesWith": ""
             }
           ],
           "subjectOccupation": "",
@@ -11350,10 +11351,10 @@
       "via": ""
     },
     {
-      "ts": 1797254336977,
+      "ts": 1797254341630,
       "msg": "Détails d’acte de Henri Georges RENAUD",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
