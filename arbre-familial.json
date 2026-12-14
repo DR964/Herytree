@@ -2616,7 +2616,7 @@
           "title": "",
           "category": "Acte de naissance",
           "customCategory": "",
-          "date": "19 SEP 1908",
+          "date": "191908",
           "place": "Chenay (51)",
           "url": "",
           "spouseId": "",
@@ -11441,6 +11441,11 @@
     {
       "ts": 1797254833406,
       "msg": "Ajout d'un acte sur la fiche de Robert Clément CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797254860138,
+      "msg": "Modification acte de Robert Clément CAILLET",
       "via": ""
     }
   ],
