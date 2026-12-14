@@ -6441,7 +6441,8 @@
             {
               "personId": "I3",
               "name": "Alexandre CAILLET",
-              "role": "Père"
+              "role": "Père",
+              "age": "41 ans"
             },
             {
               "personId": "I4",
@@ -11855,6 +11856,11 @@
     {
       "ts": 1797256707246,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797256719611,
+      "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
       "via": ""
     }
   ],
