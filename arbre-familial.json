@@ -6454,7 +6454,8 @@
               "name": "Joséphine Claire Léonie HERBILLON",
               "role": "Mère",
               "age": "37 ans",
-              "occupation": "SP"
+              "occupation": "SP",
+              "residence": "Chenay"
             }
           ],
           "subjectOccupation": "",
@@ -11888,9 +11889,10 @@
       "via": ""
     },
     {
-      "ts": 1797256783651,
+      "ts": 1797256786603,
       "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
