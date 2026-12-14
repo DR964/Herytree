@@ -6457,7 +6457,8 @@
               "occupation": "SP",
               "residence": "Chenay",
               "relation": "mère",
-              "status": "mar"
+              "status": "marié(e)",
+              "sign": "sait signer"
             }
           ],
           "subjectOccupation": "",
@@ -11891,10 +11892,10 @@
       "via": ""
     },
     {
-      "ts": 1797256792648,
+      "ts": 1797256794831,
       "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
       "via": "",
-      "n": 4
+      "n": 5
     }
   ],
   "ageMargin": 1
