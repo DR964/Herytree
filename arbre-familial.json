@@ -7478,7 +7478,8 @@
               "role": "Père de l’époux",
               "occupation": "Charron",
               "residence": "Chenay (51)",
-              "relation": "père"
+              "relation": "père",
+              "status": "marié(e)"
             },
             {
               "personId": "I4",
@@ -7551,7 +7552,8 @@
               "role": "Père de l’époux",
               "occupation": "Charron",
               "residence": "Chenay (51)",
-              "relation": "père"
+              "relation": "père",
+              "status": "marié(e)"
             },
             {
               "personId": "I4",
@@ -12348,10 +12350,10 @@
       "via": ""
     },
     {
-      "ts": 1797258503368,
+      "ts": 1797258506877,
       "msg": "Détails d’acte de Clément Toussaint CAILLET",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
