@@ -6478,7 +6478,8 @@
               "occupation": "Vigneronne",
               "residence": "Chenay (51)",
               "livesWith": "avec son mari",
-              "relation": "mère"
+              "relation": "mère",
+              "sign": "sait signer"
             }
           ],
           "subjectOccupation": "",
@@ -11597,10 +11598,10 @@
       "via": ""
     },
     {
-      "ts": 1797255632126,
+      "ts": 1797255637445,
       "msg": "Détails d’acte de Rose Ernest CAILLET",
       "via": "",
-      "n": 13
+      "n": 14
     }
   ],
   "ageMargin": 1
