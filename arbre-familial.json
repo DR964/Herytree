@@ -6584,7 +6584,7 @@
               "role": "Père",
               "age": "36 ans",
               "occupation": "Charron",
-              "residence": "Chenay",
+              "residence": "Chenay (51)",
               "relation": "père"
             },
             {
@@ -12137,6 +12137,11 @@
       "msg": "Détails d’acte de Marie Elisa CAILLET",
       "via": "",
       "n": 3
+    },
+    {
+      "ts": 1797258026769,
+      "msg": "Détails d’acte de Rose Ernest CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1
