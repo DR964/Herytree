@@ -7245,7 +7245,8 @@
               "personId": "",
               "externalId": "EXT_1797259829981_voi",
               "name": "Brachet Julien",
-              "role": "Témoin (hors arbre)"
+              "role": "Témoin (hors arbre)",
+              "age": "38 ans"
             }
           ],
           "subjectOccupation": "",
@@ -12541,6 +12542,11 @@
     {
       "ts": 1797259829986,
       "msg": "Ajout témoin sur Robert Emile CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797259837462,
+      "msg": "Détails d’acte de Robert Emile CAILLET",
       "via": ""
     }
   ],
