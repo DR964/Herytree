@@ -5330,7 +5330,7 @@
           ],
           "subjectOccupation": "",
           "spouseOccupation": "",
-          "householdAddress": "Braine (51)",
+          "householdAddress": "Braine (02)",
           "note": "",
           "mediaType": "url",
           "dataUrl": "",
@@ -12191,6 +12191,11 @@
     {
       "ts": 1797258244749,
       "msg": "Lieux géolocalisés",
+      "via": ""
+    },
+    {
+      "ts": 1797258293678,
+      "msg": "Modification acte de Henri Georges RENAUD",
       "via": ""
     }
   ],
