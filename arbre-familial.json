@@ -7237,7 +7237,8 @@
               "name": "Léon François Herbillon",
               "role": "Témoin (hors arbre)",
               "age": "33 ans",
-              "occupation": "Jardinier"
+              "occupation": "Jardinier",
+              "residence": "Chenay (51)"
             }
           ],
           "subjectOccupation": "",
@@ -12702,9 +12703,10 @@
       "via": ""
     },
     {
-      "ts": 1797260176657,
+      "ts": 1797260180107,
       "msg": "Détails d’acte de Lucienne Louise CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
