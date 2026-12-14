@@ -6473,7 +6473,8 @@
             {
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
-              "role": "Mère"
+              "role": "Mère",
+              "age": "32 ans"
             }
           ],
           "subjectOccupation": "",
@@ -11592,10 +11593,10 @@
       "via": ""
     },
     {
-      "ts": 1797255562940,
+      "ts": 1797255598643,
       "msg": "Détails d’acte de Rose Ernest CAILLET",
       "via": "",
-      "n": 6
+      "n": 7
     }
   ],
   "ageMargin": 1
