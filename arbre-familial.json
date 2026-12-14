@@ -5807,7 +5807,8 @@
               "personId": "I12",
               "name": "Charles Rémi HERBILLON",
               "role": "Témoin / Présent",
-              "age": "43 ans"
+              "age": "43 ans",
+              "occupation": "Jardinier"
             }
           ],
           "subjectOccupation": "",
@@ -12054,9 +12055,10 @@
       "via": ""
     },
     {
-      "ts": 1797257170906,
+      "ts": 1797257174511,
       "msg": "Détails d’acte de Henry CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
