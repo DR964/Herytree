@@ -11892,10 +11892,15 @@
       "via": ""
     },
     {
-      "ts": 1797256794831,
+      "ts": 1797256796749,
       "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
       "via": "",
-      "n": 5
+      "n": 6
+    },
+    {
+      "ts": 1797256800006,
+      "msg": "Enregistrement manuel",
+      "via": ""
     }
   ],
   "ageMargin": 1
