@@ -6480,6 +6480,11 @@
               "livesWith": "avec son mari",
               "relation": "mère",
               "sign": "sait signer"
+            },
+            {
+              "personId": "",
+              "name": "",
+              "role": "Témoin"
             }
           ],
           "subjectOccupation": "",
@@ -11598,10 +11603,10 @@
       "via": ""
     },
     {
-      "ts": 1797255637445,
+      "ts": 1797255675800,
       "msg": "Détails d’acte de Rose Ernest CAILLET",
       "via": "",
-      "n": 14
+      "n": 15
     }
   ],
   "ageMargin": 1
