@@ -8254,7 +8254,8 @@
               "name": "Joseph Henri JONOT",
               "role": "Témoin / Présent",
               "occupation": "Vigneron ",
-              "residence": "Thil (51)"
+              "residence": "Thil (51)",
+              "sign": "sait signer"
             },
             {
               "personId": "I3",
@@ -8396,7 +8397,8 @@
               "name": "Joseph Henri JONOT",
               "role": "Témoin / Présent",
               "occupation": "Vigneron ",
-              "residence": "Thil (51)"
+              "residence": "Thil (51)",
+              "sign": "sait signer"
             },
             {
               "personId": "I3",
@@ -12433,10 +12435,10 @@
       "via": ""
     },
     {
-      "ts": 1797258828201,
+      "ts": 1797258835282,
       "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
       "via": "",
-      "n": 4
+      "n": 5
     }
   ],
   "ageMargin": 1
