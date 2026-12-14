@@ -6616,7 +6616,7 @@
           "title": "",
           "category": "Acte de naissance",
           "customCategory": "",
-          "date": "01/06/1876",
+          "date": "",
           "place": "Chenay (51)",
           "url": "",
           "spouseId": "",
@@ -11664,6 +11664,11 @@
     {
       "ts": 1797256048422,
       "msg": "Ajout d'un acte sur la fiche de Marie Elisa CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797256062967,
+      "msg": "Modification acte de Marie Elisa CAILLET",
       "via": ""
     }
   ],
