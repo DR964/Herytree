@@ -5778,7 +5778,8 @@
               "personId": "I3",
               "name": "Alexandre CAILLET",
               "role": "Père",
-              "age": "42 ans"
+              "age": "42 ans",
+              "occupation": "Charron"
             },
             {
               "personId": "I4",
@@ -11998,10 +11999,10 @@
       "via": ""
     },
     {
-      "ts": 1797257032829,
+      "ts": 1797257038672,
       "msg": "Détails d’acte de Henry CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
