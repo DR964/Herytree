@@ -7205,7 +7205,8 @@
               "personId": "I6",
               "name": "Rose Ernest CAILLET",
               "role": "Père",
-              "age": "26 ans"
+              "age": "26 ans",
+              "occupation": "Charpentier"
             },
             {
               "personId": "I13",
@@ -12628,10 +12629,10 @@
       "via": ""
     },
     {
-      "ts": 1797259994278,
+      "ts": 1797259998988,
       "msg": "Détails d’acte de Lucienne Louise CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
