@@ -7494,7 +7494,8 @@
             {
               "personId": "I35",
               "name": "Jean Marie Désiré QUARRÉ",
-              "role": "Père de l’épouse"
+              "role": "Père de l’épouse",
+              "occupation": "Vigneron"
             },
             {
               "personId": "I36",
@@ -7577,7 +7578,8 @@
             {
               "personId": "I35",
               "name": "Jean Marie Désiré QUARRÉ",
-              "role": "Père de l’épouse"
+              "role": "Père de l’épouse",
+              "occupation": "Vigneron"
             },
             {
               "personId": "I36",
@@ -12377,6 +12379,11 @@
     {
       "ts": 1797258568200,
       "msg": "Enregistrement manuel",
+      "via": ""
+    },
+    {
+      "ts": 1797258598064,
+      "msg": "Détails d’acte de Clément Toussaint CAILLET",
       "via": ""
     }
   ],
