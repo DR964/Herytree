@@ -7614,6 +7614,11 @@
               "externalId": "EXT_1797000140089_ibn",
               "name": "Antoine Joseph Houfsart",
               "role": "Témoin (hors arbre)"
+            },
+            {
+              "personId": "",
+              "name": "",
+              "role": "Mère de l’époux"
             }
           ],
           "subjectOccupation": "",
@@ -7709,6 +7714,11 @@
               "externalId": "EXT_1797000140089_ibn",
               "name": "Antoine Joseph Houfsart",
               "role": "Témoin (hors arbre)"
+            },
+            {
+              "personId": "",
+              "name": "",
+              "role": "Mère de l’époux"
             }
           ],
           "subjectOccupation": "Jardinier",
@@ -12087,10 +12097,10 @@
       "n": 2
     },
     {
-      "ts": 1797257371647,
+      "ts": 1797257388985,
       "msg": "Détails d’acte de Anastasie Honorine CAILLET",
       "via": "",
-      "n": 7
+      "n": 8
     }
   ],
   "ageMargin": 1
