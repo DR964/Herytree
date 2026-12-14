@@ -5249,6 +5249,11 @@
               "relation": "père",
               "status": "marié(e)",
               "sign": "sait signer"
+            },
+            {
+              "personId": "I500241",
+              "name": "Louise Alfredine ROUSSEL",
+              "role": "Mère"
             }
           ],
           "subjectOccupation": "",
@@ -11354,10 +11359,10 @@
       "via": ""
     },
     {
-      "ts": 1797254369407,
+      "ts": 1797254381305,
       "msg": "Détails d’acte de Henri Georges RENAUD",
       "via": "",
-      "n": 9
+      "n": 10
     }
   ],
   "ageMargin": 1
