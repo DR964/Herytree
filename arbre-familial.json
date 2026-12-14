@@ -8435,7 +8435,12 @@
           "householdAddress": "Thil (51)",
           "note": "",
           "mediaType": "url",
-          "dataUrl": ""
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "age": "28 ans"
+            }
+          }
         }
       ],
       "events": [],
@@ -12400,6 +12405,11 @@
       "msg": "Détails d’acte de Clément Toussaint CAILLET",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797258758302,
+      "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
+      "via": ""
     }
   ],
   "ageMargin": 1
