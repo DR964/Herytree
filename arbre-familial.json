@@ -5794,6 +5794,11 @@
               "occupation": "SP",
               "residence": "Chenay (51)",
               "sign": "sait signer"
+            },
+            {
+              "personId": "I8",
+              "name": "Toussaint \"Jean Marie\" Antoine CAILLET",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "",
@@ -12016,6 +12021,11 @@
     {
       "ts": 1797257104763,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797257122380,
+      "msg": "Ajout témoin sur Henry CAILLET",
       "via": ""
     }
   ],
