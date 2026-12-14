@@ -5227,7 +5227,25 @@
       "occu": "",
       "note": "Acte de naissance : Braine, acte n° 31 du 1er mai 1920. Né le 01/05/1920, fils de Léon Henri Renaud, 27 ans, employé des chemins de fer, et de Louise Alphonsine Roussel, 25 ans, sans profession.",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797254221431_fpno",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "01/05/1920",
+          "place": "Braine (02220)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "",
+          "mediaType": "url",
+          "dataUrl": ""
+        }
+      ],
       "events": [],
       "famc": "F500096",
       "fams": [
@@ -11304,6 +11322,11 @@
     {
       "ts": 1797254043571,
       "msg": "Modification given de Jean Baptiste HERBILLON",
+      "via": ""
+    },
+    {
+      "ts": 1797254221431,
+      "msg": "Ajout d'un acte sur la fiche de Henri Georges RENAUD",
       "via": ""
     }
   ],
