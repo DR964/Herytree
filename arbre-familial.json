@@ -6475,7 +6475,8 @@
               "role": "Témoin / Présent",
               "age": "42 ans",
               "occupation": "Jardinier",
-              "residence": "Chenay"
+              "residence": "Chenay",
+              "sign": "sait signer"
             }
           ],
           "subjectOccupation": "",
@@ -11946,10 +11947,10 @@
       "via": ""
     },
     {
-      "ts": 1797256920453,
+      "ts": 1797256926165,
       "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
