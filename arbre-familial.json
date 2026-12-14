@@ -5801,7 +5801,7 @@
               "role": "Témoin / Présent",
               "age": "49 ans ",
               "occupation": "Charpentier",
-              "residence": "Chenay (51"
+              "residence": "Chenay (51)"
             }
           ],
           "subjectOccupation": "",
@@ -12032,10 +12032,15 @@
       "via": ""
     },
     {
-      "ts": 1797257143869,
+      "ts": 1797257144890,
       "msg": "Détails d’acte de Henry CAILLET",
       "via": "",
-      "n": 3
+      "n": 4
+    },
+    {
+      "ts": 1797257145856,
+      "msg": "Mise à jour de l’arbre familial",
+      "via": ""
     }
   ],
   "ageMargin": 1
