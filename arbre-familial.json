@@ -2626,7 +2626,8 @@
               "name": "Henry CAILLET",
               "role": "Père",
               "age": "27 ans",
-              "occupation": "Charron"
+              "occupation": "Charron",
+              "residence": "Chenay (51)"
             },
             {
               "personId": "I500261",
@@ -11467,10 +11468,10 @@
       "n": 3
     },
     {
-      "ts": 1797254950159,
+      "ts": 1797254955905,
       "msg": "Détails d’acte de Robert Clément CAILLET",
       "via": "",
-      "n": 10
+      "n": 11
     }
   ],
   "ageMargin": 1
