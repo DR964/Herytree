@@ -6487,6 +6487,11 @@
               "role": "Témoin",
               "age": "42 ans",
               "occupation": "Charpentier"
+            },
+            {
+              "personId": "",
+              "name": "",
+              "role": "Témoin"
             }
           ],
           "subjectOccupation": "",
@@ -11616,10 +11621,10 @@
       "via": ""
     },
     {
-      "ts": 1797255716949,
+      "ts": 1797255754266,
       "msg": "Détails d’acte de Rose Ernest CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
