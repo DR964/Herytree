@@ -2620,7 +2620,18 @@
           "place": "Chenay (51)",
           "url": "",
           "spouseId": "",
-          "witnesses": [],
+          "witnesses": [
+            {
+              "personId": "I500257",
+              "name": "Henry CAILLET",
+              "role": "Père"
+            },
+            {
+              "personId": "I500261",
+              "name": "Marthe Elisa DELIGAT",
+              "role": "Mère"
+            }
+          ],
           "subjectOccupation": "",
           "spouseOccupation": "",
           "householdAddress": "Chenay",
@@ -11454,10 +11465,10 @@
       "n": 3
     },
     {
-      "ts": 1797254939968,
+      "ts": 1797254941183,
       "msg": "Détails d’acte de Robert Clément CAILLET",
       "via": "",
-      "n": 7
+      "n": 8
     }
   ],
   "ageMargin": 1
