@@ -6647,7 +6647,8 @@
               "personId": "I3",
               "name": "Alexandre CAILLET",
               "role": "Témoin / Présent",
-              "age": "37 ans"
+              "age": "37 ans",
+              "occupation": "Charron"
             }
           ],
           "subjectOccupation": "",
@@ -11746,9 +11747,10 @@
       "via": ""
     },
     {
-      "ts": 1797256363286,
+      "ts": 1797256366348,
       "msg": "Détails d’acte de Marie Elisa CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
