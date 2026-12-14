@@ -2648,7 +2648,8 @@
               "name": "Rose Ernest CAILLET",
               "role": "Témoin / Présent",
               "age": "33 ans",
-              "occupation": "Charpentier"
+              "occupation": "Charpentier",
+              "residence": "Chenay"
             }
           ],
           "subjectOccupation": "",
@@ -11526,9 +11527,10 @@
       "via": ""
     },
     {
-      "ts": 1797255216630,
+      "ts": 1797255219434,
       "msg": "Détails d’acte de Robert Clément CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
