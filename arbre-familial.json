@@ -5801,7 +5801,8 @@
               "role": "Témoin / Présent",
               "age": "49 ans ",
               "occupation": "Charpentier",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "sign": "sait signer"
             },
             {
               "personId": "I12",
@@ -12068,9 +12069,10 @@
       "via": ""
     },
     {
-      "ts": 1797257191266,
+      "ts": 1797257194426,
       "msg": "Détails d’acte de Henry CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
