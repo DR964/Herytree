@@ -6468,6 +6468,11 @@
               "occupation": "Charpentier",
               "residence": "Chenay (51)",
               "sign": "sait signer"
+            },
+            {
+              "personId": "I12",
+              "name": "Charles Rémi HERBILLON",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "",
@@ -11931,6 +11936,11 @@
       "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
       "via": "",
       "n": 4
+    },
+    {
+      "ts": 1797256893534,
+      "msg": "Ajout témoin sur Aimé Louis Léon CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1
