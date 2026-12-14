@@ -7581,12 +7581,6 @@
               "status": "marié(e)"
             },
             {
-              "personId": "I33",
-              "name": "Clément Toussaint CAILLET",
-              "role": "Témoin / Présent",
-              "occupation": "Charpentier"
-            },
-            {
               "personId": "",
               "externalId": "EXT_1797000140089_ibn",
               "name": "Antoine Joseph Houfsart",
@@ -7663,12 +7657,6 @@
               "occupation": "Jardinier",
               "residence": "Merfy",
               "status": "marié(e)"
-            },
-            {
-              "personId": "I33",
-              "name": "Clément Toussaint CAILLET",
-              "role": "Témoin / Présent",
-              "occupation": "Charpentier"
             },
             {
               "personId": "",
@@ -12110,10 +12098,10 @@
       "via": ""
     },
     {
-      "ts": 1797257744418,
+      "ts": 1797257789347,
       "msg": "Détails d’acte de Anastasie Honorine CAILLET",
       "via": "",
-      "n": 4
+      "n": 5
     }
   ],
   "ageMargin": 1
