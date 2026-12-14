@@ -6456,7 +6456,8 @@
               "age": "37 ans",
               "occupation": "SP",
               "residence": "Chenay",
-              "relation": "mère"
+              "relation": "mère",
+              "status": "mar"
             }
           ],
           "subjectOccupation": "",
@@ -11890,10 +11891,10 @@
       "via": ""
     },
     {
-      "ts": 1797256790074,
+      "ts": 1797256792648,
       "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
