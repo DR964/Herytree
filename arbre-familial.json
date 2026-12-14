@@ -7488,7 +7488,8 @@
               "role": "Mère de l’époux",
               "occupation": "Vigneronne",
               "residence": "Chenay (51)",
-              "sign": "sait signer"
+              "sign": "sait signer",
+              "status": "marié(e)"
             },
             {
               "personId": "I35",
@@ -7566,7 +7567,8 @@
               "role": "Mère de l’époux",
               "occupation": "Vigneronne",
               "residence": "Chenay (51)",
-              "sign": "sait signer"
+              "sign": "sait signer",
+              "status": "marié(e)"
             },
             {
               "personId": "I35",
@@ -12358,10 +12360,10 @@
       "via": ""
     },
     {
-      "ts": 1797258525353,
+      "ts": 1797258527590,
       "msg": "Détails d’acte de Clément Toussaint CAILLET",
       "via": "",
-      "n": 8
+      "n": 9
     }
   ],
   "ageMargin": 1
