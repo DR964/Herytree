@@ -5779,7 +5779,8 @@
               "name": "Alexandre CAILLET",
               "role": "Père",
               "age": "42 ans",
-              "occupation": "Charron"
+              "occupation": "Charron",
+              "residence": "Chenay (51)"
             },
             {
               "personId": "I4",
@@ -11999,10 +12000,10 @@
       "via": ""
     },
     {
-      "ts": 1797257038672,
+      "ts": 1797257043067,
       "msg": "Détails d’acte de Henry CAILLET",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
