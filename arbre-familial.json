@@ -6450,7 +6450,25 @@
       "occu": "Charpentier",
       "note": "Acte de naissance : Chenay, registre 2 E 163/10, acte n° 2 du 25 avril 1875. Né le 25/04/1875 à 0h, fils d'Alexandre Caillet, 36 ans, charron, et de Joséphine Claire Léonie Herbillon, 32 ans, vigneronne.",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797255476036_77jh",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "25/04/1875",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "",
+          "mediaType": "url",
+          "dataUrl": ""
+        }
+      ],
       "events": [],
       "famc": "F2",
       "fams": [
@@ -11548,6 +11566,11 @@
     {
       "ts": 1797255380619,
       "msg": "Enregistrement manuel",
+      "via": ""
+    },
+    {
+      "ts": 1797255476036,
+      "msg": "Ajout d'un acte sur la fiche de Rose Ernest CAILLET",
       "via": ""
     }
   ],
