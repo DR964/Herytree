@@ -7246,20 +7246,7 @@
           "place": "Chenay (51)",
           "url": "https://archives.marne.fr/ark:/86869/jt4b2pq6s3xk/3e3ad25e-c452-481c-a6ba-776b9381906b",
           "spouseId": "I30",
-          "witnesses": [
-            {
-              "personId": "",
-              "externalId": "EXT_1797002006943_x4w",
-              "name": "Eugéne Nicaise",
-              "role": "Témoin (hors arbre)"
-            },
-            {
-              "personId": "I33",
-              "name": "Clément Toussaint CAILLET",
-              "role": "Témoin / Présent",
-              "occupation": "Charpentier"
-            }
-          ],
+          "witnesses": [],
           "subjectOccupation": "Couturière ",
           "spouseOccupation": "Cordonier",
           "householdAddress": "",
@@ -7307,20 +7294,7 @@
           "place": "Chenay (51)",
           "url": "https://archives.marne.fr/ark:/86869/jt4b2pq6s3xk/3e3ad25e-c452-481c-a6ba-776b9381906b",
           "spouseId": "I29",
-          "witnesses": [
-            {
-              "personId": "",
-              "externalId": "EXT_1797002006943_x4w",
-              "name": "Eugéne Nicaise",
-              "role": "Témoin (hors arbre)"
-            },
-            {
-              "personId": "I33",
-              "name": "Clément Toussaint CAILLET",
-              "role": "Témoin / Présent",
-              "occupation": "Charpentier"
-            }
-          ],
+          "witnesses": [],
           "subjectOccupation": "Cordonier",
           "spouseOccupation": "Couturière ",
           "householdAddress": "",
@@ -12381,10 +12355,10 @@
       "via": ""
     },
     {
-      "ts": 1797259248539,
+      "ts": 1797259250643,
       "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
       "via": "",
-      "n": 2
+      "n": 4
     }
   ],
   "ageMargin": 1
