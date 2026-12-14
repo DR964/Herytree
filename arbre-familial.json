@@ -8246,7 +8246,8 @@
               "personId": "I310",
               "name": "Marguerite Mélanie JUIART VUIART",
               "role": "Témoin / Présent",
-              "occupation": "Vigneronne"
+              "occupation": "Vigneronne",
+              "residence": "Thil (51)"
             },
             {
               "personId": "I309",
@@ -8386,7 +8387,8 @@
               "personId": "I310",
               "name": "Marguerite Mélanie JUIART VUIART",
               "role": "Témoin / Présent",
-              "occupation": "Vigneronne"
+              "occupation": "Vigneronne",
+              "residence": "Thil (51)"
             },
             {
               "personId": "I309",
@@ -12426,6 +12428,11 @@
     {
       "ts": 1797258783591,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797258819980,
+      "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
       "via": ""
     }
   ],
