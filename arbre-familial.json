@@ -7514,7 +7514,8 @@
               "residence": "Chenay"
             },
             "c": {
-              "age": "21 ans"
+              "age": "21 ans",
+              "residence": "Prouilly (51)"
             }
           }
         }
@@ -12363,10 +12364,10 @@
       "via": ""
     },
     {
-      "ts": 1797258553887,
+      "ts": 1797258558514,
       "msg": "Détails d’acte de Clément Toussaint CAILLET",
       "via": "",
-      "n": 10
+      "n": 11
     }
   ],
   "ageMargin": 1
