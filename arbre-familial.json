@@ -8439,7 +8439,7 @@
           "det": {
             "s": {
               "age": "28 ans",
-              "residence": "Thil 51)"
+              "residence": "Thil (51)"
             }
           }
         }
@@ -12418,9 +12418,10 @@
       "via": ""
     },
     {
-      "ts": 1797258779275,
+      "ts": 1797258782708,
       "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
