@@ -6459,6 +6459,11 @@
               "relation": "mère",
               "status": "marié(e)",
               "sign": "sait signer"
+            },
+            {
+              "personId": "I8",
+              "name": "Toussaint \"Jean Marie\" Antoine CAILLET",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "",
@@ -11900,6 +11905,11 @@
     {
       "ts": 1797256800006,
       "msg": "Enregistrement manuel",
+      "via": ""
+    },
+    {
+      "ts": 1797256846331,
+      "msg": "Ajout témoin sur Aimé Louis Léon CAILLET",
       "via": ""
     }
   ],
