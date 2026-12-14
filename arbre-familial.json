@@ -7026,7 +7026,7 @@
           "url": "",
           "spouseId": "I21",
           "witnesses": [],
-          "subjectOccupation": "",
+          "subjectOccupation": "Charpentier",
           "spouseOccupation": "",
           "householdAddress": "",
           "note": "",
@@ -7070,7 +7070,7 @@
           "spouseId": "I20",
           "witnesses": [],
           "subjectOccupation": "",
-          "spouseOccupation": "",
+          "spouseOccupation": "Charpentier",
           "householdAddress": "",
           "note": "",
           "mediaType": "url",
@@ -12759,6 +12759,11 @@
     {
       "ts": 1797260707807,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797260746382,
+      "msg": "Modification acte de Ernest Théophile CAILLET",
       "via": ""
     }
   ],
