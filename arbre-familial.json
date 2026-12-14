@@ -6466,7 +6466,7 @@
               "role": "Témoin / Présent",
               "age": "48 ans",
               "occupation": "Charpentier",
-              "residence": "Chenay "
+              "residence": "Chenay (51)"
             }
           ],
           "subjectOccupation": "",
@@ -11926,10 +11926,10 @@
       "via": ""
     },
     {
-      "ts": 1797256871630,
+      "ts": 1797256874160,
       "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
