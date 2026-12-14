@@ -10430,7 +10430,11 @@
       48.8290631,
       2.3434355
     ],
-    "56 route des flandre, montrouge (92)": null
+    "56 route des flandre, montrouge (92)": null,
+    "sapicourt (?)": [
+      49.27243,
+      3.89162
+    ]
   },
   "changeLog": [
     {
@@ -11280,6 +11284,11 @@
     {
       "ts": 1797247735027,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797248836904,
+      "msg": "Lieux géolocalisés",
       "via": ""
     }
   ]
