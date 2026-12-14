@@ -6637,7 +6637,8 @@
               "name": "Marie Cécile Honorine GRIGNON",
               "role": "Mère",
               "relation": "mère",
-              "status": "marié(e)"
+              "status": "marié(e)",
+              "age": "38 ans"
             }
           ],
           "subjectOccupation": "",
@@ -11720,10 +11721,10 @@
       "via": ""
     },
     {
-      "ts": 1797256271495,
+      "ts": 1797256325997,
       "msg": "Détails d’acte de Marie Elisa CAILLET",
       "via": "",
-      "n": 9
+      "n": 10
     }
   ],
   "ageMargin": 1
