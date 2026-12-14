@@ -7280,6 +7280,9 @@
           "det": {
             "c": {
               "age": "29 ans"
+            },
+            "s": {
+              "age": "27 ans"
             }
           }
         }
@@ -12422,6 +12425,11 @@
     {
       "ts": 1797259303798,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797259322337,
+      "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
       "via": ""
     }
   ],
