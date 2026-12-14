@@ -6475,7 +6475,8 @@
               "name": "Joséphine Claire Léonie HERBILLON",
               "role": "Mère",
               "age": "32 ans",
-              "occupation": "Vigneronne"
+              "occupation": "Vigneronne",
+              "residence": "Chenay (51)"
             }
           ],
           "subjectOccupation": "",
@@ -11594,10 +11595,10 @@
       "via": ""
     },
     {
-      "ts": 1797255602569,
+      "ts": 1797255621918,
       "msg": "Détails d’acte de Rose Ernest CAILLET",
       "via": "",
-      "n": 8
+      "n": 11
     }
   ],
   "ageMargin": 1
