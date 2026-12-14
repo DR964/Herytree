@@ -5271,7 +5271,8 @@
           "det": {
             "num": "31",
             "marginal": "mariage",
-            "legit": "légitime"
+            "legit": "légitime",
+            "birthDate": "1er mai 1920"
           }
         }
       ],
@@ -11398,10 +11399,10 @@
       "via": ""
     },
     {
-      "ts": 1797254581700,
+      "ts": 1797254628876,
       "msg": "Détails d’acte de Henri Georges RENAUD",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
