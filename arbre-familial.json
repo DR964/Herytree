@@ -2628,7 +2628,8 @@
               "age": "27 ans",
               "occupation": "Charron",
               "residence": "Chenay (51)",
-              "relation": "père"
+              "relation": "père",
+              "status": "marié(e)"
             },
             {
               "personId": "I500261",
@@ -11479,6 +11480,11 @@
     {
       "ts": 1797255050342,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797255065552,
+      "msg": "Détails d’acte de Robert Clément CAILLET",
       "via": ""
     }
   ],
