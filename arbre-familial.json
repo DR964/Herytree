@@ -6775,7 +6775,7 @@
           "dataUrl": "",
           "det": {
             "s": {
-              "birth": "Bouleuse,"
+              "birth": "Bouleuse, Marne"
             }
           }
         }
@@ -13590,9 +13590,10 @@
       "via": ""
     },
     {
-      "ts": 1797332290378,
+      "ts": 1797332294347,
       "msg": "Détails d’acte de Toussaint \"Jean Marie\" Antoine CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
