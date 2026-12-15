@@ -8292,13 +8292,13 @@
           ],
           "subjectOccupation": "",
           "spouseOccupation": "",
-          "householdAddress": "Gen",
+          "householdAddress": "Gentilly, Maison Blanche, Val-de-Marne, France",
           "note": "",
           "mediaType": "url",
           "dataUrl": "",
           "det": {
             "s": {
-              "residence": "Gen"
+              "residence": "Gentilly, Maison Blanche, Val-de-Marne, France"
             }
           }
         }
@@ -13156,10 +13156,10 @@
       "via": ""
     },
     {
-      "ts": 1797330355026,
+      "ts": 1797330358405,
       "msg": "Détails d’acte de Joséphine Catherine Adeline BAGARY",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
