@@ -7166,7 +7166,10 @@
             {
               "personId": "I6",
               "name": "Rose Ernest CAILLET",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "age": "45 ans",
+              "occupation": "Charpentier",
+              "residence": "Chenay (51)"
             }
           ],
           "subjectOccupation": "",
@@ -11367,11 +11370,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999471781,
-      "msg": "Modification birt.date de Marie Paul Eugène CHARTAGNE",
-      "via": ""
-    },
-    {
       "ts": 1796999512312,
       "msg": "Modification acte de Anastasie Honorine CAILLET",
       "via": ""
@@ -13469,6 +13467,11 @@
     {
       "ts": 1797331222937,
       "msg": "Ajout témoin sur Victor Alexandre CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797331223841,
+      "msg": "Personnes citées complétées",
       "via": ""
     }
   ],
