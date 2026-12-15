@@ -10664,7 +10664,7 @@
       ],
       "unionType": "marriage",
       "marr": {
-        "date": "Avant 1914",
+        "date": "1914",
         "place": ""
       },
       "div": {
@@ -11518,11 +11518,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797000539679,
-      "msg": "Modification birt.place de Jean Baptiste Albert JONOT",
-      "via": ""
-    },
     {
       "ts": 1797000543517,
       "msg": "Ajout d'un proche (father) à Jean Baptiste Albert JONOT",
@@ -13626,6 +13621,11 @@
     {
       "ts": 1797332970989,
       "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797332982609,
+      "msg": "Modification union (frise)",
       "via": ""
     }
   ],
