@@ -8292,10 +8292,15 @@
           ],
           "subjectOccupation": "",
           "spouseOccupation": "",
-          "householdAddress": "",
+          "householdAddress": "Gen",
           "note": "",
           "mediaType": "url",
-          "dataUrl": ""
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "residence": "Gen"
+            }
+          }
         }
       ],
       "events": [],
@@ -13151,9 +13156,10 @@
       "via": ""
     },
     {
-      "ts": 1797330304931,
+      "ts": 1797330355026,
       "msg": "Détails d’acte de Joséphine Catherine Adeline BAGARY",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
