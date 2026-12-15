@@ -11307,11 +11307,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999174966,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1796999199019,
       "msg": "Modification acte de Anastasie Honorine CAILLET",
       "via": ""
@@ -13406,6 +13401,11 @@
     {
       "ts": 1797331021175,
       "msg": "Détails d’acte de Pierre Albert CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797331022587,
+      "msg": "Mise à jour de l’arbre familial",
       "via": ""
     }
   ],
