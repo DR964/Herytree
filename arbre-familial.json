@@ -6762,7 +6762,8 @@
               "role": "Témoin / Présent",
               "age": "22 ans",
               "occupation": "Charpentier",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "relation": "neveu / nièce"
             }
           ],
           "subjectOccupation": "Charpentier",
@@ -11481,12 +11482,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999902231,
-      "msg": "Modification birt.date de Anastasie Honorine CAILLET",
-      "via": "",
-      "n": 4
-    },
-    {
       "ts": 1796999902410,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -13585,6 +13580,11 @@
     {
       "ts": 1797332241657,
       "msg": "Personnes citées complétées",
+      "via": ""
+    },
+    {
+      "ts": 1797332256169,
+      "msg": "Détails d’acte de Toussaint \"Jean Marie\" Antoine CAILLET",
       "via": ""
     }
   ],
