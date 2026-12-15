@@ -6953,7 +6953,8 @@
               "role": "Père",
               "age": "39 ans",
               "occupation": "Charpentier",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "relation": "père"
             },
             {
               "personId": "I13",
@@ -13257,10 +13258,10 @@
       "via": ""
     },
     {
-      "ts": 1797330675154,
+      "ts": 1797330694091,
       "msg": "Détails d’acte de Simone Marie Ernestine CAILLET",
       "via": "",
-      "n": 5
+      "n": 6
     }
   ],
   "ageMargin": 1
