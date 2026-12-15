@@ -11316,12 +11316,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999383988,
-      "msg": "Mise à jour union F19",
-      "via": "",
-      "n": 3
-    },
-    {
       "ts": 1796999384587,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -13418,6 +13412,11 @@
       "msg": "Détails d’acte de Pierre Albert CAILLET",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797331062907,
+      "msg": "Mise à jour de l’arbre familial",
+      "via": ""
     }
   ],
   "ageMargin": 1
