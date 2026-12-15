@@ -6972,7 +6972,7 @@
           "dataUrl": "",
           "det": {
             "s": {
-              "birth": "16/08/1914 "
+              "birth": "16/08/1914 à "
             }
           }
         }
@@ -13257,10 +13257,10 @@
       "via": ""
     },
     {
-      "ts": 1797330669682,
+      "ts": 1797330672691,
       "msg": "Détails d’acte de Simone Marie Ernestine CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
