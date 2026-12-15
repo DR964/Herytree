@@ -5840,6 +5840,11 @@
               "occupation": "Sp",
               "relation": "fille",
               "status": "marié(e)"
+            },
+            {
+              "personId": "I2",
+              "name": "Gastien CAMUS",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "Bûcheron",
@@ -13018,6 +13023,11 @@
       "msg": "Détails d’acte de Henry CAILLET",
       "via": "",
       "n": 3
+    },
+    {
+      "ts": 1797328541485,
+      "msg": "Ajout témoin sur Henry CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1
