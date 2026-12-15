@@ -7166,7 +7166,7 @@
           "dataUrl": "",
           "det": {
             "s": {
-              "birth": "23/08/1920 à "
+              "birth": "23/08/1920 à 16h"
             }
           }
         }
@@ -11356,11 +11356,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999405342,
-      "msg": "Mise à jour union F19",
-      "via": ""
-    },
-    {
       "ts": 1796999453096,
       "msg": "Modification birt.place de Marie Paul Eugène CHARTAGNE",
       "via": ""
@@ -13457,6 +13452,11 @@
     {
       "ts": 1797331120113,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797331125481,
+      "msg": "Détails d’acte de Victor Alexandre CAILLET",
       "via": ""
     }
   ],
