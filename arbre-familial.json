@@ -6754,7 +6754,8 @@
               "role": "Témoin / Présent",
               "age": "27 ans",
               "occupation": "Charpentier",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "relation": "neveu / nièce"
             },
             {
               "personId": "I5",
@@ -13583,9 +13584,10 @@
       "via": ""
     },
     {
-      "ts": 1797332256169,
+      "ts": 1797332259332,
       "msg": "Détails d’acte de Toussaint \"Jean Marie\" Antoine CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
