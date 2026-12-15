@@ -5833,14 +5833,14 @@
           "witnesses": [],
           "subjectOccupation": "Bûcheron",
           "spouseOccupation": "",
-          "householdAddress": "Route De Champ",
+          "householdAddress": "Route De Champ, Corrèze, France",
           "note": "",
           "mediaType": "url",
           "dataUrl": "",
           "det": {
             "s": {
               "relation": "Chef",
-              "residence": "Route De Champ"
+              "residence": "Route De Champ, Corrèze, France"
             }
           }
         }
@@ -12980,6 +12980,11 @@
       "msg": "Détails d’acte de Henry CAILLET",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797328449953,
+      "msg": "Mise à jour de l’arbre familial",
+      "via": ""
     }
   ],
   "ageMargin": 1
