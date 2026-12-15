@@ -6960,7 +6960,7 @@
               "personId": "I13",
               "name": "Léna Victorine GUILLEMART",
               "role": "Mère",
-              "age": "33 ans",
+              "age": "32 ans",
               "occupation": "SP",
               "residence": "Chenay (51)",
               "relation": "mère"
@@ -13267,6 +13267,11 @@
     {
       "ts": 1797330696418,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797330703440,
+      "msg": "Détails d’acte de Simone Marie Ernestine CAILLET",
       "via": ""
     }
   ],
