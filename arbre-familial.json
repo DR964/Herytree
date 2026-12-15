@@ -5833,14 +5833,14 @@
           "witnesses": [],
           "subjectOccupation": "Bûcheron",
           "spouseOccupation": "",
-          "householdAddress": "Route De Champigny, Tinqueux, Marne",
+          "householdAddress": "Route De Champigny, Tinqueux, Marne, France",
           "note": "",
           "mediaType": "url",
           "dataUrl": "",
           "det": {
             "s": {
               "relation": "Chef",
-              "residence": "Route De Champigny, Tinqueux, Marne"
+              "residence": "Route De Champigny, Tinqueux, Marne, France"
             }
           }
         }
@@ -12987,10 +12987,10 @@
       "via": ""
     },
     {
-      "ts": 1797328469482,
+      "ts": 1797328472346,
       "msg": "Détails d’acte de Henry CAILLET",
       "via": "",
-      "n": 6
+      "n": 7
     }
   ],
   "ageMargin": 1
