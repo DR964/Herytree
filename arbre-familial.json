@@ -7168,7 +7168,7 @@
               "name": "Rose Ernest CAILLET",
               "role": "Témoin / Présent",
               "age": "45 ans",
-              "occupation": "entrepreneur de travaux publics",
+              "occupation": "ntrepreneur de travaux publics",
               "residence": "Chenay (51)"
             },
             {
@@ -13478,10 +13478,10 @@
       "via": ""
     },
     {
-      "ts": 1797331253480,
+      "ts": 1797331256008,
       "msg": "Détails d’acte de Victor Alexandre CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
