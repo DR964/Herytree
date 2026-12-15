@@ -7157,7 +7157,7 @@
               "name": "Marthe Elisa DELIGAT",
               "role": "Mère",
               "age": "",
-              "occupation": "SP",
+              "occupation": "",
               "residence": "Chenay (51)",
               "relation": "mère",
               "status": "marié(e)",
@@ -13461,10 +13461,10 @@
       "via": ""
     },
     {
-      "ts": 1797331164599,
+      "ts": 1797331166321,
       "msg": "Détails d’acte de Victor Alexandre CAILLET",
       "via": "",
-      "n": 8
+      "n": 9
     }
   ],
   "ageMargin": 1
