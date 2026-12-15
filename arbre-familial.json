@@ -6977,7 +6977,8 @@
               "externalId": "EXT_1797330789191_1qz",
               "name": "Auguste Rothier",
               "role": "Témoin (hors arbre)",
-              "occupation": "Vigneron"
+              "occupation": "Vigneron",
+              "residence": "Chen"
             }
           ],
           "subjectOccupation": "",
@@ -11251,11 +11252,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796996980958,
-      "msg": "Modification deat.date de Henry CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1796996981694,
       "msg": "Mise à jour",
       "via": ""
@@ -13350,6 +13346,11 @@
     {
       "ts": 1797330801520,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797330810376,
+      "msg": "Détails d’acte de Simone Marie Ernestine CAILLET",
       "via": ""
     }
   ],
