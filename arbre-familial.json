@@ -6502,7 +6502,7 @@
               "personId": "I4",
               "name": "Joséphine Claire Léonie HERBILLON",
               "role": "Conjoint(e)",
-              "age": "58 ans",
+              "age": "",
               "occupation": "SP",
               "residence": "Chenay (51)"
             },
@@ -11553,11 +11553,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000381486,
-      "msg": "Modification acte de Jean Baptiste Albert JONOT",
-      "via": ""
-    },
-    {
       "ts": 1797000381704,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -13660,6 +13655,11 @@
     {
       "ts": 1797332726106,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797332750731,
+      "msg": "Détails d’acte de Alexandre CAILLET",
       "via": ""
     }
   ],
