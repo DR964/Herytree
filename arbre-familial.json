@@ -7224,7 +7224,12 @@
           "householdAddress": "Chenay (51)",
           "note": "",
           "mediaType": "url",
-          "dataUrl": ""
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "birth": "Chenay"
+            }
+          }
         }
       ],
       "events": [],
@@ -11412,11 +11417,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999590742,
-      "msg": "Ajout témoin sur Anastasie Honorine CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1796999596506,
       "msg": "Profession relevée sur acte de Anastasie Honorine CAILLET",
       "via": ""
@@ -13515,6 +13515,11 @@
     {
       "ts": 1797331353719,
       "msg": "Ajout d'un acte sur la fiche de Victor Alexandre CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797331391859,
+      "msg": "Détails d’acte de Victor Alexandre CAILLET",
       "via": ""
     }
   ],
