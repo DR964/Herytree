@@ -6503,7 +6503,7 @@
               "name": "Joséphine Claire Léonie HERBILLON",
               "role": "Conjoint(e)",
               "age": "",
-              "occupation": "SP",
+              "occupation": "",
               "residence": "Chenay (51)"
             },
             {
@@ -13658,9 +13658,10 @@
       "via": ""
     },
     {
-      "ts": 1797332750731,
+      "ts": 1797332753377,
       "msg": "Détails d’acte de Alexandre CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
