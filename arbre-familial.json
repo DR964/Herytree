@@ -5834,7 +5834,9 @@
             {
               "personId": "I1",
               "name": "Thérèse CAILLET",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "age": "36 ans",
+              "residence": "Route De Champigny, Tinqueux, Marne, France"
             }
           ],
           "subjectOccupation": "Bûcheron",
@@ -13001,6 +13003,11 @@
     {
       "ts": 1797328507121,
       "msg": "Ajout témoin sur Henry CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797328508030,
+      "msg": "Personnes citées complétées",
       "via": ""
     }
   ],
