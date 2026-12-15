@@ -7041,7 +7041,7 @@
               "personId": "I500261",
               "name": "Marthe Elisa DELIGAT",
               "role": "Mère",
-              "age": "31 ans",
+              "age": "",
               "occupation": "SP",
               "residence": "Chenay (51)",
               "relation": "mère"
@@ -11290,11 +11290,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796998863577,
-      "msg": "Mise à jour",
-      "via": ""
-    },
-    {
       "ts": 1796998866662,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -13389,6 +13384,11 @@
     {
       "ts": 1797330900214,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797330906146,
+      "msg": "Détails d’acte de Pierre Albert CAILLET",
       "via": ""
     }
   ],
