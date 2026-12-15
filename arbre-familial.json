@@ -11511,18 +11511,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000462371,
-      "msg": "Modification acte de Jean Baptiste Albert JONOT",
-      "via": "",
-      "n": 2
-    },
-    {
-      "ts": 1797000472615,
-      "msg": "Modification birt.place de Jean Baptiste Albert JONOT",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797000473341,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -13620,6 +13608,16 @@
     {
       "ts": 1797332883916,
       "msg": "Modification deat.place de Aurora da Conceicão PEREIRA ANTUNES",
+      "via": ""
+    },
+    {
+      "ts": 1797332884570,
+      "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797332885262,
+      "msg": "Mise à jour",
       "via": ""
     }
   ],
