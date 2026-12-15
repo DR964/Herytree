@@ -8282,7 +8282,8 @@
               "age": "29 ans",
               "occupation": "Voiturier",
               "residence": "Gentilly, Maison Blanche, Val-de-Marne, France",
-              "relation": "père"
+              "relation": "père",
+              "status": "marié(e)"
             },
             {
               "personId": "I42",
@@ -13182,9 +13183,10 @@
       "via": ""
     },
     {
-      "ts": 1797330542777,
+      "ts": 1797330545277,
       "msg": "Détails d’acte de Joséphine Catherine Adeline BAGARY",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
