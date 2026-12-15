@@ -6517,7 +6517,10 @@
             {
               "personId": "I8",
               "name": "Toussaint \"Jean Marie\" Antoine CAILLET",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "age": "68 ans",
+              "occupation": "Charpentier",
+              "residence": "Chenay (51)"
             }
           ],
           "subjectOccupation": "Charron",
@@ -11547,11 +11550,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000342742,
-      "msg": "Ajout d'un acte sur la fiche de Jean Baptiste Albert JONOT",
-      "via": ""
-    },
-    {
       "ts": 1797000347344,
       "msg": "Modification acte de Jean Baptiste Albert JONOT",
       "via": ""
@@ -13652,6 +13650,11 @@
     {
       "ts": 1797332655961,
       "msg": "Ajout témoin sur Alexandre CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797332656878,
+      "msg": "Personnes citées complétées",
       "via": ""
     }
   ],
