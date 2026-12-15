@@ -6498,7 +6498,8 @@
             {
               "personId": "I19",
               "name": "Marie Clémentine DUPONT",
-              "role": "Mère du défunt"
+              "role": "Mère du défunt",
+              "deceased": true
             },
             {
               "personId": "I4",
@@ -11556,11 +11557,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000400894,
-      "msg": "Modification acte de Jean Baptiste Albert JONOT",
-      "via": ""
-    },
-    {
       "ts": 1797000401549,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -13664,6 +13660,11 @@
     {
       "ts": 1797332774021,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797332781769,
+      "msg": "Détails d’acte de Alexandre CAILLET",
       "via": ""
     }
   ],
