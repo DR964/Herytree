@@ -8292,7 +8292,8 @@
               "role": "Mère",
               "age": "31 ans",
               "relation": "mère",
-              "status": "marié(e)"
+              "status": "marié(e)",
+              "sign": "sait signer"
             }
           ],
           "subjectOccupation": "",
@@ -13184,10 +13185,10 @@
       "via": ""
     },
     {
-      "ts": 1797330546643,
+      "ts": 1797330548531,
       "msg": "Détails d’acte de Joséphine Catherine Adeline BAGARY",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
