@@ -7130,7 +7130,42 @@
       "occu": "",
       "note": "Mort à 6 mois\nActe de naissance : Chenay, registre 2 E 163/14, acte n° 1 du 24 août 1920. Né le 23/08/1920 à 16h, fils d'Henri Caillet, 39 ans, charron, et d'Elisa Marthe Deligat, 37 ans. Acte de décès : Chenay, registre 2 E 163/14, acte n° 2 du 26 janvier 1921. Décédé le 26/01/1921 à 8h.",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797331095580_7q2k",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "23/08/1920",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "I500257",
+              "name": "Henry CAILLET",
+              "role": "Père",
+              "age": "39 ans",
+              "occupation": "Charron",
+              "residence": "Chenay (51)"
+            },
+            {
+              "personId": "I500261",
+              "name": "Marthe Elisa DELIGAT",
+              "role": "Mère",
+              "age": "37 ans",
+              "occupation": "SP",
+              "residence": "Chenay (51)"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "Chenay (51)",
+          "note": "",
+          "mediaType": "url",
+          "dataUrl": ""
+        }
+      ],
       "events": [],
       "famc": "F500112",
       "fams": []
@@ -11316,11 +11351,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999384587,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1796999395586,
       "msg": "Mise à jour union F19",
       "via": ""
@@ -13416,6 +13446,11 @@
     {
       "ts": 1797331062907,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797331095628,
+      "msg": "Ajout d'un acte sur la fiche de Victor Alexandre CAILLET",
       "via": ""
     }
   ],
