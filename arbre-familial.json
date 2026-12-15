@@ -7017,7 +7017,42 @@
       "occu": "",
       "note": "Acte de naissance : Chenay, registre 2 E 163/14, acte n° 1 du 3 juillet 1914. Né le 03/07/1914 à 13h, fils d'Henri Caillet, 33 ans, charron, et de Marthe Elisa Deligat. Mentions marginales : marié à Saint-Thierry le 08/01/1938 avec Paulette Victoria Aline (nom illisible) ; mariage dissous par jugement du tribunal civil de Reims du 08/01/1947, transcrit le 14/05/1947.",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797330848221_rk9u",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "03/07/1914",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "I500257",
+              "name": "Henry CAILLET",
+              "role": "Père",
+              "age": "33 ans",
+              "occupation": "Charron",
+              "residence": "Chenay (51)"
+            },
+            {
+              "personId": "I500261",
+              "name": "Marthe Elisa DELIGAT",
+              "role": "Mère",
+              "age": "31 ans",
+              "occupation": "SP",
+              "residence": "Chenay (51)"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "Chenay (51)",
+          "note": "",
+          "mediaType": "url",
+          "dataUrl": ""
+        }
+      ],
       "events": [],
       "famc": "F500112",
       "fams": [
@@ -11253,11 +11288,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796997334354,
-      "msg": "Ajout d'un acte sur la fiche de Alexandre CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1796997380539,
       "msg": "Modification acte de Alexandre CAILLET",
       "via": "",
@@ -13353,6 +13383,11 @@
     {
       "ts": 1797330823134,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797330848275,
+      "msg": "Ajout d'un acte sur la fiche de Pierre Albert CAILLET",
       "via": ""
     }
   ],
