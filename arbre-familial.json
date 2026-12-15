@@ -7170,6 +7170,11 @@
               "age": "45 ans",
               "occupation": "Charpentier",
               "residence": "Chenay (51)"
+            },
+            {
+              "personId": "I5",
+              "name": "Aimé Louis Léon CAILLET",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "",
@@ -11370,11 +11375,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999512312,
-      "msg": "Modification acte de Anastasie Honorine CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1796999542023,
       "msg": "Ajout d'un proche (father) à Marie Paul Eugène CHARTAGNE",
       "via": ""
@@ -13472,6 +13472,11 @@
     {
       "ts": 1797331223841,
       "msg": "Personnes citées complétées",
+      "via": ""
+    },
+    {
+      "ts": 1797331228657,
+      "msg": "Ajout témoin sur Victor Alexandre CAILLET",
       "via": ""
     }
   ],
