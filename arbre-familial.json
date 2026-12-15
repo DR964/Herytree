@@ -7035,7 +7035,8 @@
               "age": "33 ans",
               "occupation": "Charron",
               "residence": "Chenay (51)",
-              "relation": "père"
+              "relation": "père",
+              "status": "marié(e)"
             },
             {
               "personId": "I500261",
@@ -13388,10 +13389,10 @@
       "via": ""
     },
     {
-      "ts": 1797330909317,
+      "ts": 1797330911951,
       "msg": "Détails d’acte de Pierre Albert CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
