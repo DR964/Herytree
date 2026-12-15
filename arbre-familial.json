@@ -5833,13 +5833,14 @@
           "witnesses": [],
           "subjectOccupation": "Bûcheron",
           "spouseOccupation": "",
-          "householdAddress": "Chenay (51)",
+          "householdAddress": "Chenay, Marne, France",
           "note": "",
           "mediaType": "url",
           "dataUrl": "",
           "det": {
             "s": {
-              "relation": "Chef"
+              "relation": "Chef",
+              "residence": "Chenay, Marne, France"
             }
           }
         }
@@ -12972,6 +12973,11 @@
     {
       "ts": 1797328123789,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797328438542,
+      "msg": "Détails d’acte de Henry CAILLET",
       "via": ""
     }
   ],
