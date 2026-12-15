@@ -13190,6 +13190,16 @@
       "msg": "Détails d’acte de Joséphine Catherine Adeline BAGARY",
       "via": "",
       "n": 5
+    },
+    {
+      "ts": 1797330568742,
+      "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797330569603,
+      "msg": "Mise à jour",
+      "via": ""
     }
   ],
   "ageMargin": 1
