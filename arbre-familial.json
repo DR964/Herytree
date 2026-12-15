@@ -5847,7 +5847,7 @@
               "role": "Témoin / Présent",
               "age": "36 ans",
               "residence": "Route De Champigny, Tinqueux, Marne, France",
-              "relation": "gendre / bru"
+              "relation": "gendre"
             }
           ],
           "subjectOccupation": "Bûcheron",
@@ -13038,9 +13038,10 @@
       "via": ""
     },
     {
-      "ts": 1797328549370,
+      "ts": 1797328552115,
       "msg": "Détails d’acte de Henry CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
