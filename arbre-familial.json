@@ -6713,7 +6713,7 @@
       },
       "deat": {
         "status": true,
-        "date": "3/05/1902 à 19h",
+        "date": "30/05/1902 à 1h",
         "place": "Chenay (51)",
         "cause": ""
       },
@@ -13596,9 +13596,10 @@
       "via": ""
     },
     {
-      "ts": 1797332425524,
+      "ts": 1797332426456,
       "msg": "Modification deat.date de Toussaint \"Jean Marie\" Antoine CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
