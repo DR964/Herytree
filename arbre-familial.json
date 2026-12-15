@@ -7136,7 +7136,7 @@
           "title": "",
           "category": "Acte de naissance",
           "customCategory": "",
-          "date": "23/08/1920",
+          "date": "24/08/1920",
           "place": "Chenay (51)",
           "url": "",
           "spouseId": "",
@@ -11362,12 +11362,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999465373,
-      "msg": "Modification birt.date de Marie Paul Eugène CHARTAGNE",
-      "via": "",
-      "n": 3
-    },
-    {
       "ts": 1796999465680,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -13464,6 +13458,11 @@
     {
       "ts": 1797331180245,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797331197975,
+      "msg": "Modification acte de Victor Alexandre CAILLET",
       "via": ""
     }
   ],
