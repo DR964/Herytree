@@ -11288,12 +11288,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796997455797,
-      "msg": "Ajout témoin sur Alexandre CAILLET",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1796997540445,
       "msg": "Modification acte de Alexandre CAILLET",
       "via": "",
@@ -13387,6 +13381,11 @@
     {
       "ts": 1797330864117,
       "msg": "Modification acte de Pierre Albert CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797330864391,
+      "msg": "Mise à jour de l’arbre familial",
       "via": ""
     }
   ],
