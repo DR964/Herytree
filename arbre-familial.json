@@ -6491,7 +6491,9 @@
             {
               "personId": "I7",
               "name": "Jean Pierre Marie Antoine CAILLET",
-              "role": "Père du défunt"
+              "role": "Père du défunt",
+              "deceased": true,
+              "relation": "père"
             },
             {
               "personId": "I19",
@@ -13659,10 +13661,10 @@
       "via": ""
     },
     {
-      "ts": 1797332754836,
+      "ts": 1797332773343,
       "msg": "Détails d’acte de Alexandre CAILLET",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
