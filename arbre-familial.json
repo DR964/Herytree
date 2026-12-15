@@ -6499,7 +6499,8 @@
               "personId": "I19",
               "name": "Marie Clémentine DUPONT",
               "role": "Mère du défunt",
-              "deceased": true
+              "deceased": true,
+              "relation": "mère"
             },
             {
               "personId": "I4",
@@ -13663,9 +13664,10 @@
       "via": ""
     },
     {
-      "ts": 1797332781769,
+      "ts": 1797332787181,
       "msg": "Détails d’acte de Alexandre CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
