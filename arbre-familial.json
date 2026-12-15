@@ -5836,7 +5836,12 @@
           "householdAddress": "Chenay (51)",
           "note": "",
           "mediaType": "url",
-          "dataUrl": ""
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "relation": "Chef"
+            }
+          }
         }
       ],
       "events": [],
@@ -12957,6 +12962,11 @@
     {
       "ts": 1797328097830,
       "msg": "Modification acte de Henry CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797328121637,
+      "msg": "Détails d’acte de Henry CAILLET",
       "via": ""
     }
   ],
