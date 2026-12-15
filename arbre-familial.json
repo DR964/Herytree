@@ -7044,7 +7044,8 @@
               "age": "",
               "occupation": "SP",
               "residence": "Chenay (51)",
-              "relation": "mère"
+              "relation": "mère",
+              "status": "marié(e)"
             }
           ],
           "subjectOccupation": "",
@@ -13387,9 +13388,10 @@
       "via": ""
     },
     {
-      "ts": 1797330906146,
+      "ts": 1797330909317,
       "msg": "Détails d’acte de Pierre Albert CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
