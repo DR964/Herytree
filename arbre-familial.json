@@ -7051,14 +7051,6 @@
               "sign": "sait signer"
             },
             {
-              "personId": "I20",
-              "name": "Ernest Théophile CAILLET",
-              "role": "Témoin / Présent",
-              "age": "50 ans",
-              "occupation": "Charpentier",
-              "residence": "Chenay (51)"
-            },
-            {
               "personId": "I5",
               "name": "Aimé Louis Léon CAILLET",
               "role": "Témoin / Présent",
@@ -11315,11 +11307,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999174276,
-      "msg": "Modification acte de Anastasie Honorine CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1796999174966,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -13414,6 +13401,11 @@
     {
       "ts": 1797331015634,
       "msg": "Personnes citées complétées",
+      "via": ""
+    },
+    {
+      "ts": 1797331021175,
+      "msg": "Détails d’acte de Pierre Albert CAILLET",
       "via": ""
     }
   ],
