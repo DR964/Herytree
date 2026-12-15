@@ -6964,6 +6964,12 @@
               "occupation": "SP",
               "residence": "Chenay (51)",
               "relation": "mère"
+            },
+            {
+              "personId": "",
+              "externalId": "EXT_1797330758289_e8q",
+              "name": "Evrard Jules",
+              "role": "Témoin (hors arbre)"
             }
           ],
           "subjectOccupation": "",
@@ -10963,6 +10969,10 @@
     {
       "id": "EXT_1797260151052_bm0",
       "name": "Léon François Herbillon"
+    },
+    {
+      "id": "EXT_1797330758289_e8q",
+      "name": "Evrard Jules"
     }
   ],
   "geoCache": {
@@ -13297,6 +13307,11 @@
     {
       "ts": 1797330733724,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797330758289,
+      "msg": "Ajout témoin sur Simone Marie Ernestine CAILLET",
       "via": ""
     }
   ],
