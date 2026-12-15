@@ -7023,7 +7023,7 @@
           "title": "",
           "category": "Acte de naissance",
           "customCategory": "",
-          "date": "03/07/1914 à ",
+          "date": "03/07/1914 à 13h",
           "place": "Chenay (51)",
           "url": "",
           "spouseId": "",
@@ -11288,12 +11288,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796997540445,
-      "msg": "Modification acte de Alexandre CAILLET",
-      "via": "",
-      "n": 4
-    },
-    {
       "ts": 1796998718672,
       "msg": "Modification acte de Alexandre CAILLET",
       "via": ""
@@ -13386,6 +13380,11 @@
     {
       "ts": 1797330864391,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797330869274,
+      "msg": "Modification acte de Pierre Albert CAILLET",
       "via": ""
     }
   ],
