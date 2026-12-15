@@ -5877,7 +5877,7 @@
       "surname": "Herblin",
       "sex": "F",
       "birt": {
-        "date": "1892",
+        "date": "~ 1892",
         "place": "Sapicourt (?)"
       },
       "deat": {
@@ -13625,9 +13625,10 @@
       "n": 2
     },
     {
-      "ts": 1797333000550,
+      "ts": 1797333006915,
       "msg": "Modification birt.date de Suzanne Emilie HERBLIN",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
