@@ -7023,7 +7023,7 @@
           "title": "",
           "category": "Acte de naissance",
           "customCategory": "",
-          "date": "03/07/1914 à 13h",
+          "date": "03/07/1914 à 17h",
           "place": "Chenay (51)",
           "url": "",
           "spouseId": "",
@@ -11299,11 +11299,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999121013,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1796999126384,
       "msg": "Modification acte de Anastasie Honorine CAILLET",
       "via": ""
@@ -13398,6 +13393,11 @@
     {
       "ts": 1797330946913,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797330959280,
+      "msg": "Modification acte de Pierre Albert CAILLET",
       "via": ""
     }
   ],
