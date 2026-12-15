@@ -6942,7 +6942,7 @@
           "title": "",
           "category": "Acte de naissance",
           "customCategory": "",
-          "date": "18/08/1914",
+          "date": "18/08/1914 à 12h",
           "place": "Chenay (51)",
           "url": "",
           "spouseId": "",
@@ -13287,6 +13287,11 @@
     {
       "ts": 1797330724297,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797330733443,
+      "msg": "Modification acte de Simone Marie Ernestine CAILLET",
       "via": ""
     }
   ],
