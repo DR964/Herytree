@@ -6976,7 +6976,8 @@
               "personId": "",
               "externalId": "EXT_1797330789191_1qz",
               "name": "Auguste Rothier",
-              "role": "Témoin (hors arbre)"
+              "role": "Témoin (hors arbre)",
+              "occupation": "Vigne"
             }
           ],
           "subjectOccupation": "",
@@ -13338,6 +13339,11 @@
     {
       "ts": 1797330789191,
       "msg": "Ajout témoin sur Simone Marie Ernestine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797330795575,
+      "msg": "Détails d’acte de Simone Marie Ernestine CAILLET",
       "via": ""
     }
   ],
