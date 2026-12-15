@@ -7159,7 +7159,8 @@
               "age": "37 ans",
               "occupation": "SP",
               "residence": "Chenay (51)",
-              "relation": "mère"
+              "relation": "mère",
+              "status": "marié(e)"
             }
           ],
           "subjectOccupation": "",
@@ -13459,10 +13460,10 @@
       "via": ""
     },
     {
-      "ts": 1797331151644,
+      "ts": 1797331153688,
       "msg": "Détails d’acte de Victor Alexandre CAILLET",
       "via": "",
-      "n": 5
+      "n": 6
     }
   ],
   "ageMargin": 1
