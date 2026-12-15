@@ -6741,7 +6741,8 @@
             {
               "personId": "I19",
               "name": "Marie Clémentine DUPONT",
-              "role": "Mère du défunt"
+              "role": "Mère du défunt",
+              "deceased": true
             },
             {
               "personId": "I9",
@@ -13593,10 +13594,10 @@
       "via": ""
     },
     {
-      "ts": 1797332379960,
+      "ts": 1797332399640,
       "msg": "Détails d’acte de Toussaint \"Jean Marie\" Antoine CAILLET",
       "via": "",
-      "n": 8
+      "n": 9
     }
   ],
   "ageMargin": 1
