@@ -11421,11 +11421,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999641364,
-      "msg": "Ajout d'un proche (mother) à Marie Paul Eugène CHARTAGNE",
-      "via": ""
-    },
-    {
       "ts": 1796999649767,
       "msg": "Modification given de Marie Victor",
       "via": ""
@@ -13527,6 +13522,11 @@
       "msg": "Détails d’acte de Victor Alexandre CAILLET",
       "via": "",
       "n": 5
+    },
+    {
+      "ts": 1797331934204,
+      "msg": "Détails d’acte de Victor Alexandre CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1
