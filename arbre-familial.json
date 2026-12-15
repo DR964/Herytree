@@ -7047,7 +7047,8 @@
               "occupation": "SP",
               "residence": "Chenay (51)",
               "relation": "mère",
-              "status": "marié(e)"
+              "status": "marié(e)",
+              "sign": "sait signer"
             }
           ],
           "subjectOccupation": "",
@@ -11293,11 +11294,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796998866662,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1796999111054,
       "msg": "Ajout d'un acte sur la fiche de Anastasie Honorine CAILLET",
       "via": ""
@@ -13390,10 +13386,15 @@
       "via": ""
     },
     {
-      "ts": 1797330913896,
+      "ts": 1797330915638,
       "msg": "Détails d’acte de Pierre Albert CAILLET",
       "via": "",
-      "n": 4
+      "n": 5
+    },
+    {
+      "ts": 1797330915877,
+      "msg": "Mise à jour de l’arbre familial",
+      "via": ""
     }
   ],
   "ageMargin": 1
