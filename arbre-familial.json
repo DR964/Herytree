@@ -5877,7 +5877,7 @@
       "surname": "Herblin",
       "sex": "F",
       "birt": {
-        "date": "vers 1892",
+        "date": "1892",
         "place": "Sapicourt (?)"
       },
       "deat": {
@@ -11519,11 +11519,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000543517,
-      "msg": "Ajout d'un proche (father) à Jean Baptiste Albert JONOT",
-      "via": ""
-    },
-    {
       "ts": 1797000552346,
       "msg": "Modification given de Jos JONOT",
       "via": ""
@@ -13628,6 +13623,11 @@
       "msg": "Modification union (frise)",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797333000550,
+      "msg": "Modification birt.date de Suzanne Emilie HERBLIN",
+      "via": ""
     }
   ],
   "ageMargin": 1,
