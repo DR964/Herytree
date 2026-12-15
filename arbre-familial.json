@@ -11507,14 +11507,17 @@
     "st thieryy": [
       48.9915798,
       3.2667407
+    ],
+    "viana do castelo, minho, portugal": [
+      41.6935131,
+      -8.828277
+    ],
+    "penacova, portugal": [
+      40.2702086,
+      -8.2810743
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797000473341,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
     {
       "ts": 1797000505450,
       "msg": "Modification birt.place de Jean Baptiste Albert JONOT",
@@ -13618,6 +13621,11 @@
     {
       "ts": 1797332885262,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797332888702,
+      "msg": "Lieux géolocalisés",
       "via": ""
     }
   ],
