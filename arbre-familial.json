@@ -7166,7 +7166,7 @@
           "dataUrl": "",
           "det": {
             "s": {
-              "birth": "23/]"
+              "birth": "23/08/1920 à "
             }
           }
         }
@@ -13454,9 +13454,10 @@
       "via": ""
     },
     {
-      "ts": 1797331113396,
+      "ts": 1797331119734,
       "msg": "Détails d’acte de Victor Alexandre CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
