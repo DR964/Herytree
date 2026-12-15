@@ -7054,7 +7054,7 @@
               "personId": "I5",
               "name": "Aimé Louis Léon CAILLET",
               "role": "Témoin / Présent",
-              "age": "34 ans",
+              "age": "",
               "occupation": "Charpentier",
               "residence": "Chenay (51)"
             }
@@ -11307,11 +11307,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999199019,
-      "msg": "Modification acte de Anastasie Honorine CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1796999199748,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -13406,6 +13401,11 @@
     {
       "ts": 1797331022587,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797331028377,
+      "msg": "Détails d’acte de Pierre Albert CAILLET",
       "via": ""
     }
   ],
