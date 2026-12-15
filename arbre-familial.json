@@ -5838,7 +5838,8 @@
               "age": "36 ans",
               "residence": "Route De Champigny, Tinqueux, Marne, France",
               "occupation": "Sp",
-              "relation": "fille"
+              "relation": "fille",
+              "status": "marié(e)"
             }
           ],
           "subjectOccupation": "Bûcheron",
@@ -13013,10 +13014,10 @@
       "via": ""
     },
     {
-      "ts": 1797328520760,
+      "ts": 1797328524941,
       "msg": "Détails d’acte de Henry CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
