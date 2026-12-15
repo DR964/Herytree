@@ -7168,7 +7168,7 @@
               "name": "Rose Ernest CAILLET",
               "role": "Témoin / Présent",
               "age": "45 ans",
-              "occupation": "Charpentier",
+              "occupation": "Entre",
               "residence": "Chenay (51)"
             },
             {
@@ -11378,11 +11378,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999566667,
-      "msg": "Modification given de Jean Pierre CHARTAGNE",
-      "via": ""
-    },
-    {
       "ts": 1796999566962,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -13480,6 +13475,11 @@
     {
       "ts": 1797331229569,
       "msg": "Personnes citées complétées",
+      "via": ""
+    },
+    {
+      "ts": 1797331252506,
+      "msg": "Détails d’acte de Victor Alexandre CAILLET",
       "via": ""
     }
   ],
