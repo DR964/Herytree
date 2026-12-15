@@ -11459,15 +11459,57 @@
     "tinqueux": [
       49.249951,
       3.989012
+    ],
+    "courcelles-sapicourt": [
+      49.2625,
+      3.8455877
+    ],
+    "braine": [
+      49.341609,
+      3.539822
+    ],
+    "sapicourt (?)": [
+      49.2661419,
+      3.8390606
+    ],
+    "paris": [
+      48.859,
+      2.347
+    ],
+    "vitry-sur-seine": [
+      48.789458,
+      2.395685
+    ],
+    "paris (15e)": [
+      48.8411228,
+      2.2927657
+    ],
+    "bouleuse (marne)": [
+      49.2256975,
+      3.8406553
+    ],
+    "prouilly": [
+      49.29655,
+      3.848244
+    ],
+    "gentilly": [
+      48.812317,
+      2.342606
+    ],
+    "paris 14e": [
+      48.8328514,
+      2.3267231
+    ],
+    "saint-brice-courcelle": [
+      49.2619631,
+      3.9866881
+    ],
+    "st thieryy": [
+      48.9915798,
+      3.2667407
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797000413674,
-      "msg": "Modification acte de Jean Baptiste Albert JONOT",
-      "via": "",
-      "n": 2
-    },
     {
       "ts": 1797000414186,
       "msg": "Mise à jour de l’arbre familial",
@@ -13574,6 +13616,11 @@
       "msg": "Mise à jour de l’arbre familial",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797332872689,
+      "msg": "Lieux géolocalisés",
+      "via": ""
     }
   ],
   "ageMargin": 1,
