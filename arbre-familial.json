@@ -6978,7 +6978,7 @@
               "name": "Auguste Rothier",
               "role": "Témoin (hors arbre)",
               "occupation": "Vigneron",
-              "residence": "Chen"
+              "residence": "Chenay"
             }
           ],
           "subjectOccupation": "",
@@ -13349,9 +13349,10 @@
       "via": ""
     },
     {
-      "ts": 1797330810376,
+      "ts": 1797330813890,
       "msg": "Détails d’acte de Simone Marie Ernestine CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
