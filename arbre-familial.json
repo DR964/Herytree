@@ -7056,7 +7056,8 @@
               "role": "Témoin / Présent",
               "age": "",
               "occupation": "Charpentier",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "sign": "sait signer"
             }
           ],
           "subjectOccupation": "",
@@ -13404,9 +13405,10 @@
       "via": ""
     },
     {
-      "ts": 1797331028377,
+      "ts": 1797331032614,
       "msg": "Détails d’acte de Pierre Albert CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
