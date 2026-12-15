@@ -7227,7 +7227,7 @@
           "dataUrl": "",
           "det": {
             "s": {
-              "birth": "23/08/1920 Chenay"
+              "birth": "23/08/1920 à Chenay"
             }
           }
         }
@@ -11417,11 +11417,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999596506,
-      "msg": "Profession relevée sur acte de Anastasie Honorine CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1796999597857,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -13518,10 +13513,15 @@
       "via": ""
     },
     {
-      "ts": 1797331422411,
+      "ts": 1797331423687,
       "msg": "Détails d’acte de Victor Alexandre CAILLET",
       "via": "",
-      "n": 6
+      "n": 7
+    },
+    {
+      "ts": 1797331424413,
+      "msg": "Mise à jour de l’arbre familial",
+      "via": ""
     }
   ],
   "ageMargin": 1
