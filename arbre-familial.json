@@ -7056,7 +7056,12 @@
           "householdAddress": "Chenay (51)",
           "note": "",
           "mediaType": "url",
-          "dataUrl": ""
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "birth": "03/07/1914 à 13h"
+            }
+          }
         }
       ],
       "events": [],
@@ -11294,11 +11299,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999111054,
-      "msg": "Ajout d'un acte sur la fiche de Anastasie Honorine CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1796999119581,
       "msg": "Modification acte de Anastasie Honorine CAILLET",
       "via": "",
@@ -13394,6 +13394,11 @@
     {
       "ts": 1797330915877,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797330945066,
+      "msg": "Détails d’acte de Pierre Albert CAILLET",
       "via": ""
     }
   ],
