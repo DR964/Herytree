@@ -6747,6 +6747,11 @@
               "role": "Conjoint(e)",
               "age": "67 ans",
               "residence": "Chenay (51)"
+            },
+            {
+              "personId": "I6",
+              "name": "Rose Ernest CAILLET",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "Charpentier",
@@ -11465,12 +11470,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999848879,
-      "msg": "Modification union (frise)",
-      "via": "",
-      "n": 3
-    },
-    {
       "ts": 1796999857732,
       "msg": "Suppression événement frise",
       "via": ""
@@ -13570,6 +13569,11 @@
     {
       "ts": 1797332172785,
       "msg": "Ajout d'un acte sur la fiche de Toussaint \"Jean Marie\" Antoine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797332211580,
+      "msg": "Ajout témoin sur Toussaint \"Jean Marie\" Antoine CAILLET",
       "via": ""
     }
   ],
