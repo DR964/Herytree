@@ -7217,7 +7217,8 @@
               "role": "Mère du défunt",
               "age": "",
               "occupation": "SP",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "relation": "mère"
             }
           ],
           "subjectOccupation": "",
@@ -13520,10 +13521,10 @@
       "via": ""
     },
     {
-      "ts": 1797331449733,
+      "ts": 1797331452253,
       "msg": "Détails d’acte de Victor Alexandre CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
