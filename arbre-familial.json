@@ -8280,7 +8280,8 @@
               "name": "Louis Jean Baptiste BAGARY",
               "role": "Père",
               "age": "29 ans",
-              "occupation": "Voiturier"
+              "occupation": "Voiturier",
+              "residence": "Gentill"
             },
             {
               "personId": "I42",
@@ -13126,6 +13127,11 @@
     {
       "ts": 1797330254573,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797330261621,
+      "msg": "Détails d’acte de Joséphine Catherine Adeline BAGARY",
       "via": ""
     }
   ],
