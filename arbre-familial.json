@@ -6534,7 +6534,7 @@
           "det": {
             "s": {
               "age": "61 ans",
-              "birth": "13/02/1839Chenay"
+              "birth": "13/02/1839 à Chenay"
             }
           }
         }
@@ -11553,11 +11553,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000360881,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797000381486,
       "msg": "Modification acte de Jean Baptiste Albert JONOT",
       "via": ""
@@ -13657,10 +13652,15 @@
       "via": ""
     },
     {
-      "ts": 1797332723697,
+      "ts": 1797332725686,
       "msg": "Détails d’acte de Alexandre CAILLET",
       "via": "",
-      "n": 4
+      "n": 5
+    },
+    {
+      "ts": 1797332726106,
+      "msg": "Mise à jour de l’arbre familial",
+      "via": ""
     }
   ],
   "ageMargin": 1
