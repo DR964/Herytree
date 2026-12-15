@@ -6971,6 +6971,12 @@
               "name": "Evrard Jules",
               "role": "Témoin (hors arbre)",
               "occupation": "Garde Champêtre"
+            },
+            {
+              "personId": "",
+              "externalId": "EXT_1797330789191_1qz",
+              "name": "Auguste Rothier",
+              "role": "Témoin (hors arbre)"
             }
           ],
           "subjectOccupation": "",
@@ -10974,6 +10980,10 @@
     {
       "id": "EXT_1797330758289_e8q",
       "name": "Evrard Jules"
+    },
+    {
+      "id": "EXT_1797330789191_1qz",
+      "name": "Auguste Rothier"
     }
   ],
   "geoCache": {
@@ -13323,6 +13333,11 @@
     {
       "ts": 1797330769904,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797330789191,
+      "msg": "Ajout témoin sur Simone Marie Ernestine CAILLET",
       "via": ""
     }
   ],
