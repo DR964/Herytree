@@ -8283,7 +8283,8 @@
               "occupation": "Voiturier",
               "residence": "Gentilly, Maison Blanche, Val-de-Marne, France",
               "relation": "père",
-              "status": "marié(e)"
+              "status": "marié(e)",
+              "sign": "sait signer"
             },
             {
               "personId": "I42",
@@ -13183,10 +13184,10 @@
       "via": ""
     },
     {
-      "ts": 1797330545277,
+      "ts": 1797330546643,
       "msg": "Détails d’acte de Joséphine Catherine Adeline BAGARY",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
