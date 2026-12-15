@@ -6977,7 +6977,7 @@
               "externalId": "EXT_1797330789191_1qz",
               "name": "Auguste Rothier",
               "role": "Témoin (hors arbre)",
-              "occupation": "Vigneron à Trigny"
+              "occupation": "Vigneron"
             }
           ],
           "subjectOccupation": "",
@@ -13342,10 +13342,10 @@
       "via": ""
     },
     {
-      "ts": 1797330797145,
+      "ts": 1797330801094,
       "msg": "Détails d’acte de Simone Marie Ernestine CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
