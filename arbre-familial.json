@@ -5830,7 +5830,13 @@
           "place": "Tinqueux, Marne, France",
           "url": "",
           "spouseId": "",
-          "witnesses": [],
+          "witnesses": [
+            {
+              "personId": "I1",
+              "name": "Thérèse CAILLET",
+              "role": "Témoin / Présent"
+            }
+          ],
           "subjectOccupation": "Bûcheron",
           "spouseOccupation": "",
           "householdAddress": "Route De Champigny, Tinqueux, Marne, France",
@@ -12991,6 +12997,11 @@
       "msg": "Détails d’acte de Henry CAILLET",
       "via": "",
       "n": 7
+    },
+    {
+      "ts": 1797328507121,
+      "msg": "Ajout témoin sur Henry CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1
