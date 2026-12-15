@@ -8264,7 +8264,38 @@
       "occu": "",
       "note": "Acte de naissance : Gentilly, acte n° 64 du 19 mars 1837. Née le 19/03/1837, fille de Louis Jean Baptiste Bagary, 29 ans, et de Marie Joséphine Collot, 31 ans.",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797330103643_y51p",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "19/03/1837",
+          "place": "Gentilly",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "I41",
+              "name": "Louis Jean Baptiste BAGARY",
+              "role": "Père",
+              "age": "29 ans"
+            },
+            {
+              "personId": "I42",
+              "name": "Marie Joséphine COLLOT OU CULLOT",
+              "role": "Mère",
+              "age": "31 ans"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "",
+          "mediaType": "url",
+          "dataUrl": ""
+        }
+      ],
       "events": [],
       "famc": "F22",
       "fams": []
@@ -13052,6 +13083,11 @@
     {
       "ts": 1797328790878,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797330103705,
+      "msg": "Ajout d'un acte sur la fiche de Joséphine Catherine Adeline BAGARY",
       "via": ""
     }
   ],
