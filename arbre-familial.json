@@ -6504,7 +6504,8 @@
               "role": "Conjoint(e)",
               "age": "",
               "occupation": "",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "relation": "épouse"
             },
             {
               "personId": "I6",
@@ -13658,10 +13659,10 @@
       "via": ""
     },
     {
-      "ts": 1797332753377,
+      "ts": 1797332754836,
       "msg": "Détails d’acte de Alexandre CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
