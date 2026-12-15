@@ -7156,7 +7156,7 @@
               "personId": "I500261",
               "name": "Marthe Elisa DELIGAT",
               "role": "Mère",
-              "age": "37 ans",
+              "age": "",
               "occupation": "SP",
               "residence": "Chenay (51)",
               "relation": "mère",
@@ -13461,10 +13461,10 @@
       "via": ""
     },
     {
-      "ts": 1797331155119,
+      "ts": 1797331164599,
       "msg": "Détails d’acte de Victor Alexandre CAILLET",
       "via": "",
-      "n": 7
+      "n": 8
     }
   ],
   "ageMargin": 1
