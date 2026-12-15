@@ -11558,11 +11558,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000401549,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797000413674,
       "msg": "Modification acte de Jean Baptiste Albert JONOT",
       "via": "",
@@ -13668,6 +13663,11 @@
       "msg": "Détails d’acte de Alexandre CAILLET",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797332787649,
+      "msg": "Mise à jour de l’arbre familial",
+      "via": ""
     }
   ],
   "ageMargin": 1
