@@ -7221,6 +7221,11 @@
               "residence": "Chenay (51)",
               "relation": "mère",
               "status": "marié(e)"
+            },
+            {
+              "personId": "I5",
+              "name": "Aimé Louis Léon CAILLET",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "",
@@ -11421,11 +11426,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999652583,
-      "msg": "Modification surname de Marie Victor DUBOIS",
-      "via": ""
-    },
-    {
       "ts": 1796999717645,
       "msg": "Modification surname de Marie Paul Eugène CHARTOGNE",
       "via": ""
@@ -13526,6 +13526,11 @@
     {
       "ts": 1797331936162,
       "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797331976511,
+      "msg": "Ajout témoin sur Victor Alexandre CAILLET",
       "via": ""
     }
   ],
