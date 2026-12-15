@@ -339,7 +339,7 @@
       "deat": {
         "status": true,
         "date": "2 APR 1991",
-        "place": "Penacova",
+        "place": "Penacova, Portugal ",
         "cause": ""
       },
       "occu": "",
@@ -11511,11 +11511,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000414186,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797000462371,
       "msg": "Modification acte de Jean Baptiste Albert JONOT",
       "via": "",
@@ -13620,6 +13615,11 @@
     {
       "ts": 1797332872689,
       "msg": "Lieux géolocalisés",
+      "via": ""
+    },
+    {
+      "ts": 1797332883916,
+      "msg": "Modification deat.place de Aurora da Conceicão PEREIRA ANTUNES",
       "via": ""
     }
   ],
