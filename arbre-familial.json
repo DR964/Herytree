@@ -7054,7 +7054,7 @@
               "personId": "I5",
               "name": "Aimé Louis Léon CAILLET",
               "role": "Témoin / Présent",
-              "age": "",
+              "age": "34 ans",
               "occupation": "Charpentier",
               "residence": "Chenay (51)",
               "sign": "sait signer"
@@ -7062,7 +7062,10 @@
             {
               "personId": "I6",
               "name": "Rose Ernest CAILLET",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "age": "39 ans",
+              "occupation": "Charpentier",
+              "residence": "Chenay (51)"
             }
           ],
           "subjectOccupation": "",
@@ -11313,11 +11316,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999361252,
-      "msg": "Modification acte de Anastasie Honorine CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1796999362379,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -13413,6 +13411,11 @@
     {
       "ts": 1797331044109,
       "msg": "Ajout témoin sur Pierre Albert CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797331045004,
+      "msg": "Personnes citées complétées",
       "via": ""
     }
   ],
