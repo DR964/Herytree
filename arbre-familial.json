@@ -6713,7 +6713,7 @@
       },
       "deat": {
         "status": true,
-        "date": "31/05/1902 à 19h",
+        "date": "3/05/1902 à 19h",
         "place": "Chenay (51)",
         "cause": ""
       },
@@ -11493,11 +11493,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999917558,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1796999948570,
       "msg": "Ajout témoin sur Anastasie Honorine CAILLET",
       "via": ""
@@ -13598,6 +13593,11 @@
     {
       "ts": 1797332401718,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797332425524,
+      "msg": "Modification deat.date de Toussaint \"Jean Marie\" Antoine CAILLET",
       "via": ""
     }
   ],
