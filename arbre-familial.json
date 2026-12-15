@@ -6520,7 +6520,8 @@
               "role": "Témoin / Présent",
               "age": "68 ans",
               "occupation": "Propriétaire",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "relation": "frère"
             }
           ],
           "subjectOccupation": "Charron",
@@ -11550,11 +11551,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000358723,
-      "msg": "Modification acte de Jean Baptiste Albert JONOT",
-      "via": ""
-    },
-    {
       "ts": 1797000360881,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -13656,6 +13652,11 @@
     {
       "ts": 1797332672950,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797332686098,
+      "msg": "Détails d’acte de Alexandre CAILLET",
       "via": ""
     }
   ],
