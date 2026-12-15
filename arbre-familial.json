@@ -6534,7 +6534,7 @@
           "det": {
             "s": {
               "age": "61 ans",
-              "birth": "Chenay"
+              "birth": "13/02/1839Chenay"
             }
           }
         }
@@ -13657,10 +13657,10 @@
       "via": ""
     },
     {
-      "ts": 1797332706043,
+      "ts": 1797332723697,
       "msg": "Détails d’acte de Alexandre CAILLET",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
