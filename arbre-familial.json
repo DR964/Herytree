@@ -1747,7 +1747,7 @@
       "surname": "",
       "sex": "F",
       "birt": {
-        "date": "",
+        "date": "entre 1954 et 1969",
         "place": ""
       },
       "deat": {
@@ -2158,7 +2158,7 @@
       "surname": "De Oliveira Costa",
       "sex": "M",
       "birt": {
-        "date": "",
+        "date": "entre 1934 et 1969",
         "place": ""
       },
       "deat": {
@@ -2256,7 +2256,7 @@
       "surname": "Almeida",
       "sex": "F",
       "birt": {
-        "date": "",
+        "date": "entre 2019 et 2054",
         "place": ""
       },
       "deat": {
@@ -2281,7 +2281,7 @@
       "surname": "Almeida",
       "sex": "M",
       "birt": {
-        "date": "",
+        "date": "entre 2019 et 2054",
         "place": ""
       },
       "deat": {
@@ -2379,7 +2379,7 @@
       "surname": "Manaia Cordeiro",
       "sex": "F",
       "birt": {
-        "date": "",
+        "date": "entre 1954 et 1969",
         "place": ""
       },
       "deat": {
@@ -2427,7 +2427,7 @@
       "surname": "Gomes Henriques",
       "sex": "M",
       "birt": {
-        "date": "",
+        "date": "entre 1934 et 1969",
         "place": ""
       },
       "deat": {
@@ -3012,7 +3012,7 @@
       "surname": "",
       "sex": "F",
       "birt": {
-        "date": "",
+        "date": "entre 1979 et 1994",
         "place": ""
       },
       "deat": {
@@ -3470,7 +3470,7 @@
       "surname": "",
       "sex": "F",
       "birt": {
-        "date": "",
+        "date": "entre 2019 et 2054",
         "place": ""
       },
       "deat": {
@@ -3904,7 +3904,7 @@
       "surname": "",
       "sex": "M",
       "birt": {
-        "date": "",
+        "date": "entre 1914 et 1965",
         "place": ""
       },
       "deat": {
@@ -3975,7 +3975,7 @@
       "surname": "",
       "sex": "F",
       "birt": {
-        "date": "",
+        "date": "entre 1952 et 1967",
         "place": ""
       },
       "deat": {
@@ -4025,7 +4025,7 @@
       "surname": "",
       "sex": "F",
       "birt": {
-        "date": "",
+        "date": "entre 1952 et 1967",
         "place": ""
       },
       "deat": {
@@ -4075,7 +4075,7 @@
       "surname": "Cordeiro",
       "sex": "F",
       "birt": {
-        "date": "",
+        "date": "entre 2017 et 2052",
         "place": ""
       },
       "deat": {
@@ -4123,7 +4123,7 @@
       "surname": "",
       "sex": "F",
       "birt": {
-        "date": "",
+        "date": "entre 2017 et 2032",
         "place": ""
       },
       "deat": {
@@ -4171,7 +4171,7 @@
       "surname": "",
       "sex": "M",
       "birt": {
-        "date": "",
+        "date": "entre 2017 et 2032",
         "place": ""
       },
       "deat": {
@@ -4219,7 +4219,7 @@
       "surname": "Riflard",
       "sex": "F",
       "birt": {
-        "date": "",
+        "date": "entre 1952 et 1967",
         "place": ""
       },
       "deat": {
@@ -4244,7 +4244,7 @@
       "surname": "Guilherme Pais",
       "sex": "M",
       "birt": {
-        "date": "",
+        "date": "entre 2017 et 2052",
         "place": ""
       },
       "deat": {
@@ -4486,7 +4486,7 @@
       "surname": "",
       "sex": "F",
       "birt": {
-        "date": "",
+        "date": "entre 1939 et 1990",
         "place": ""
       },
       "deat": {
@@ -4536,7 +4536,7 @@
       "surname": "",
       "sex": "F",
       "birt": {
-        "date": "",
+        "date": "entre 1939 et 1990",
         "place": ""
       },
       "deat": {
@@ -4874,7 +4874,7 @@
       "surname": "Pereira antunes",
       "sex": "F",
       "birt": {
-        "date": "",
+        "date": "entre 1939 et 1990",
         "place": ""
       },
       "deat": {
@@ -5630,7 +5630,7 @@
       "surname": "Branco",
       "sex": "M",
       "birt": {
-        "date": "",
+        "date": "entre 1982 et 1986",
         "place": ""
       },
       "deat": {
@@ -5705,7 +5705,7 @@
       "surname": "",
       "sex": "F",
       "birt": {
-        "date": "",
+        "date": "entre 2067 et 2071",
         "place": ""
       },
       "deat": {
@@ -5728,7 +5728,7 @@
       "surname": "",
       "sex": "M",
       "birt": {
-        "date": "",
+        "date": "entre 2067 et 2071",
         "place": ""
       },
       "deat": {
@@ -13626,10 +13626,10 @@
       "via": ""
     },
     {
-      "ts": 1797333067548,
+      "ts": 1797333077458,
       "msg": "Naissances estimées (fourchettes)",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1,
