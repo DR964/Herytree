@@ -7191,6 +7191,40 @@
               "birth": "23/08/1920 à 16h"
             }
           }
+        },
+        {
+          "id": "DOC_1797331353617_7i0q",
+          "title": "",
+          "category": "Acte de décès",
+          "customCategory": "",
+          "date": "26/01/1921 à 8H",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "I500257",
+              "name": "Henry CAILLET",
+              "role": "Père du défunt",
+              "age": "39 ans",
+              "occupation": "Charron",
+              "residence": "Chenay (51)"
+            },
+            {
+              "personId": "I500261",
+              "name": "Marthe Elisa DELIGAT",
+              "role": "Mère du défunt",
+              "age": "38 ans",
+              "occupation": "SP",
+              "residence": "Chenay (51)"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "Chenay (51)",
+          "note": "",
+          "mediaType": "url",
+          "dataUrl": ""
         }
       ],
       "events": [],
@@ -11378,11 +11412,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999574770,
-      "msg": "Modification given de Jean Pierre Oscar CHARTAGNE",
-      "via": ""
-    },
-    {
       "ts": 1796999590742,
       "msg": "Ajout témoin sur Anastasie Honorine CAILLET",
       "via": ""
@@ -13481,6 +13510,11 @@
     {
       "ts": 1797331279326,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797331353719,
+      "msg": "Ajout d'un acte sur la fiche de Victor Alexandre CAILLET",
       "via": ""
     }
   ],
