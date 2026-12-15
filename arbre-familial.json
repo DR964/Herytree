@@ -11483,11 +11483,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999902410,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1796999912234,
       "msg": "Modification birt.date de Anastasie Honorine CAILLET",
       "via": ""
@@ -13588,6 +13583,11 @@
       "msg": "Détails d’acte de Toussaint \"Jean Marie\" Antoine CAILLET",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797332261482,
+      "msg": "Mise à jour de l’arbre familial",
+      "via": ""
     }
   ],
   "ageMargin": 1
