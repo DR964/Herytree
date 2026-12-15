@@ -8279,7 +8279,7 @@
               "personId": "I41",
               "name": "Louis Jean Baptiste BAGARY",
               "role": "Père",
-              "age": "25 ans"
+              "age": "29 ans"
             },
             {
               "personId": "I42",
@@ -13107,9 +13107,10 @@
       "via": ""
     },
     {
-      "ts": 1797330229406,
+      "ts": 1797330242617,
       "msg": "Détails d’acte de Joséphine Catherine Adeline BAGARY",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
