@@ -6735,7 +6735,8 @@
               "personId": "I7",
               "name": "Jean Pierre Marie Antoine CAILLET",
               "role": "Père du défunt",
-              "relation": "père"
+              "relation": "père",
+              "deceased": true
             },
             {
               "personId": "I19",
@@ -13592,10 +13593,10 @@
       "via": ""
     },
     {
-      "ts": 1797332379027,
+      "ts": 1797332379960,
       "msg": "Détails d’acte de Toussaint \"Jean Marie\" Antoine CAILLET",
       "via": "",
-      "n": 7
+      "n": 8
     }
   ],
   "ageMargin": 1
