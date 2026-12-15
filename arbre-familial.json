@@ -5827,7 +5827,7 @@
           "category": "Recensement",
           "customCategory": "",
           "date": "1946",
-          "place": "Tinqueux (51)",
+          "place": "Tinqueux, Marne, France",
           "url": "",
           "spouseId": "",
           "witnesses": [],
@@ -12947,6 +12947,11 @@
     {
       "ts": 1797328076765,
       "msg": "Modification acte de Henry CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797328080099,
+      "msg": "Mise à jour de l’arbre familial",
       "via": ""
     }
   ],
