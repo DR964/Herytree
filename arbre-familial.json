@@ -11519,11 +11519,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000505707,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797000539679,
       "msg": "Modification birt.place de Jean Baptiste Albert JONOT",
       "via": ""
@@ -13626,6 +13621,11 @@
     {
       "ts": 1797332969925,
       "msg": "Modification union (frise)",
+      "via": ""
+    },
+    {
+      "ts": 1797332970989,
+      "msg": "Fiche enregistrée",
       "via": ""
     }
   ],
