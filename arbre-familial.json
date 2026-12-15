@@ -7147,7 +7147,8 @@
               "role": "Père",
               "age": "39 ans",
               "occupation": "Charron",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "relation": "père"
             },
             {
               "personId": "I500261",
@@ -13455,9 +13456,10 @@
       "via": ""
     },
     {
-      "ts": 1797331125481,
+      "ts": 1797331147055,
       "msg": "Détails d’acte de Victor Alexandre CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
