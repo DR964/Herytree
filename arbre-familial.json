@@ -8288,7 +8288,8 @@
               "personId": "I42",
               "name": "Marie Joséphine COLLOT OU CULLOT",
               "role": "Mère",
-              "age": "31 ans"
+              "age": "31 ans",
+              "relation": "mère"
             }
           ],
           "subjectOccupation": "",
@@ -13169,10 +13170,10 @@
       "via": ""
     },
     {
-      "ts": 1797330494240,
+      "ts": 1797330536409,
       "msg": "Détails d’acte de Joséphine Catherine Adeline BAGARY",
       "via": "",
-      "n": 4
+      "n": 5
     }
   ],
   "ageMargin": 1
