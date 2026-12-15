@@ -5820,6 +5820,23 @@
           "note": "",
           "mediaType": "url",
           "dataUrl": ""
+        },
+        {
+          "id": "DOC_1797328026574_iisl",
+          "title": "",
+          "category": "Recensement",
+          "customCategory": "",
+          "date": "",
+          "place": "",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "Charron",
+          "spouseOccupation": "",
+          "householdAddress": "Chenay (51)",
+          "note": "",
+          "mediaType": "url",
+          "dataUrl": ""
         }
       ],
       "events": [],
@@ -12910,6 +12927,11 @@
     {
       "ts": 1797261324665,
       "msg": "Lieux géolocalisés",
+      "via": ""
+    },
+    {
+      "ts": 1797328026576,
+      "msg": "Ajout d'un acte sur la fiche de Henry CAILLET",
       "via": ""
     }
   ],
