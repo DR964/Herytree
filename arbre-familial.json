@@ -7058,6 +7058,11 @@
               "occupation": "Charpentier",
               "residence": "Chenay (51)",
               "sign": "sait signer"
+            },
+            {
+              "personId": "I6",
+              "name": "Rose Ernest CAILLET",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "",
@@ -11308,11 +11313,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999199748,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1796999361252,
       "msg": "Modification acte de Anastasie Honorine CAILLET",
       "via": ""
@@ -13409,6 +13409,11 @@
       "msg": "Détails d’acte de Pierre Albert CAILLET",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797331044109,
+      "msg": "Ajout témoin sur Pierre Albert CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1
