@@ -6509,7 +6509,10 @@
             {
               "personId": "I6",
               "name": "Rose Ernest CAILLET",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "age": "25 ans",
+              "occupation": "Charpentier",
+              "residence": "Chenay (51)"
             }
           ],
           "subjectOccupation": "Charron",
@@ -11539,11 +11542,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000140090,
-      "msg": "Ajout témoin sur Anastasie Honorine CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797000232986,
       "msg": "Modification note de Anastasie Honorine CAILLET",
       "via": ""
@@ -13644,6 +13642,11 @@
     {
       "ts": 1797332610171,
       "msg": "Ajout témoin sur Alexandre CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797332611080,
+      "msg": "Personnes citées complétées",
       "via": ""
     }
   ],
