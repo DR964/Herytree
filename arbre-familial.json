@@ -7036,7 +7036,8 @@
               "occupation": "Charron",
               "residence": "Chenay (51)",
               "relation": "père",
-              "status": "marié(e)"
+              "status": "marié(e)",
+              "sign": "sait signer"
             },
             {
               "personId": "I500261",
@@ -13389,10 +13390,10 @@
       "via": ""
     },
     {
-      "ts": 1797330911951,
+      "ts": 1797330913896,
       "msg": "Détails d’acte de Pierre Albert CAILLET",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1
