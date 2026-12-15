@@ -7148,7 +7148,9 @@
               "age": "39 ans",
               "occupation": "Charron",
               "residence": "Chenay (51)",
-              "relation": "père"
+              "relation": "père",
+              "status": "marié(e)",
+              "sign": "sait signer"
             },
             {
               "personId": "I500261",
@@ -13456,10 +13458,10 @@
       "via": ""
     },
     {
-      "ts": 1797331147055,
+      "ts": 1797331149026,
       "msg": "Détails d’acte de Victor Alexandre CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
