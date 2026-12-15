@@ -11519,11 +11519,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000552346,
-      "msg": "Modification given de Jos JONOT",
-      "via": ""
-    },
-    {
       "ts": 1797000554904,
       "msg": "Modification given de Joseph Hen JONOT",
       "via": ""
@@ -13629,6 +13624,11 @@
       "msg": "Modification birt.date de Suzanne Emilie HERBLIN",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797333007038,
+      "msg": "Fiche enregistrée",
+      "via": ""
     }
   ],
   "ageMargin": 1,
