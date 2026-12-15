@@ -7063,7 +7063,7 @@
               "personId": "I6",
               "name": "Rose Ernest CAILLET",
               "role": "Témoin / Présent",
-              "age": "39 ans",
+              "age": "",
               "occupation": "Charpentier",
               "residence": "Chenay (51)"
             }
@@ -11316,11 +11316,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999362379,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1796999383988,
       "msg": "Mise à jour union F19",
       "via": "",
@@ -13416,6 +13411,11 @@
     {
       "ts": 1797331045004,
       "msg": "Personnes citées complétées",
+      "via": ""
+    },
+    {
+      "ts": 1797331053369,
+      "msg": "Détails d’acte de Pierre Albert CAILLET",
       "via": ""
     }
   ],
