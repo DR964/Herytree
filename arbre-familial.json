@@ -8300,7 +8300,7 @@
           "det": {
             "s": {
               "residence": "Gentilly, Maison Blanche, Val-de-Marne, France",
-              "birth": "19/03/1"
+              "birth": "19/03/1837"
             }
           }
         }
@@ -13169,10 +13169,10 @@
       "via": ""
     },
     {
-      "ts": 1797330490696,
+      "ts": 1797330492101,
       "msg": "Détails d’acte de Joséphine Catherine Adeline BAGARY",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1
