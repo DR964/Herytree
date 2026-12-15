@@ -6742,7 +6742,8 @@
               "personId": "I19",
               "name": "Marie Clémentine DUPONT",
               "role": "Mère du défunt",
-              "deceased": true
+              "deceased": true,
+              "relation": "mère"
             },
             {
               "personId": "I9",
@@ -11492,11 +11493,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999916071,
-      "msg": "Modification birt.place de Anastasie Honorine CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1796999917558,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -13594,10 +13590,15 @@
       "via": ""
     },
     {
-      "ts": 1797332399640,
+      "ts": 1797332401178,
       "msg": "Détails d’acte de Toussaint \"Jean Marie\" Antoine CAILLET",
       "via": "",
-      "n": 9
+      "n": 10
+    },
+    {
+      "ts": 1797332401718,
+      "msg": "Mise à jour de l’arbre familial",
+      "via": ""
     }
   ],
   "ageMargin": 1
