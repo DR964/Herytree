@@ -7136,7 +7136,7 @@
           "title": "",
           "category": "Acte de naissance",
           "customCategory": "",
-          "date": "24/08/1920",
+          "date": "24/08/1920 à 11h",
           "place": "Chenay (51)",
           "url": "",
           "spouseId": "",
@@ -13461,9 +13461,10 @@
       "via": ""
     },
     {
-      "ts": 1797331197975,
+      "ts": 1797331200576,
       "msg": "Modification acte de Victor Alexandre CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
