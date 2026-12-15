@@ -5827,7 +5827,7 @@
           "category": "Recensement",
           "customCategory": "",
           "date": "1946",
-          "place": "",
+          "place": "Tinqueux (51)",
           "url": "",
           "spouseId": "",
           "witnesses": [],
@@ -12942,6 +12942,11 @@
     {
       "ts": 1797328067439,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797328076765,
+      "msg": "Modification acte de Henry CAILLET",
       "via": ""
     }
   ],
