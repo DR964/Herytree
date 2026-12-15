@@ -7049,6 +7049,11 @@
               "relation": "mère",
               "status": "marié(e)",
               "sign": "sait signer"
+            },
+            {
+              "personId": "I20",
+              "name": "Ernest Théophile CAILLET",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "",
@@ -11299,11 +11304,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999128195,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1796999136970,
       "msg": "Modification acte de Anastasie Honorine CAILLET",
       "via": ""
@@ -13398,6 +13398,11 @@
     {
       "ts": 1797330959961,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797330991629,
+      "msg": "Ajout témoin sur Pierre Albert CAILLET",
       "via": ""
     }
   ],
