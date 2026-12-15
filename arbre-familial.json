@@ -6483,7 +6483,7 @@
           "title": "",
           "category": "Acte de décès",
           "customCategory": "",
-          "date": "21/09/1900 à 2h",
+          "date": "21/09/1900 à 12h",
           "place": "Chenay (51)",
           "url": "",
           "spouseId": "",
@@ -11534,11 +11534,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000113300,
-      "msg": "Profession relevée sur acte de Anastasie Honorine CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797000114333,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -13639,6 +13634,11 @@
     {
       "ts": 1797332550042,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797332573191,
+      "msg": "Modification acte de Alexandre CAILLET",
       "via": ""
     }
   ],
