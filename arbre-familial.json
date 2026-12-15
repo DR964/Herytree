@@ -6751,7 +6751,10 @@
             {
               "personId": "I6",
               "name": "Rose Ernest CAILLET",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "age": "27 ans",
+              "occupation": "Charpentier",
+              "residence": "Chenay (51)"
             }
           ],
           "subjectOccupation": "Charpentier",
@@ -11470,11 +11473,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999857732,
-      "msg": "Suppression événement frise",
-      "via": ""
-    },
-    {
       "ts": 1796999889675,
       "msg": "Modification birt.date de Anastasie Honorine CAILLET",
       "via": ""
@@ -13574,6 +13572,11 @@
     {
       "ts": 1797332211580,
       "msg": "Ajout témoin sur Toussaint \"Jean Marie\" Antoine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797332212504,
+      "msg": "Personnes citées complétées",
       "via": ""
     }
   ],
