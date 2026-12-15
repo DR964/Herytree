@@ -7174,7 +7174,10 @@
             {
               "personId": "I5",
               "name": "Aimé Louis Léon CAILLET",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "age": "40 ans",
+              "occupation": "Charpentier",
+              "residence": "Chenay (51)"
             }
           ],
           "subjectOccupation": "",
@@ -11375,11 +11378,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999542023,
-      "msg": "Ajout d'un proche (father) à Marie Paul Eugène CHARTAGNE",
-      "via": ""
-    },
-    {
       "ts": 1796999566667,
       "msg": "Modification given de Jean Pierre CHARTAGNE",
       "via": ""
@@ -13477,6 +13475,11 @@
     {
       "ts": 1797331228657,
       "msg": "Ajout témoin sur Victor Alexandre CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797331229569,
+      "msg": "Personnes citées complétées",
       "via": ""
     }
   ],
