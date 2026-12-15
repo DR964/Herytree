@@ -5831,7 +5831,7 @@
           "url": "",
           "spouseId": "",
           "witnesses": [],
-          "subjectOccupation": "Charron",
+          "subjectOccupation": "Bûcheron",
           "spouseOccupation": "",
           "householdAddress": "Chenay (51)",
           "note": "",
@@ -12952,6 +12952,11 @@
     {
       "ts": 1797328080099,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797328097830,
+      "msg": "Modification acte de Henry CAILLET",
       "via": ""
     }
   ],
