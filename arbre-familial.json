@@ -6512,7 +6512,8 @@
               "role": "Témoin / Présent",
               "age": "25 ans",
               "occupation": "Charpentier",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "relation": "fils"
             },
             {
               "personId": "I8",
@@ -13655,9 +13656,10 @@
       "via": ""
     },
     {
-      "ts": 1797332686098,
+      "ts": 1797332688088,
       "msg": "Détails d’acte de Alexandre CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
