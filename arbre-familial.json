@@ -7054,7 +7054,7 @@
               "personId": "I5",
               "name": "Aimé Louis Léon CAILLET",
               "role": "Témoin / Présent",
-              "age": "34 ans",
+              "age": "",
               "occupation": "Charpentier",
               "residence": "Chenay (51)",
               "sign": "sait signer"
@@ -13414,9 +13414,10 @@
       "via": ""
     },
     {
-      "ts": 1797331053369,
+      "ts": 1797331060932,
       "msg": "Détails d’acte de Pierre Albert CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1
