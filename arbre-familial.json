@@ -6969,7 +6969,12 @@
           "householdAddress": "Chenay (51)",
           "note": "",
           "mediaType": "url",
-          "dataUrl": ""
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "birth": "16/0"
+            }
+          }
         }
       ],
       "events": [],
@@ -13249,6 +13254,11 @@
     {
       "ts": 1797330646548,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797330667933,
+      "msg": "Détails d’acte de Simone Marie Ernestine CAILLET",
       "via": ""
     }
   ],
