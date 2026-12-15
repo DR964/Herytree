@@ -7206,7 +7206,7 @@
               "personId": "I500257",
               "name": "Henry CAILLET",
               "role": "Père du défunt",
-              "age": "",
+              "age": "39 ans",
               "occupation": "Charron",
               "residence": "Chenay (51)",
               "relation": "père",
@@ -7216,7 +7216,7 @@
               "personId": "I500261",
               "name": "Marthe Elisa DELIGAT",
               "role": "Mère du défunt",
-              "age": "",
+              "age": "38 ans",
               "occupation": "SP",
               "residence": "Chenay (51)",
               "relation": "mère",
@@ -7225,7 +7225,10 @@
             {
               "personId": "I5",
               "name": "Aimé Louis Léon CAILLET",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "age": "40 ans",
+              "occupation": "Entrepreneur ",
+              "residence": "Chenay (51)"
             }
           ],
           "subjectOccupation": "",
@@ -11426,11 +11429,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999717645,
-      "msg": "Modification surname de Marie Paul Eugène CHARTOGNE",
-      "via": ""
-    },
-    {
       "ts": 1796999726271,
       "msg": "Modification surname de Jean Pierre Oscar CHARTOGNE",
       "via": ""
@@ -13531,6 +13529,11 @@
     {
       "ts": 1797331976511,
       "msg": "Ajout témoin sur Victor Alexandre CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797331977416,
+      "msg": "Personnes citées complétées",
       "via": ""
     }
   ],
