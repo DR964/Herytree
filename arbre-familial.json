@@ -6746,7 +6746,8 @@
               "name": "Marie Cécile Honorine GRIGNON",
               "role": "Conjoint(e)",
               "age": "",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "relation": "épouse"
             },
             {
               "personId": "I6",
@@ -13590,10 +13591,10 @@
       "via": ""
     },
     {
-      "ts": 1797332361986,
+      "ts": 1797332365171,
       "msg": "Détails d’acte de Toussaint \"Jean Marie\" Antoine CAILLET",
       "via": "",
-      "n": 5
+      "n": 6
     }
   ],
   "ageMargin": 1
