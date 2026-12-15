@@ -8306,7 +8306,8 @@
             "s": {
               "residence": "Gentilly, Maison Blanche, Val-de-Marne, France",
               "birth": "19/03/1837"
-            }
+            },
+            "officer": "Claude Henri Duvergier"
           }
         }
       ],
@@ -13185,10 +13186,10 @@
       "via": ""
     },
     {
-      "ts": 1797330548531,
+      "ts": 1797330568116,
       "msg": "Détails d’acte de Joséphine Catherine Adeline BAGARY",
       "via": "",
-      "n": 4
+      "n": 5
     }
   ],
   "ageMargin": 1
