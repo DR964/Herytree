@@ -8289,7 +8289,8 @@
               "name": "Marie Joséphine COLLOT OU CULLOT",
               "role": "Mère",
               "age": "31 ans",
-              "relation": "mère"
+              "relation": "mère",
+              "status": "marié(e)"
             }
           ],
           "subjectOccupation": "",
@@ -13178,6 +13179,11 @@
     {
       "ts": 1797330537047,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797330542777,
+      "msg": "Détails d’acte de Joséphine Catherine Adeline BAGARY",
       "via": ""
     }
   ],
