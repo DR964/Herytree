@@ -5826,7 +5826,7 @@
           "title": "",
           "category": "Recensement",
           "customCategory": "",
-          "date": "",
+          "date": "1946",
           "place": "",
           "url": "",
           "spouseId": "",
@@ -12932,6 +12932,11 @@
     {
       "ts": 1797328026576,
       "msg": "Ajout d'un acte sur la fiche de Henry CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797328065896,
+      "msg": "Modification acte de Henry CAILLET",
       "via": ""
     }
   ],
