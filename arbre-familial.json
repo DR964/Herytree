@@ -6477,6 +6477,42 @@
           "note": "",
           "mediaType": "url",
           "dataUrl": ""
+        },
+        {
+          "id": "DOC_1797332535045_wow1",
+          "title": "",
+          "category": "Acte de décès",
+          "customCategory": "",
+          "date": "21/09/1900 à 2h",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "I7",
+              "name": "Jean Pierre Marie Antoine CAILLET",
+              "role": "Père du défunt"
+            },
+            {
+              "personId": "I19",
+              "name": "Marie Clémentine DUPONT",
+              "role": "Mère du défunt"
+            },
+            {
+              "personId": "I4",
+              "name": "Joséphine Claire Léonie HERBILLON",
+              "role": "Conjoint(e)",
+              "age": "58 ans",
+              "occupation": "SP",
+              "residence": "Chenay (51)"
+            }
+          ],
+          "subjectOccupation": "Charron",
+          "spouseOccupation": "",
+          "householdAddress": "Chenay (51)",
+          "note": "",
+          "mediaType": "url",
+          "dataUrl": ""
         }
       ],
       "events": [],
@@ -11493,12 +11529,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000089245,
-      "msg": "Ajout témoin sur Anastasie Honorine CAILLET",
-      "via": "",
-      "n": 4
-    },
-    {
       "ts": 1797000092913,
       "msg": "Suppression témoin sur Anastasie Honorine CAILLET",
       "via": ""
@@ -13599,6 +13629,11 @@
     {
       "ts": 1797332437468,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797332535113,
+      "msg": "Ajout d'un acte sur la fiche de Alexandre CAILLET",
       "via": ""
     }
   ],
