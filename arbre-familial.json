@@ -7208,7 +7208,8 @@
               "role": "Père du défunt",
               "age": "39 ans",
               "occupation": "Charron",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "relation": "père"
             },
             {
               "personId": "I500261",
@@ -11417,11 +11418,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999597857,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1796999618204,
       "msg": "Ajout témoin sur Anastasie Honorine CAILLET",
       "via": ""
@@ -13521,6 +13517,11 @@
     {
       "ts": 1797331424413,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797331437755,
+      "msg": "Détails d’acte de Victor Alexandre CAILLET",
       "via": ""
     }
   ],
