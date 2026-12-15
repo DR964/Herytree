@@ -6962,7 +6962,8 @@
               "role": "Mère",
               "age": "33 ans",
               "occupation": "SP",
-              "residence": "Chenay (51)"
+              "residence": "Chenay (51)",
+              "relation": "mère"
             }
           ],
           "subjectOccupation": "",
@@ -13258,10 +13259,15 @@
       "via": ""
     },
     {
-      "ts": 1797330694091,
+      "ts": 1797330695948,
       "msg": "Détails d’acte de Simone Marie Ernestine CAILLET",
       "via": "",
-      "n": 6
+      "n": 7
+    },
+    {
+      "ts": 1797330696418,
+      "msg": "Mise à jour de l’arbre familial",
+      "via": ""
     }
   ],
   "ageMargin": 1
