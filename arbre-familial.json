@@ -8270,7 +8270,7 @@
           "title": "",
           "category": "Acte de naissance",
           "customCategory": "",
-          "date": "19/03/1837",
+          "date": "",
           "place": "Gentilly",
           "url": "",
           "spouseId": "",
@@ -13088,6 +13088,11 @@
     {
       "ts": 1797330103705,
       "msg": "Ajout d'un acte sur la fiche de Joséphine Catherine Adeline BAGARY",
+      "via": ""
+    },
+    {
+      "ts": 1797330189327,
+      "msg": "Modification acte de Joséphine Catherine Adeline BAGARY",
       "via": ""
     }
   ],
