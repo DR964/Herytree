@@ -7176,7 +7176,7 @@
               "name": "Aimé Louis Léon CAILLET",
               "role": "Témoin / Présent",
               "age": "40 ans",
-              "occupation": "Charpentier",
+              "occupation": "Entrepreu",
               "residence": "Chenay (51)"
             }
           ],
@@ -13478,10 +13478,10 @@
       "via": ""
     },
     {
-      "ts": 1797331265023,
+      "ts": 1797331270473,
       "msg": "Détails d’acte de Victor Alexandre CAILLET",
       "via": "",
-      "n": 6
+      "n": 7
     }
   ],
   "ageMargin": 1
