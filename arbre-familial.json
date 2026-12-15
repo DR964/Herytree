@@ -7162,6 +7162,11 @@
               "relation": "mère",
               "status": "marié(e)",
               "sign": "sait signer"
+            },
+            {
+              "personId": "I6",
+              "name": "Rose Ernest CAILLET",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "",
@@ -11362,11 +11367,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999465680,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1796999471781,
       "msg": "Modification birt.date de Marie Paul Eugène CHARTAGNE",
       "via": ""
@@ -13465,6 +13465,11 @@
       "msg": "Modification acte de Victor Alexandre CAILLET",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797331222937,
+      "msg": "Ajout témoin sur Victor Alexandre CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1
