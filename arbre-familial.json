@@ -6720,7 +6720,43 @@
       "occu": "Charpentier puis Vigneron",
       "note": "Etait propriétaire\nHabitait à Chenay à sa mort.\nMort avec 2 enfants.\nPère d'Ernest Théophile Caillet : acte de naissance d'Ernest Théophile, Chenay, registre 2 E 163/9, acte n° 1 du 27 janvier 1864, Archives départementales de la Marne.\nActe de décès : Chenay, registre 2 E 163/12, acte n° 3 dressé le 31 mai 1902. Décédé le 30/05/1902 à 19h, 69 ans, charpentier, né à Bouleuse le 22/08/1832, fils des défunts Jean Pierre Marie Antoine Caillet et Marie Clémentine Dupont, époux de Marie Cécile Honorine Grignon.",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797332172720_eezd",
+          "title": "",
+          "category": "Acte de décès",
+          "customCategory": "",
+          "date": "31/05/1902 à 19h",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "I7",
+              "name": "Jean Pierre Marie Antoine CAILLET",
+              "role": "Père du défunt"
+            },
+            {
+              "personId": "I19",
+              "name": "Marie Clémentine DUPONT",
+              "role": "Mère du défunt"
+            },
+            {
+              "personId": "I9",
+              "name": "Marie Cécile Honorine GRIGNON",
+              "role": "Conjoint(e)",
+              "age": "67 ans",
+              "residence": "Chenay (51)"
+            }
+          ],
+          "subjectOccupation": "Charpentier",
+          "spouseOccupation": "",
+          "householdAddress": "Chenay (51)",
+          "note": "",
+          "mediaType": "url",
+          "dataUrl": ""
+        }
+      ],
       "events": [],
       "famc": "F4",
       "fams": [
@@ -11429,11 +11465,6 @@
   },
   "changeLog": [
     {
-      "ts": 1796999726271,
-      "msg": "Modification surname de Jean Pierre Oscar CHARTOGNE",
-      "via": ""
-    },
-    {
       "ts": 1796999848879,
       "msg": "Modification union (frise)",
       "via": "",
@@ -13534,6 +13565,11 @@
     {
       "ts": 1797331977416,
       "msg": "Personnes citées complétées",
+      "via": ""
+    },
+    {
+      "ts": 1797332172785,
+      "msg": "Ajout d'un acte sur la fiche de Toussaint \"Jean Marie\" Antoine CAILLET",
       "via": ""
     }
   ],
