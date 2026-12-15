@@ -6936,7 +6936,42 @@
       "occu": "",
       "note": "Acte de naissance : Chenay, registre 2 E 163/14, acte n° 2 du 18 août 1914. Née le 16/08/1914 à 6h, fille de Rose Ernest Caillet, 39 ans, charpentier, et de Zéna Victorine Guillemart, 32 ans.",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797330627567_yfrk",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "16/08/1914",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "I6",
+              "name": "Rose Ernest CAILLET",
+              "role": "Père",
+              "age": "39 ans",
+              "occupation": "Charpentier",
+              "residence": "Chenay (51)"
+            },
+            {
+              "personId": "I13",
+              "name": "Léna Victorine GUILLEMART",
+              "role": "Mère",
+              "age": "33 ans",
+              "occupation": "SP",
+              "residence": "Chenay (51)"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "Chenay (51)",
+          "note": "",
+          "mediaType": "url",
+          "dataUrl": ""
+        }
+      ],
       "events": [],
       "famc": "F7",
       "fams": []
@@ -13199,6 +13234,11 @@
     {
       "ts": 1797330569603,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797330627622,
+      "msg": "Ajout d'un acte sur la fiche de Simone Marie Ernestine CAILLET",
       "via": ""
     }
   ],
