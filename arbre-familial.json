@@ -10036,48 +10036,6 @@
       "photo": "",
       "documents": [
         {
-          "id": "DOC_1797422244250_ba2u",
-          "title": "",
-          "category": "Acte de naissance",
-          "customCategory": "",
-          "date": "1 avril 1843",
-          "place": "Gentilly (94)",
-          "url": "",
-          "spouseId": "",
-          "witnesses": [
-            {
-              "personId": "",
-              "name": "Louis Jean Baptiste Bagary",
-              "role": "Père",
-              "age": "environ 35 ans",
-              "relation": "père",
-              "birth": "né en 1808",
-              "externalId": "EXT_1797422244250_66x5"
-            },
-            {
-              "personId": "",
-              "name": "Marie Joséphine Collet",
-              "role": "Mère",
-              "age": "environ 37 ans",
-              "relation": "mère",
-              "birth": "née vers 1806",
-              "externalId": "EXT_1797422244250_myqc"
-            }
-          ],
-          "subjectOccupation": "",
-          "spouseOccupation": "",
-          "householdAddress": "",
-          "note": "Suggéré par Muse",
-          "mediaType": "url",
-          "dataUrl": "",
-          "det": {
-            "s": {},
-            "c": {},
-            "mil": {},
-            "transcr": "Né le 1er avril 1843 à Gentilly, fils de Louis Jean Baptiste Bagary (né en 1808) et de Marie Joséphine Collet (née vers 1806)."
-          }
-        },
-        {
           "id": "DOC_1797422252321_c191",
           "title": "",
           "category": "Acte de naissance",
@@ -13283,11 +13241,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797001916903,
-      "msg": "Profession relevée sur acte de Marie Félicie Joséphine CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797001917898,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -15392,6 +15345,11 @@
     {
       "ts": 1797422314612,
       "msg": "Suppression acte sur Jules Germain BAGARY",
+      "via": ""
+    },
+    {
+      "ts": 1797422613256,
+      "msg": "Suppression acte sur Victor Prosper BAGARY",
       "via": ""
     }
   ],
