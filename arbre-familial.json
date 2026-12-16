@@ -9710,7 +9710,43 @@
       "occu": "",
       "note": "Acte de naissance : Paris 14e, acte n° 5411 du 14 octobre 1890. Née le 14/10/1890 à 47 rue du Faubourg-Saint-Jacques, fille de Louise Bagary, sans père déclaré.",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797422190873_1yzb",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "14 octobre 1890",
+          "place": "Paris 14e",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Louise Emilie Bagary",
+              "role": "Mère",
+              "age": "environ 24 ans",
+              "relation": "mère",
+              "birth": "née en 1866",
+              "externalId": "EXT_1797422190873_fv2y"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "47 rue du Faubourg-Saint-Jacques, Paris 14e",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "5411",
+            "birthDate": "14 octobre 1890",
+            "transcr": "Née le 14 octobre 1890 à Paris 14e, 47 rue du Faubourg-Saint-Jacques, acte n°5411 du 14 octobre 1890, fille de Louise Emilie Bagary (environ 24 ans), sans père déclaré."
+          }
+        }
+      ],
       "events": [],
       "famc": "F115",
       "fams": []
@@ -12730,6 +12766,10 @@
     {
       "id": "EXT_1797422182153_llmh",
       "name": "Louise Eugénie Bagary"
+    },
+    {
+      "id": "EXT_1797422190873_fv2y",
+      "name": "Louise Emilie Bagary"
     }
   ],
   "geoCache": {
@@ -12956,11 +12996,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797001842247,
-      "msg": "Ajout témoin sur Marie Félicie Joséphine CAILLET",
-      "via": ""
-    },
     {
       "ts": 1797001850260,
       "msg": "Profession relevée sur acte de Marie Félicie Joséphine CAILLET",
@@ -15066,6 +15101,11 @@
     {
       "ts": 1797422182153,
       "msg": "Suggestion acceptée : acte de Eugène BAGARY",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797422190873,
+      "msg": "Suggestion acceptée : acte de Eugénie BAGARY",
       "via": "Muse"
     }
   ],
