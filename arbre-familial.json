@@ -9496,6 +9496,83 @@
           "mediaType": "url",
           "dataUrl": "",
           "_mirrorOfPersonId": "I306"
+        },
+        {
+          "id": "DOC_1797422047347_tozy",
+          "title": "",
+          "category": "Autre",
+          "customCategory": "Publications de mariage",
+          "date": "29 septembre 1889",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Jean Baptiste Albert Jonot",
+              "role": "Conjoint",
+              "age": "28 ans",
+              "occupation": "vigneron",
+              "residence": "Thil (51)",
+              "relation": "futur époux",
+              "externalId": "EXT_1797422047347_hi4g"
+            },
+            {
+              "personId": "",
+              "name": "Alexandre Caillet",
+              "role": "Père",
+              "occupation": "charron",
+              "residence": "Chenay (51)",
+              "relation": "père",
+              "externalId": "EXT_1797422047347_6ow0"
+            },
+            {
+              "personId": "",
+              "name": "Joséphine Claire Léonie Herbillon",
+              "role": "Mère",
+              "occupation": "sans profession",
+              "residence": "Chenay (51)",
+              "relation": "mère",
+              "externalId": "EXT_1797422047347_pnhv"
+            },
+            {
+              "personId": "",
+              "name": "Joseph Henri Jonot",
+              "role": "Beau-père",
+              "occupation": "vigneron",
+              "residence": "Thil (51)",
+              "relation": "beau-père",
+              "externalId": "EXT_1797422047347_mlm2"
+            },
+            {
+              "personId": "",
+              "name": "Marguerite Mélanie Juiart",
+              "role": "Belle-mère",
+              "occupation": "vigneronne",
+              "residence": "Thil (51)",
+              "relation": "belle-mère",
+              "notes": "Nom dans les données : Marguerite Mélanie Juiart. L'arbre affiche « Marguerite Mélanie JUIART VUIART ».",
+              "externalId": "EXT_1797422047347_bnsw"
+            }
+          ],
+          "subjectOccupation": "vigneronne",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "age": "20 ans",
+              "residence": "Chenay (51)",
+              "status": "future épouse, vigneronne"
+            },
+            "c": {},
+            "mil": {},
+            "num": "9 et 10",
+            "cote": "registre 2 E 163/11",
+            "transcr": "Publications de mariage les dimanches 29 septembre et 6 octobre 1889 à Chenay, actes n°9 et 10 du registre 2 E 163/11. Future épouse : Marie Alphonsine Caillet, 20 ans, vigneronne, domiciliée à Chenay, fille d'Alexandre Caillet et de Joséphine Claire Léonie Herbillon. Futur époux : Jean Baptiste Albert Jonot, 28 ans, vigneron, fils de Joseph Henri Jonot et de Marguerite Mélanie Juiart."
+          }
         }
       ],
       "events": [],
@@ -12112,6 +12189,26 @@
     {
       "id": "EXT_1797422036967_748w",
       "name": "Elisa Eulalie Noël"
+    },
+    {
+      "id": "EXT_1797422047347_hi4g",
+      "name": "Jean Baptiste Albert Jonot"
+    },
+    {
+      "id": "EXT_1797422047347_6ow0",
+      "name": "Alexandre Caillet"
+    },
+    {
+      "id": "EXT_1797422047347_pnhv",
+      "name": "Joséphine Claire Léonie Herbillon"
+    },
+    {
+      "id": "EXT_1797422047347_mlm2",
+      "name": "Joseph Henri Jonot"
+    },
+    {
+      "id": "EXT_1797422047347_bnsw",
+      "name": "Marguerite Mélanie Juiart"
     }
   ],
   "geoCache": {
@@ -12338,11 +12435,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797001722665,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
     {
       "ts": 1797001732483,
       "msg": "Modification acte de Marie Félicie Joséphine CAILLET",
@@ -14449,6 +14541,11 @@
     {
       "ts": 1797422036967,
       "msg": "Suggestion acceptée : acte de Marie Félicie Joséphine CAILLET",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797422047347,
+      "msg": "Suggestion acceptée : acte de Marie Alphonsine CAILLET",
       "via": "Muse"
     }
   ],
