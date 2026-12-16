@@ -11709,11 +11709,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000722122,
-      "msg": "Ajout témoin sur Jean Baptiste Albert JONOT",
-      "via": ""
-    },
-    {
       "ts": 1797000727386,
       "msg": "Profession relevée sur acte de Jean Baptiste Albert JONOT",
       "via": "",
@@ -13820,6 +13815,11 @@
     {
       "ts": 1797421526332,
       "msg": "Modification birt.date de Marie Clémentine DUPONT",
+      "via": ""
+    },
+    {
+      "ts": 1797421526904,
+      "msg": "Mise à jour de l’arbre familial",
       "via": ""
     }
   ],
