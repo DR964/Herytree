@@ -7466,29 +7466,6 @@
             "transcr": "Époux né le 10/06/1806 à Sarcy, fils de Simon Antoine Caillet (décédé) et Marie Magdelaine Sandet ; épouse née le 19/08/1809 à Bouleuse, fille de Pierre André Dupont (tonnelier, décédé) et Hyacinthe. Publications les 17 et 24/01/1830."
           },
           "_mirrorOfPersonId": "I7"
-        },
-        {
-          "id": "DOC_1797421286729_r3av",
-          "title": "",
-          "category": "Acte de naissance",
-          "customCategory": "",
-          "date": "19 août 1809",
-          "place": "Bouleuse (51)",
-          "url": "https://archives.marne.fr/ark:/86869/ch4glqs7vfnp/085cb3cf-7f47-4583-82eb-1488748f4edc",
-          "spouseId": "",
-          "witnesses": [],
-          "subjectOccupation": "",
-          "spouseOccupation": "",
-          "householdAddress": "",
-          "note": "Suggéré par Muse",
-          "mediaType": "url",
-          "dataUrl": "",
-          "det": {
-            "s": {},
-            "c": {},
-            "mil": {},
-            "transcr": "Date d'après son acte de mariage du 08/02/1830 à Bouleuse (acte n°2, registre 2 E 82/3), fille de Pierre André Dupont et Hyacinthe."
-          }
         }
       ],
       "events": [],
@@ -11732,11 +11709,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000713274,
-      "msg": "Ajout témoin sur Jean Baptiste Albert JONOT",
-      "via": ""
-    },
-    {
       "ts": 1797000717547,
       "msg": "Profession relevée sur acte de Jean Baptiste Albert JONOT",
       "via": ""
@@ -13844,6 +13816,11 @@
       "ts": 1797421286730,
       "msg": "Suggestion acceptée : acte de Marie Clémentine DUPONT",
       "via": "Muse"
+    },
+    {
+      "ts": 1797421494170,
+      "msg": "Suppression acte sur Marie Clémentine DUPONT",
+      "via": ""
     }
   ],
   "ageMargin": 1,
