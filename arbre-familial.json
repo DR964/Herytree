@@ -7600,6 +7600,39 @@
             "marginal": "Mariage dissous par jugement du tribunal civil de Reims du 8 janvier 1947.",
             "transcr": "Mariage de Pierre Albert Caillet (23 ans, né le 3 juillet 1914 à Chenay) avec Paulette Victoria Aline Butard, célébré le 8 janvier 1938 à Saint-Thierry. Mariage d'après la mention marginale sur son acte de naissance du 3 juillet 1914 à Chenay ; mariage dissous par jugement du tribunal civil de Reims du 8 janvier 1947."
           }
+        },
+        {
+          "id": "DOC_1797422136551_rpkn",
+          "title": "",
+          "category": "Acte de divorce / séparation",
+          "customCategory": "",
+          "date": "8 janvier 1947",
+          "place": "Reims (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Paulette Victoria Aline Butard",
+              "role": "Conjointe",
+              "relation": "épouse",
+              "notes": "Mariage célébré le 8 janvier 1938 ; divorce prononcé le 8 janvier 1947.",
+              "externalId": "EXT_1797422136551_0yi6"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "marginal": "Divorce transcrit le 14 mai 1947 en marge de l'acte de naissance du 3 juillet 1914 à Chenay.",
+            "transcr": "Divorce d'avec Paulette Victoria Aline Butard prononcé par le tribunal civil de Reims le 8 janvier 1947, transcrit le 14 mai 1947 en marge de son acte de naissance du 3 juillet 1914 à Chenay ; mariage célébré le 8 janvier 1938."
+          }
         }
       ],
       "events": [],
@@ -12652,6 +12685,10 @@
     {
       "id": "EXT_1797422118799_8znj",
       "name": "Gaston Camus"
+    },
+    {
+      "id": "EXT_1797422136551_0yi6",
+      "name": "Paulette Victoria Aline Butard"
     }
   ],
   "geoCache": {
@@ -12878,11 +12915,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797001830837,
-      "msg": "Profession relevée sur acte de Marie Félicie Joséphine CAILLET",
-      "via": ""
-    },
     {
       "ts": 1797001831625,
       "msg": "Mise à jour de l’arbre familial",
@@ -14988,6 +15020,11 @@
     {
       "ts": 1797422118799,
       "msg": "Suggestion acceptée : acte de Thérèse CAILLET",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797422136552,
+      "msg": "Suggestion acceptée : acte de Pierre Albert CAILLET",
       "via": "Muse"
     }
   ],
