@@ -11640,11 +11640,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000603590,
-      "msg": "Modification given de Marguerite",
-      "via": ""
-    },
-    {
       "ts": 1797000603980,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -13752,6 +13747,11 @@
       "msg": "Détails d’acte de Jean Pierre Marie Antoine CAILLET",
       "via": "",
       "n": 3
+    },
+    {
+      "ts": 1797383807401,
+      "msg": "Mise à jour de l’arbre familial",
+      "via": ""
     }
   ],
   "ageMargin": 1,
