@@ -7399,6 +7399,43 @@
               "birth": "03/07/1914 à 13h"
             }
           }
+        },
+        {
+          "id": "DOC_1797422003979_iv33",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "8 janvier 1938",
+          "place": "Saint-Thierry (51)",
+          "url": "",
+          "spouseId": "I16",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Paulette Victoria Aline Butard",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1797422003979_89tn"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "age": "23 ans",
+              "birth": "3 juillet 1914 à Chenay",
+              "status": "époux"
+            },
+            "c": {
+              "status": "épouse"
+            },
+            "mil": {},
+            "marginal": "Mariage dissous par jugement du tribunal civil de Reims du 8 janvier 1947.",
+            "transcr": "Mariage de Pierre Albert Caillet (23 ans, né le 3 juillet 1914 à Chenay) avec Paulette Victoria Aline Butard, célébré le 8 janvier 1938 à Saint-Thierry. Mariage d'après la mention marginale sur son acte de naissance du 3 juillet 1914 à Chenay ; mariage dissous par jugement du tribunal civil de Reims du 8 janvier 1947."
+          }
         }
       ],
       "events": [],
@@ -7425,7 +7462,46 @@
       "occu": "",
       "note": "MARIAGE : 8/01/1938 à St Thierry\nDIVORCE : 03/01/1947 par le tribunal de Reims",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797422003979_iv33",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "8 janvier 1938",
+          "place": "Saint-Thierry (51)",
+          "url": "",
+          "spouseId": "I15",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Paulette Victoria Aline Butard",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1797422003979_89tn"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "age": "23 ans",
+              "birth": "3 juillet 1914 à Chenay",
+              "status": "époux"
+            },
+            "c": {
+              "status": "épouse"
+            },
+            "mil": {},
+            "marginal": "Mariage dissous par jugement du tribunal civil de Reims du 8 janvier 1947.",
+            "transcr": "Mariage de Pierre Albert Caillet (23 ans, né le 3 juillet 1914 à Chenay) avec Paulette Victoria Aline Butard, célébré le 8 janvier 1938 à Saint-Thierry. Mariage d'après la mention marginale sur son acte de naissance du 3 juillet 1914 à Chenay ; mariage dissous par jugement du tribunal civil de Reims du 8 janvier 1947."
+          },
+          "_mirrorOfPersonId": "I15"
+        }
+      ],
       "events": [],
       "famc": "",
       "fams": [
@@ -11755,6 +11831,10 @@
     {
       "id": "EXT_1797421984266_jig6",
       "name": "Jean-Marie Désiré Quarré"
+    },
+    {
+      "id": "EXT_1797422003979_89tn",
+      "name": "Paulette Victoria Aline Butard"
     }
   ],
   "geoCache": {
@@ -11981,12 +12061,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797001685636,
-      "msg": "Modification acte de Marie Félicie Joséphine CAILLET",
-      "via": "",
-      "n": 2
-    },
     {
       "ts": 1797001686764,
       "msg": "Mise à jour de l’arbre familial",
@@ -14093,6 +14167,11 @@
     {
       "ts": 1797421984266,
       "msg": "Suggestion acceptée : acte de Adelle Eugénie ECART",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797422003979,
+      "msg": "Suggestion acceptée : acte de Pierre Albert CAILLET",
       "via": "Muse"
     }
   ],
