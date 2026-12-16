@@ -6964,7 +6964,7 @@
       "sex": "F",
       "birt": {
         "date": "10/11/1837",
-        "place": "Chenay"
+        "place": "Chenay, Marne, France"
       },
       "deat": {
         "status": false,
@@ -13994,9 +13994,10 @@
       "via": ""
     },
     {
-      "ts": 1797421917257,
+      "ts": 1797421919784,
       "msg": "Modification birt.place de Marie Cécile Honorine GRIGNON",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
