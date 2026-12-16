@@ -7857,6 +7857,45 @@
           "mediaType": "url",
           "dataUrl": "",
           "_mirrorOfPersonId": "I20"
+        },
+        {
+          "id": "DOC_1797422022459_xxow",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "16 février 1874",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Clovis Disant",
+              "role": "Père",
+              "relation": "père",
+              "notes": "Nom dans les données : Disant. L'arbre affiche « Clovis DISTANT ».",
+              "externalId": "EXT_1797422022459_o348"
+            },
+            {
+              "personId": "",
+              "name": "Francine Rosalie Petit",
+              "role": "Mère",
+              "relation": "mère",
+              "externalId": "EXT_1797422022459_b7cg"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "transcr": "Née le 16 février 1874 à Chenay, fille de Clovis Disant et de Francine Rosalie Petit. Date et lieu de naissance d'après son acte de mariage du 3 juillet 1894 à Chenay (acte n°3, registre 2 E 163/12)."
+          }
         }
       ],
       "events": [],
@@ -11873,6 +11912,14 @@
     {
       "id": "EXT_1797422018542_wkhc",
       "name": "Francine Rosalie Petit"
+    },
+    {
+      "id": "EXT_1797422022459_o348",
+      "name": "Clovis Disant"
+    },
+    {
+      "id": "EXT_1797422022459_b7cg",
+      "name": "Francine Rosalie Petit"
     }
   ],
   "geoCache": {
@@ -12099,11 +12146,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797001707169,
-      "msg": "Modification acte de Marie Félicie Joséphine CAILLET",
-      "via": ""
-    },
     {
       "ts": 1797001708083,
       "msg": "Mise à jour de l’arbre familial",
@@ -14210,6 +14252,11 @@
     {
       "ts": 1797422018542,
       "msg": "Suggestion acceptée : acte de Clovis DISTANT",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797422022459,
+      "msg": "Suggestion acceptée : acte de Julia Mathilde DISTANT",
       "via": "Muse"
     }
   ],
