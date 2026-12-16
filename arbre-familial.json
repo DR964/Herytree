@@ -6779,7 +6779,8 @@
           "det": {
             "s": {
               "birth": "10 juin 1806 à Sarcy",
-              "fatherDead": true
+              "fatherDead": true,
+              "age": "2"
             },
             "c": {
               "birth": "19 août 1809 à Bouleuse",
@@ -7448,7 +7449,8 @@
           "det": {
             "s": {
               "birth": "10 juin 1806 à Sarcy",
-              "fatherDead": true
+              "fatherDead": true,
+              "age": "2"
             },
             "c": {
               "birth": "19 août 1809 à Bouleuse",
@@ -11638,11 +11640,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000595116,
-      "msg": "Ajout d'un proche (mother) à Jean Baptiste Albert JONOT",
-      "via": ""
-    },
-    {
       "ts": 1797000603590,
       "msg": "Modification given de Marguerite",
       "via": ""
@@ -13748,6 +13745,11 @@
     {
       "ts": 1797383400542,
       "msg": "Suppression relation F9",
+      "via": ""
+    },
+    {
+      "ts": 1797383799190,
+      "msg": "Détails d’acte de Jean Pierre Marie Antoine CAILLET",
       "via": ""
     }
   ],
