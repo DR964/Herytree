@@ -6451,7 +6451,63 @@
       "occu": "",
       "note": "Recensement de Tinqueux 1946 (ménage n° 37) : Thérèse Caillet, née en 1916, épouse de Gastien Camus.",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797422118799_stqc",
+          "title": "",
+          "category": "Recensement",
+          "customCategory": "",
+          "date": "1946",
+          "place": "Tinqueux (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Henri Caillet",
+              "role": "Chef de ménage",
+              "age": "65 ans",
+              "occupation": "bûcheron",
+              "residence": "maison 28, ménage 37, route de Champigny, Tinqueux",
+              "relation": "père",
+              "birth": "né en 1881",
+              "externalId": "EXT_1797422118799_y1vc"
+            },
+            {
+              "personId": "",
+              "name": "Gaston Camus",
+              "role": "Gendre",
+              "age": "36 ans",
+              "occupation": "manoeuvre",
+              "residence": "maison 28, ménage 37, route de Champigny, Tinqueux",
+              "relation": "époux",
+              "birth": "né en 1910",
+              "externalId": "EXT_1797422118799_8znj"
+            }
+          ],
+          "subjectOccupation": "sans profession",
+          "spouseOccupation": "",
+          "householdAddress": "maison 28, ménage 37, route de Champigny, Tinqueux",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "age": "30 ans",
+              "birth": "née en 1916",
+              "residence": "maison 28, ménage 37, route de Champigny, Tinqueux",
+              "status": "fille, mariée, sans profession",
+              "relation": "fille"
+            },
+            "c": {},
+            "mil": {},
+            "cote": "122 M 423",
+            "lodging": "maison 28, ménage 37",
+            "head": "Henri Caillet",
+            "transcr": "Recensement de Tinqueux 1946, cote 122 M 423, maison 28, ménage 37, route de Champigny. Thérèse Caillet, fille du chef de ménage Henri Caillet (né en 1881, bûcheron), née en 1916 d'après le recensement, sans profession ; Gaston Camus, gendre, né en 1910, manoeuvre."
+          }
+        }
+      ],
       "events": [],
       "famc": "F500112",
       "fams": [
@@ -12588,6 +12644,14 @@
     {
       "id": "EXT_1797422091036_2314",
       "name": "Thérèse Caillet"
+    },
+    {
+      "id": "EXT_1797422118799_y1vc",
+      "name": "Henri Caillet"
+    },
+    {
+      "id": "EXT_1797422118799_8znj",
+      "name": "Gaston Camus"
     }
   ],
   "geoCache": {
@@ -12814,11 +12878,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797001826454,
-      "msg": "Ajout témoin sur Marie Félicie Joséphine CAILLET",
-      "via": ""
-    },
     {
       "ts": 1797001830837,
       "msg": "Profession relevée sur acte de Marie Félicie Joséphine CAILLET",
@@ -14924,6 +14983,11 @@
     {
       "ts": 1797422091037,
       "msg": "Suggestion acceptée : acte de Gastien CAMUS",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797422118799,
+      "msg": "Suggestion acceptée : acte de Thérèse CAILLET",
       "via": "Muse"
     }
   ],
