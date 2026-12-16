@@ -7908,7 +7908,41 @@
       "occu": "",
       "note": "a un frère : Achille Disant (1833/34), reçeveur d'octroi à Soisson",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797422018542_nbwl",
+          "title": "",
+          "category": "Acte de décès",
+          "customCategory": "",
+          "date": "28 septembre 1891",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Francine Rosalie Petit",
+              "role": "Conjoint(e)",
+              "occupation": "aubergiste",
+              "residence": "Chenay (51)",
+              "relation": "épouse",
+              "externalId": "EXT_1797422018542_wkhc"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "transcr": "Décédé le 28 septembre 1891 à Chenay, époux de Francine Rosalie Petit, aubergiste. Date et lieu de décès d'après l'acte de mariage de sa fille Julia Mathilde Disant, le 3 juillet 1894 à Chenay."
+          }
+        }
+      ],
       "events": [],
       "famc": "",
       "fams": [
@@ -11835,6 +11869,10 @@
     {
       "id": "EXT_1797422003979_89tn",
       "name": "Paulette Victoria Aline Butard"
+    },
+    {
+      "id": "EXT_1797422018542_wkhc",
+      "name": "Francine Rosalie Petit"
     }
   ],
   "geoCache": {
@@ -12061,11 +12099,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797001686764,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
     {
       "ts": 1797001707169,
       "msg": "Modification acte de Marie Félicie Joséphine CAILLET",
@@ -14172,6 +14205,11 @@
     {
       "ts": 1797422003979,
       "msg": "Suggestion acceptée : acte de Pierre Albert CAILLET",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797422018542,
+      "msg": "Suggestion acceptée : acte de Clovis DISTANT",
       "via": "Muse"
     }
   ],
