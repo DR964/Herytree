@@ -9336,7 +9336,7 @@
         "F121"
       ],
       "id": "I314",
-      "given": "Hyacinthe",
+      "given": "Apauline",
       "surname": "",
       "sex": "F"
     }
@@ -11709,12 +11709,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000674745,
-      "msg": "Modification surname de Marguerite Mélanie JUIART",
-      "via": "",
-      "n": 3
-    },
-    {
       "ts": 1797000677399,
       "msg": "Modification surname de Marguerite Mélanie JUIART VUIART",
       "via": ""
@@ -13822,6 +13816,11 @@
       "ts": 1797383853169,
       "msg": "Suggestion acceptée : famille de Muse",
       "via": "Muse"
+    },
+    {
+      "ts": 1797383867954,
+      "msg": "Modification given de Apauline",
+      "via": ""
     }
   ],
   "ageMargin": 1,
