@@ -6911,6 +6911,44 @@
             "decl": "23 août 1832",
             "transcr": "Parents : Jean Pierre Marie Antoine Caillet, charpentier, et Marie Clémentine Dupont. Acte rédigé le 23/08/1832."
           }
+        },
+        {
+          "id": "DOC_1797421750073_y7h4",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "22 février 1859",
+          "place": "Chenay (51)",
+          "url": "https://archives.marne.fr/ark:/86869/5v3swjmcq6gf/eb24ebfc-d10b-4cab-b862-b539d58d18b5",
+          "spouseId": "I9",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Marie Cécile Honorine Grignon",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1797421750073_6xvr"
+            }
+          ],
+          "subjectOccupation": "charpentier",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "age": "26 ans",
+              "birth": "22 août 1832 à Bouleuse"
+            },
+            "c": {
+              "birth": "10 novembre 1837 à Chenay"
+            },
+            "mil": {},
+            "num": "1",
+            "cote": "2 E 163/8",
+            "consent": "Parents de l'épouse présents et consentants",
+            "transcr": "Époux 26 ans, charpentier, né le 22/08/1832 à Bouleuse ; épouse née le 10/11/1837 à Chenay, fille de Jean Toussaint Grignon et Marie Jeanne Martin, présents. Témoin : Jean Louis Théophile Grignon, 22 ans, instituteur à Montigny-sur-Vesle, frère de l'épouse."
+          }
         }
       ],
       "events": [],
@@ -6937,7 +6975,47 @@
       "occu": "Vigneronne",
       "note": "A un frère Jean Lucie Théophile Grignon (1833/34) instituteur à la retraite, habitant de Montigny sur Vesle\nMère d'Ernest Théophile Caillet : acte de naissance d'Ernest Théophile, Chenay, registre 2 E 163/9, acte n° 1 du 27 janvier 1864, Archives départementales de la Marne.",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797421750073_y7h4",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "22 février 1859",
+          "place": "Chenay (51)",
+          "url": "https://archives.marne.fr/ark:/86869/5v3swjmcq6gf/eb24ebfc-d10b-4cab-b862-b539d58d18b5",
+          "spouseId": "I8",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Marie Cécile Honorine Grignon",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1797421750073_6xvr"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "charpentier",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "age": "26 ans",
+              "birth": "22 août 1832 à Bouleuse"
+            },
+            "c": {
+              "birth": "10 novembre 1837 à Chenay"
+            },
+            "mil": {},
+            "num": "1",
+            "cote": "2 E 163/8",
+            "consent": "Parents de l'épouse présents et consentants",
+            "transcr": "Époux 26 ans, charpentier, né le 22/08/1832 à Bouleuse ; épouse née le 10/11/1837 à Chenay, fille de Jean Toussaint Grignon et Marie Jeanne Martin, présents. Témoin : Jean Louis Théophile Grignon, 22 ans, instituteur à Montigny-sur-Vesle, frère de l'épouse."
+          },
+          "_mirrorOfPersonId": "I8"
+        }
+      ],
       "events": [],
       "famc": "",
       "fams": [
@@ -11510,6 +11588,10 @@
     {
       "id": "EXT_1797330789191_1qz",
       "name": "Auguste Rothier"
+    },
+    {
+      "id": "EXT_1797421750073_6xvr",
+      "name": "Marie Cécile Honorine Grignon"
     }
   ],
   "geoCache": {
@@ -13845,9 +13927,10 @@
       "via": ""
     },
     {
-      "ts": 1797421734033,
+      "ts": 1797421750074,
       "msg": "Suggestion acceptée : acte de Toussaint Antoine CAILLET",
-      "via": "Muse"
+      "via": "Muse",
+      "n": 2
     }
   ],
   "ageMargin": 1,
