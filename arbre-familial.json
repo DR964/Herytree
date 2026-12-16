@@ -9733,7 +9733,44 @@
       "occu": "",
       "note": "Acte de naissance : Paris 14e, acte n° 4412 du 20 juillet 1892. Né le 20/07/1892 à 123 boulevard de Port-Royal, fils de Louise Eugénie Bagary, sans père déclaré.",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797422182153_k5i6",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "20 juillet 1892",
+          "place": "Paris 14e",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Louise Eugénie Bagary",
+              "role": "Mère",
+              "age": "environ 26 ans",
+              "relation": "mère",
+              "birth": "née vers 1866",
+              "notes": "Nom tel qu'écrit sur l'acte : Louise Eugénie. La fiche rattache Louise Emilie Bagary comme mère.",
+              "externalId": "EXT_1797422182153_llmh"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "123 boulevard de Port-Royal, Paris 14e",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "4412",
+            "birthDate": "20 juillet 1892",
+            "transcr": "Né le 20 juillet 1892 à Paris 14e, 123 boulevard de Port-Royal, acte n°4412 du 20 juillet 1892, fils de Louise Eugénie Bagary (environ 26 ans, nom tel qu'écrit sur l'acte), sans père déclaré."
+          }
+        }
+      ],
       "events": [],
       "famc": "F115",
       "fams": []
@@ -12689,6 +12726,10 @@
     {
       "id": "EXT_1797422136551_0yi6",
       "name": "Paulette Victoria Aline Butard"
+    },
+    {
+      "id": "EXT_1797422182153_llmh",
+      "name": "Louise Eugénie Bagary"
     }
   ],
   "geoCache": {
@@ -12915,11 +12956,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797001831625,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
     {
       "ts": 1797001842247,
       "msg": "Ajout témoin sur Marie Félicie Joséphine CAILLET",
@@ -15025,6 +15061,11 @@
     {
       "ts": 1797422136552,
       "msg": "Suggestion acceptée : acte de Pierre Albert CAILLET",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797422182153,
+      "msg": "Suggestion acceptée : acte de Eugène BAGARY",
       "via": "Muse"
     }
   ],
