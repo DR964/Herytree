@@ -6770,7 +6770,7 @@
           "url": "https://archives.marne.fr/ark:/86869/ch4glqs7vfnp/085cb3cf-7f47-4583-82eb-1488748f4edc",
           "spouseId": "I19",
           "witnesses": [],
-          "subjectOccupation": "",
+          "subjectOccupation": "Charpentier",
           "spouseOccupation": "",
           "householdAddress": "",
           "note": "Suggéré par Muse",
@@ -7441,7 +7441,7 @@
           "spouseId": "I7",
           "witnesses": [],
           "subjectOccupation": "",
-          "spouseOccupation": "",
+          "spouseOccupation": "Charpentier",
           "householdAddress": "",
           "note": "Suggéré par Muse",
           "mediaType": "url",
@@ -11640,11 +11640,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000603980,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797000612141,
       "msg": "Modification given de Marguerite Mélanie",
       "via": ""
@@ -13751,6 +13746,11 @@
     {
       "ts": 1797383807401,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797383812770,
+      "msg": "Modification acte de Jean Pierre Marie Antoine CAILLET",
       "via": ""
     }
   ],
