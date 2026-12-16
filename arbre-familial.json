@@ -6963,7 +6963,7 @@
       "surname": "Grignon",
       "sex": "F",
       "birt": {
-        "date": "1837/38 ou 1832/33",
+        "date": "10/11/1837",
         "place": ""
       },
       "deat": {
@@ -11886,11 +11886,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000960064,
-      "msg": "Profession relevée sur acte de Marie Alphonsine CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797000960742,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -13997,6 +13992,11 @@
       "ts": 1797421865161,
       "msg": "Suggestion acceptée : famille de Muse",
       "via": "Muse"
+    },
+    {
+      "ts": 1797421908115,
+      "msg": "Modification birt.date de Marie Cécile Honorine GRIGNON",
+      "via": ""
     }
   ],
   "ageMargin": 1,
