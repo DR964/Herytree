@@ -11709,11 +11709,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000693228,
-      "msg": "Modification birt.date de Marguerite Mélanie JUIART VUIART",
-      "via": ""
-    },
-    {
       "ts": 1797000693870,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -13820,6 +13815,11 @@
     {
       "ts": 1797383980986,
       "msg": "Modification surname de Apauline FAUTREZ",
+      "via": ""
+    },
+    {
+      "ts": 1797383981956,
+      "msg": "Fiche enregistrée",
       "via": ""
     }
   ],
