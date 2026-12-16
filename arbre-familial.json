@@ -9687,7 +9687,44 @@
       "occu": "",
       "note": "Acte de naissance : Paris 14e, acte n° 2481 du 22 mai 1888. Née le 20/05/1888 à 47 rue du Faubourg-Saint-Jacques, fille de Louise Bagary, sans père déclaré.",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797422201417_h069",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "20 mai 1888",
+          "place": "Paris 14e",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Louise Emilie Bagary",
+              "role": "Mère",
+              "age": "environ 21 ans",
+              "relation": "mère",
+              "birth": "née en 1866",
+              "externalId": "EXT_1797422201417_e7sg"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "47 rue du Faubourg-Saint-Jacques, Paris 14e",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "2481",
+            "birthDate": "20 mai 1888",
+            "decl": "22 mai 1888",
+            "transcr": "Née le 20 mai 1888 à Paris 14e, 47 rue du Faubourg-Saint-Jacques, acte n°2481 du 22 mai 1888, fille de Louise Emilie Bagary (environ 21 ans), sans père déclaré."
+          }
+        }
+      ],
       "events": [],
       "famc": "F115",
       "fams": []
@@ -12770,6 +12807,10 @@
     {
       "id": "EXT_1797422190873_fv2y",
       "name": "Louise Emilie Bagary"
+    },
+    {
+      "id": "EXT_1797422201417_e7sg",
+      "name": "Louise Emilie Bagary"
     }
   ],
   "geoCache": {
@@ -12996,11 +13037,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797001850260,
-      "msg": "Profession relevée sur acte de Marie Félicie Joséphine CAILLET",
-      "via": ""
-    },
     {
       "ts": 1797001879411,
       "msg": "Modification birt.date de Marie Félicie Joséphine CAILLET",
@@ -15106,6 +15142,11 @@
     {
       "ts": 1797422190873,
       "msg": "Suggestion acceptée : acte de Eugénie BAGARY",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797422201417,
+      "msg": "Suggestion acceptée : acte de Alice BAGARY",
       "via": "Muse"
     }
   ],
