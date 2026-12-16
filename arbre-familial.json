@@ -8983,6 +8983,84 @@
               "withParents": "oui"
             }
           }
+        },
+        {
+          "id": "DOC_1797422059093_otl4",
+          "title": "",
+          "category": "Autre",
+          "customCategory": "Publications de mariage",
+          "date": "23 octobre 1887",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Marie Paul Eugène Charlogne",
+              "role": "Conjoint",
+              "age": "26 ans",
+              "occupation": "jardinier",
+              "residence": "Merfy (51)",
+              "relation": "futur époux",
+              "notes": "Nom dans les données : Charlogne. L'arbre affiche « Marie Paul Eugène CHARTOGNE ».",
+              "externalId": "EXT_1797422059093_e4oe"
+            },
+            {
+              "personId": "",
+              "name": "Alexandre Caillet",
+              "role": "Père",
+              "occupation": "charron",
+              "residence": "Chenay (51)",
+              "relation": "père",
+              "externalId": "EXT_1797422059093_1naj"
+            },
+            {
+              "personId": "",
+              "name": "Joséphine Claire Léonie Herbillon",
+              "role": "Mère",
+              "occupation": "sans profession",
+              "residence": "Chenay (51)",
+              "relation": "mère",
+              "externalId": "EXT_1797422059093_fxg8"
+            },
+            {
+              "personId": "",
+              "name": "Jean Pierre Oscar Charlogne",
+              "role": "Beau-père",
+              "occupation": "jardinier",
+              "residence": "Merfy (51)",
+              "relation": "beau-père",
+              "notes": "Nom dans les données : Charlogne. L'arbre affiche « Jean Pierre Oscar CHARTOGNE ».",
+              "externalId": "EXT_1797422059093_9jht"
+            },
+            {
+              "personId": "",
+              "name": "Marie Victoire Dubois",
+              "role": "Belle-mère",
+              "occupation": "sans profession",
+              "residence": "Merfy (51)",
+              "relation": "belle-mère",
+              "externalId": "EXT_1797422059093_0lf4"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "age": "20 ans",
+              "residence": "Chenay (51)",
+              "status": "future épouse"
+            },
+            "c": {},
+            "mil": {},
+            "num": "3 et 4",
+            "cote": "registre 2 E 163/11",
+            "transcr": "Publications de mariage les dimanches 23 et 30 octobre 1887 à Chenay, actes n°3 et 4 du registre 2 E 163/11. Future épouse : Anastasie Honorine Caillet, 20 ans, domiciliée à Chenay, fille d'Alexandre Caillet et de Joséphine Claire Léonie Herbillon. Futur époux : Marie Paul Eugène Charlogne, 26 ans, jardinier, domicilié à Merfy, fils de Jean Pierre Oscar Charlogne et de Marie Victoire Dubois. Mariage célébré le 8 novembre 1887 à Chenay."
+          }
         }
       ],
       "events": [],
@@ -12306,6 +12384,26 @@
     {
       "id": "EXT_1797422053482_hfb7",
       "name": "Adelle Eugénie Ecart"
+    },
+    {
+      "id": "EXT_1797422059093_e4oe",
+      "name": "Marie Paul Eugène Charlogne"
+    },
+    {
+      "id": "EXT_1797422059093_1naj",
+      "name": "Alexandre Caillet"
+    },
+    {
+      "id": "EXT_1797422059093_fxg8",
+      "name": "Joséphine Claire Léonie Herbillon"
+    },
+    {
+      "id": "EXT_1797422059093_9jht",
+      "name": "Jean Pierre Oscar Charlogne"
+    },
+    {
+      "id": "EXT_1797422059093_0lf4",
+      "name": "Marie Victoire Dubois"
     }
   ],
   "geoCache": {
@@ -12532,12 +12630,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797001763804,
-      "msg": "Modification birt.date de Séverin Louis Emile MANACHE",
-      "via": "",
-      "n": 2
-    },
     {
       "ts": 1797001779450,
       "msg": "Modification birt.place de Séverin Louis Emile MANACHE",
@@ -14643,6 +14735,11 @@
     {
       "ts": 1797422053483,
       "msg": "Suggestion acceptée : acte de Clément Toussaint CAILLET",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797422059093,
+      "msg": "Suggestion acceptée : acte de Anastasie Honorine CAILLET",
       "via": "Muse"
     }
   ],
