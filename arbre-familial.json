@@ -9337,7 +9337,7 @@
       ],
       "id": "I314",
       "given": "Apauline",
-      "surname": "",
+      "surname": "Fautrez",
       "sex": "F"
     }
   },
@@ -11709,11 +11709,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000677399,
-      "msg": "Modification surname de Marguerite Mélanie JUIART VUIART",
-      "via": ""
-    },
-    {
       "ts": 1797000693228,
       "msg": "Modification birt.date de Marguerite Mélanie JUIART VUIART",
       "via": ""
@@ -13820,6 +13815,11 @@
     {
       "ts": 1797383867954,
       "msg": "Modification given de Apauline",
+      "via": ""
+    },
+    {
+      "ts": 1797383980986,
+      "msg": "Modification surname de Apauline FAUTREZ",
       "via": ""
     }
   ],
