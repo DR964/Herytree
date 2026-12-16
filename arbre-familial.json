@@ -7418,7 +7418,7 @@
       "surname": "Dupont",
       "sex": "F",
       "birt": {
-        "date": "entre 1789 et 1817",
+        "date": "",
         "place": ""
       },
       "deat": {
@@ -11709,11 +11709,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000717547,
-      "msg": "Profession relevée sur acte de Jean Baptiste Albert JONOT",
-      "via": ""
-    },
-    {
       "ts": 1797000722122,
       "msg": "Ajout témoin sur Jean Baptiste Albert JONOT",
       "via": ""
@@ -13820,6 +13815,11 @@
     {
       "ts": 1797421494170,
       "msg": "Suppression acte sur Marie Clémentine DUPONT",
+      "via": ""
+    },
+    {
+      "ts": 1797421526332,
+      "msg": "Modification birt.date de Marie Clémentine DUPONT",
       "via": ""
     }
   ],
