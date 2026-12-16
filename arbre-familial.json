@@ -8485,7 +8485,41 @@
       "occu": "",
       "note": "",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797421984266_4kxh",
+          "title": "",
+          "category": "Acte de décès",
+          "customCategory": "",
+          "date": "5 novembre 1880",
+          "place": "",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Jean-Marie Désiré Quarré",
+              "role": "Conjoint(e)",
+              "occupation": "vigneron",
+              "residence": "Prouilly (51)",
+              "relation": "époux",
+              "externalId": "EXT_1797421984266_jig6"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "transcr": "Adelle-Eugénie Ecart, épouse de Jean-Marie Désiré Quarré, vigneron à Prouilly, décédée le 5 novembre 1880 (lieu non confirmé, référence d'acte à retrouver)."
+          }
+        }
+      ],
       "events": [],
       "famc": "",
       "fams": [
@@ -11717,6 +11751,10 @@
     {
       "id": "EXT_1797421970979_95by",
       "name": "Joséphine Claire Léonie Herbillon"
+    },
+    {
+      "id": "EXT_1797421984266_jig6",
+      "name": "Jean-Marie Désiré Quarré"
     }
   ],
   "geoCache": {
@@ -11943,11 +11981,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797001671251,
-      "msg": "Ajout d'un acte sur la fiche de Marie Félicie Joséphine CAILLET",
-      "via": ""
-    },
     {
       "ts": 1797001685636,
       "msg": "Modification acte de Marie Félicie Joséphine CAILLET",
@@ -14055,6 +14088,11 @@
     {
       "ts": 1797421970980,
       "msg": "Suggestion acceptée : acte de Aimé Louis Léon CAILLET",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797421984266,
+      "msg": "Suggestion acceptée : acte de Adelle Eugénie ECART",
       "via": "Muse"
     }
   ],
