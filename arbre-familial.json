@@ -6964,7 +6964,7 @@
       "sex": "F",
       "birt": {
         "date": "10/11/1837",
-        "place": ""
+        "place": "Chenay"
       },
       "deat": {
         "status": false,
@@ -11886,11 +11886,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000960742,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797000981807,
       "msg": "Ajout témoin sur Marie Alphonsine CAILLET",
       "via": ""
@@ -13996,6 +13991,11 @@
     {
       "ts": 1797421908115,
       "msg": "Modification birt.date de Marie Cécile Honorine GRIGNON",
+      "via": ""
+    },
+    {
+      "ts": 1797421917257,
+      "msg": "Modification birt.place de Marie Cécile Honorine GRIGNON",
       "via": ""
     }
   ],
