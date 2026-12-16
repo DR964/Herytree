@@ -7017,7 +7017,7 @@
         }
       ],
       "events": [],
-      "famc": "",
+      "famc": "F122",
       "fams": [
         "F5"
       ]
@@ -9445,6 +9445,56 @@
       "given": "Apauline",
       "surname": "Fautrez",
       "sex": "F"
+    },
+    "I315": {
+      "birt": {
+        "date": "",
+        "place": ""
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "",
+      "fams": [
+        "F122"
+      ],
+      "id": "I315",
+      "given": "Jean Toussaint",
+      "surname": "Grignon",
+      "sex": "M"
+    },
+    "I316": {
+      "birt": {
+        "date": "",
+        "place": ""
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "",
+      "fams": [
+        "F122"
+      ],
+      "id": "I316",
+      "given": "Marie Jeanne",
+      "surname": "Martin",
+      "sex": "F"
     }
   },
   "families": {
@@ -11530,6 +11580,23 @@
         "date": "",
         "place": ""
       }
+    },
+    "F122": {
+      "id": "F122",
+      "husb": "I315",
+      "wife": "I316",
+      "children": [
+        "I9"
+      ],
+      "unionType": "marriage",
+      "marr": {
+        "date": "",
+        "place": ""
+      },
+      "div": {
+        "date": "",
+        "place": ""
+      }
     }
   },
   "externalWitnesses": [
@@ -11818,12 +11885,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797000951519,
-      "msg": "Ajout témoin sur Marie Alphonsine CAILLET",
-      "via": "",
-      "n": 4
-    },
     {
       "ts": 1797000960064,
       "msg": "Profession relevée sur acte de Marie Alphonsine CAILLET",
@@ -13931,6 +13992,11 @@
       "msg": "Suggestion acceptée : acte de Toussaint Antoine CAILLET",
       "via": "Muse",
       "n": 2
+    },
+    {
+      "ts": 1797421865161,
+      "msg": "Suggestion acceptée : famille de Muse",
+      "via": "Muse"
     }
   ],
   "ageMargin": 1,
