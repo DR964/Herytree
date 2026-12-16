@@ -6804,7 +6804,7 @@
     },
     "I8": {
       "id": "I8",
-      "given": "Toussaint ",
+      "given": "Toussaint Antoine",
       "surname": "Caillet",
       "sex": "M",
       "birt": {
@@ -11709,11 +11709,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000806897,
-      "msg": "Profession relevée sur acte de Marie Alphonsine CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797000807931,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -13819,6 +13814,11 @@
     {
       "ts": 1797421716280,
       "msg": "Modification given de Toussaint CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797421718890,
+      "msg": "Modification given de Toussaint Antoine CAILLET",
       "via": ""
     }
   ],
