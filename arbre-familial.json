@@ -6804,7 +6804,7 @@
     },
     "I8": {
       "id": "I8",
-      "given": "Toussaint \"Jean Marie\" Ant",
+      "given": "Toussaint ",
       "surname": "Caillet",
       "sex": "M",
       "birt": {
@@ -11709,11 +11709,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000803251,
-      "msg": "Ajout témoin sur Marie Alphonsine CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797000806897,
       "msg": "Profession relevée sur acte de Marie Alphonsine CAILLET",
       "via": ""
@@ -13819,6 +13814,11 @@
     {
       "ts": 1797421712965,
       "msg": "Modification given de Toussaint \"Jean Marie\" Ant CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797421716280,
+      "msg": "Modification given de Toussaint CAILLET",
       "via": ""
     }
   ],
