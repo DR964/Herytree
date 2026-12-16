@@ -10092,6 +10092,48 @@
             "mil": {},
             "transcr": "Né le 1er avril 1843 à Gentilly, fils de Louis Jean Baptiste Bagary (né en 1808) et de Marie Joséphine Collet (née vers 1806)."
           }
+        },
+        {
+          "id": "DOC_1797422252321_c191",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "1 avril 1843",
+          "place": "Gentilly (94)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Louis Jean Baptiste Bagary",
+              "role": "Père",
+              "age": "environ 35 ans",
+              "relation": "père",
+              "birth": "né en 1808",
+              "externalId": "EXT_1797422252321_5nsj"
+            },
+            {
+              "personId": "",
+              "name": "Marie Joséphine Collet",
+              "role": "Mère",
+              "age": "environ 37 ans",
+              "relation": "mère",
+              "birth": "née vers 1806",
+              "externalId": "EXT_1797422252321_kb33"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "transcr": "Né le 1er avril 1843 à Gentilly, fils de Louis Jean Baptiste Bagary (né en 1808) et de Marie Joséphine Collet (née vers 1806)."
+          }
         }
       ],
       "events": [],
@@ -13022,6 +13064,14 @@
     {
       "id": "EXT_1797422244250_myqc",
       "name": "Marie Joséphine Collet"
+    },
+    {
+      "id": "EXT_1797422252321_5nsj",
+      "name": "Louis Jean Baptiste Bagary"
+    },
+    {
+      "id": "EXT_1797422252321_kb33",
+      "name": "Marie Joséphine Collet"
     }
   ],
   "geoCache": {
@@ -15355,9 +15405,10 @@
       "via": "Muse"
     },
     {
-      "ts": 1797422244251,
+      "ts": 1797422252321,
       "msg": "Suggestion acceptée : acte de Victor Prosper BAGARY",
-      "via": "Muse"
+      "via": "Muse",
+      "n": 2
     }
   ],
   "ageMargin": 1,
