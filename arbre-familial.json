@@ -8371,6 +8371,83 @@
               "withParents": "oui"
             }
           }
+        },
+        {
+          "id": "DOC_1797422036967_p25a",
+          "title": "",
+          "category": "Autre",
+          "customCategory": "Publications de mariage",
+          "date": "10 novembre 1889",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Séverin Louis Émile Marache",
+              "role": "Conjoint",
+              "age": "29 ans",
+              "occupation": "cordonnier",
+              "residence": "Hermonville (51)",
+              "relation": "futur époux",
+              "notes": "Nom dans les données : Marache. L'arbre affiche « Séverin Louis Emile MANACHE ».",
+              "externalId": "EXT_1797422036967_hjiw"
+            },
+            {
+              "personId": "",
+              "name": "Alexandre Caillet",
+              "role": "Père",
+              "occupation": "charron",
+              "residence": "Chenay (51)",
+              "relation": "père",
+              "externalId": "EXT_1797422036967_51gd"
+            },
+            {
+              "personId": "",
+              "name": "Joséphine Claire Léonie Herbillon",
+              "role": "Mère",
+              "occupation": "sans profession",
+              "residence": "Chenay (51)",
+              "relation": "mère",
+              "externalId": "EXT_1797422036967_8b3o"
+            },
+            {
+              "personId": "",
+              "name": "Pacifique Firmin Marache",
+              "role": "Beau-père",
+              "occupation": "cordonnier",
+              "residence": "Hermonville (51)",
+              "relation": "beau-père",
+              "notes": "Nom dans les données : Pacifique Firmin Marache. L'arbre affiche « Pacifique Isidore MANACHE ».",
+              "externalId": "EXT_1797422036967_xol7"
+            },
+            {
+              "personId": "",
+              "name": "Elisa Eulalie Noël",
+              "role": "Belle-mère",
+              "residence": "Hermonville (51)",
+              "relation": "belle-mère",
+              "externalId": "EXT_1797422036967_748w"
+            }
+          ],
+          "subjectOccupation": "couturière",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "age": "27 ans",
+              "residence": "Chenay (51)",
+              "status": "future épouse, couturière"
+            },
+            "c": {},
+            "mil": {},
+            "num": "11 et 13",
+            "cote": "registre 2 E 163/11",
+            "transcr": "Publications de mariage les dimanches 10 et 17 novembre 1889 à Chenay, actes n°11 et 13 du registre 2 E 163/11. Future épouse : Marie Félicie Joséphine Caillet, 27 ans, couturière, domiciliée à Chenay, fille d'Alexandre Caillet et de Joséphine Claire Léonie Herbillon. Futur époux : Séverin Louis Émile Marache, 29 ans, cordonnier, domicilié à Hermonville, fils de Pacifique Firmin Marache et d'Elisa Eulalie Noël. Mariage célébré le 30 novembre 1889 à Chenay."
+          }
         }
       ],
       "events": [],
@@ -12015,6 +12092,26 @@
     {
       "id": "EXT_1797422032358_pfhg",
       "name": "Francine Rosalie Petit"
+    },
+    {
+      "id": "EXT_1797422036967_hjiw",
+      "name": "Séverin Louis Émile Marache"
+    },
+    {
+      "id": "EXT_1797422036967_51gd",
+      "name": "Alexandre Caillet"
+    },
+    {
+      "id": "EXT_1797422036967_8b3o",
+      "name": "Joséphine Claire Léonie Herbillon"
+    },
+    {
+      "id": "EXT_1797422036967_xol7",
+      "name": "Pacifique Firmin Marache"
+    },
+    {
+      "id": "EXT_1797422036967_748w",
+      "name": "Elisa Eulalie Noël"
     }
   ],
   "geoCache": {
@@ -12241,11 +12338,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797001721390,
-      "msg": "Modification acte de Marie Félicie Joséphine CAILLET",
-      "via": ""
-    },
     {
       "ts": 1797001722665,
       "msg": "Mise à jour de l’arbre familial",
@@ -14352,6 +14444,11 @@
     {
       "ts": 1797422032358,
       "msg": "Suggestion acceptée : acte de Ernest Théophile CAILLET",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797422036967,
+      "msg": "Suggestion acceptée : acte de Marie Félicie Joséphine CAILLET",
       "via": "Muse"
     }
   ],
