@@ -6797,8 +6797,7 @@
       "events": [],
       "famc": "F120",
       "fams": [
-        "F4",
-        "F9"
+        "F4"
       ]
     },
     "I8": {
@@ -7468,8 +7467,7 @@
       "events": [],
       "famc": "",
       "fams": [
-        "F4",
-        "F9"
+        "F4"
       ]
     },
     "I20": {
@@ -11009,21 +11007,6 @@
         "place": "Tribunal de Reims"
       }
     },
-    "F9": {
-      "id": "F9",
-      "husb": "I7",
-      "wife": "I19",
-      "children": [],
-      "unionType": "marriage",
-      "marr": {
-        "date": "",
-        "place": ""
-      },
-      "div": {
-        "date": "",
-        "place": ""
-      }
-    },
     "F10": {
       "id": "F10",
       "husb": "I20",
@@ -11654,11 +11637,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797000574577,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
     {
       "ts": 1797000595116,
       "msg": "Ajout d'un proche (mother) à Jean Baptiste Albert JONOT",
@@ -13766,6 +13744,11 @@
       "ts": 1797382417357,
       "msg": "Suggestion acceptée : famille de Muse",
       "via": "Muse"
+    },
+    {
+      "ts": 1797383400542,
+      "msg": "Suppression relation F9",
+      "via": ""
     }
   ],
   "ageMargin": 1,
