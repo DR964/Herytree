@@ -9230,6 +9230,58 @@
           "subjectOccupation": "",
           "spouseOccupation": "",
           "householdAddress": ""
+        },
+        {
+          "id": "DOC_1797422075166_cmef",
+          "title": "",
+          "category": "Fiche matricule",
+          "customCategory": "",
+          "date": "1 novembre 1866",
+          "place": "Gentilly (94)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Jean Louis Bagary",
+              "role": "Père",
+              "residence": "rue de Bicêtre, Gentilly",
+              "relation": "père",
+              "notes": "Nom tel qu'écrit sur la fiche matricule : Jean Louis Bagary. La fiche de l'arbre rattache Louis Jean Baptiste Bagary comme père.",
+              "externalId": "EXT_1797422075166_3bqo"
+            },
+            {
+              "personId": "",
+              "name": "Marie Joséphine Collot",
+              "role": "Mère",
+              "residence": "rue de Bicêtre, Gentilly",
+              "relation": "mère",
+              "notes": "Nom tel qu'écrit sur la fiche matricule : Marie Joséphine Collot. La fiche de l'arbre affiche « Marie Joséphine COLLOT OU CULLOT ».",
+              "externalId": "EXT_1797422075166_z5af"
+            }
+          ],
+          "subjectOccupation": "chandelier",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "birth": "29 novembre 1845 à Gentilly",
+              "residence": "rue de Bicêtre, Gentilly",
+              "status": "chandelier, 1 m 69, matricule 1613, tirage n° 80"
+            },
+            "c": {},
+            "mil": {
+              "num": "1613",
+              "corps": "99e de ligne, puis 1er bataillon de chasseurs à pied",
+              "taille": "1 m 69"
+            },
+            "num": "tirage n° 80",
+            "cote": "FRAD075 RM D4R1 0021, image 333",
+            "transcr": "Liste de tirage, cote FRAD075 RM D4R1 0021, image 333. Jules Germain Bagary, né le 29 novembre 1845 à Gentilly, chandelier, 1 m 69, domicilié rue de Bicêtre à Gentilly, matricule 1613, tirage n° 80. Fils de Jean Louis Bagary et de Marie Joséphine Collot, domiciliés rue de Bicêtre à Gentilly. 99e de ligne du 1er novembre au 31 décembre 1866, puis 1er bataillon de chasseurs à pied 1867-1868."
+          }
         }
       ],
       "events": [
@@ -12464,6 +12516,14 @@
     {
       "id": "EXT_1797422069414_sdno",
       "name": "Maria Amélie Denekre"
+    },
+    {
+      "id": "EXT_1797422075166_3bqo",
+      "name": "Jean Louis Bagary"
+    },
+    {
+      "id": "EXT_1797422075166_z5af",
+      "name": "Marie Joséphine Collot"
     }
   ],
   "geoCache": {
@@ -12690,11 +12750,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797001779942,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
     {
       "ts": 1797001799566,
       "msg": "Modification birt.place de Séverin Louis Emile MANACHE",
@@ -14800,6 +14855,11 @@
     {
       "ts": 1797422069414,
       "msg": "Suggestion acceptée : acte de Henri Justin Joseph BAGARY",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797422075166,
+      "msg": "Suggestion acceptée : acte de Jules Germain BAGARY",
       "via": "Muse"
     }
   ],
