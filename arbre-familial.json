@@ -6772,7 +6772,7 @@
           "witnesses": [],
           "subjectOccupation": "Charpentier",
           "spouseOccupation": "",
-          "householdAddress": "",
+          "householdAddress": "Sarcy",
           "note": "Suggéré par Muse",
           "mediaType": "url",
           "dataUrl": "",
@@ -6780,7 +6780,8 @@
             "s": {
               "birth": "10 juin 1806 à Sarcy",
               "fatherDead": true,
-              "age": "23 ans et 8 mois"
+              "age": "23 ans et 8 mois",
+              "residence": "Sarcy"
             },
             "c": {
               "birth": "19 août 1809 à Bouleuse",
@@ -7442,7 +7443,7 @@
           "witnesses": [],
           "subjectOccupation": "",
           "spouseOccupation": "Charpentier",
-          "householdAddress": "",
+          "householdAddress": "Sarcy",
           "note": "Suggéré par Muse",
           "mediaType": "url",
           "dataUrl": "",
@@ -7450,7 +7451,8 @@
             "s": {
               "birth": "10 juin 1806 à Sarcy",
               "fatherDead": true,
-              "age": "23 ans et 8 mois"
+              "age": "23 ans et 8 mois",
+              "residence": "Sarcy"
             },
             "c": {
               "birth": "19 août 1809 à Bouleuse",
@@ -11640,11 +11642,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797000612141,
-      "msg": "Modification given de Marguerite Mélanie",
-      "via": ""
-    },
-    {
       "ts": 1797000613682,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -13751,6 +13748,11 @@
     {
       "ts": 1797383812770,
       "msg": "Modification acte de Jean Pierre Marie Antoine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1797383816211,
+      "msg": "Détails d’acte de Jean Pierre Marie Antoine CAILLET",
       "via": ""
     }
   ],
