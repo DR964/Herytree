@@ -6795,7 +6795,7 @@
         }
       ],
       "events": [],
-      "famc": "",
+      "famc": "F120",
       "fams": [
         "F4",
         "F9"
@@ -9237,6 +9237,56 @@
       "fams": [
         "F119"
       ]
+    },
+    "I311": {
+      "birt": {
+        "date": "",
+        "place": ""
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "",
+      "fams": [
+        "F120"
+      ],
+      "id": "I311",
+      "given": "Simon Antoine",
+      "surname": "Caillet",
+      "sex": "M"
+    },
+    "I312": {
+      "birt": {
+        "date": "",
+        "place": ""
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "",
+      "fams": [
+        "F120"
+      ],
+      "id": "I312",
+      "given": "Marie Magdelaine",
+      "surname": "Sandet",
+      "sex": "F"
     }
   },
   "families": {
@@ -11303,6 +11353,23 @@
         "date": "",
         "place": ""
       }
+    },
+    "F120": {
+      "id": "F120",
+      "husb": "I311",
+      "wife": "I312",
+      "children": [
+        "I7"
+      ],
+      "unionType": "marriage",
+      "marr": {
+        "date": "",
+        "place": ""
+      },
+      "div": {
+        "date": "",
+        "place": ""
+      }
     }
   },
   "externalWitnesses": [
@@ -11587,11 +11654,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797000572347,
-      "msg": "Modification birt.date de Joseph Henri JONOT",
-      "via": ""
-    },
     {
       "ts": 1797000574577,
       "msg": "Mise à jour de l’arbre familial",
@@ -13698,6 +13760,11 @@
     {
       "ts": 1797382393054,
       "msg": "Suggestion acceptée : acte de Jean Pierre Marie Antoine CAILLET",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797382417357,
+      "msg": "Suggestion acceptée : famille de Muse",
       "via": "Muse"
     }
   ],
