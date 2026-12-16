@@ -7469,7 +7469,7 @@
         }
       ],
       "events": [],
-      "famc": "",
+      "famc": "F121",
       "fams": [
         "F4"
       ]
@@ -9288,6 +9288,56 @@
       "id": "I312",
       "given": "Marie Magdelaine",
       "surname": "Sandet",
+      "sex": "F"
+    },
+    "I313": {
+      "birt": {
+        "date": "",
+        "place": ""
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "",
+      "fams": [
+        "F121"
+      ],
+      "id": "I313",
+      "given": "Pierre André",
+      "surname": "Dupont",
+      "sex": "M"
+    },
+    "I314": {
+      "birt": {
+        "date": "",
+        "place": ""
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "",
+      "fams": [
+        "F121"
+      ],
+      "id": "I314",
+      "given": "Hyacinthe",
+      "surname": "",
       "sex": "F"
     }
   },
@@ -11357,6 +11407,23 @@
         "date": "",
         "place": ""
       }
+    },
+    "F121": {
+      "id": "F121",
+      "husb": "I313",
+      "wife": "I314",
+      "children": [
+        "I19"
+      ],
+      "unionType": "marriage",
+      "marr": {
+        "date": "",
+        "place": ""
+      },
+      "div": {
+        "date": "",
+        "place": ""
+      }
     }
   },
   "externalWitnesses": [
@@ -11641,11 +11708,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797000613682,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
     {
       "ts": 1797000674745,
       "msg": "Modification surname de Marguerite Mélanie JUIART",
@@ -13755,6 +13817,11 @@
       "msg": "Détails d’acte de Jean Pierre Marie Antoine CAILLET",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797383853169,
+      "msg": "Suggestion acceptée : famille de Muse",
+      "via": "Muse"
     }
   ],
   "ageMargin": 1,
