@@ -9937,7 +9937,50 @@
       "occu": "",
       "note": "",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797422232586_vgsq",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "12 juin 1850",
+          "place": "Gentilly (94)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Louis Jean Baptiste Bagary",
+              "role": "Père",
+              "age": "environ 42 ans",
+              "relation": "père",
+              "birth": "né en 1808",
+              "externalId": "EXT_1797422232586_e8xn"
+            },
+            {
+              "personId": "",
+              "name": "Marie Joséphine Collet",
+              "role": "Mère",
+              "age": "environ 44 ans",
+              "relation": "mère",
+              "birth": "née vers 1806",
+              "externalId": "EXT_1797422232586_4ouw"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "transcr": "Né le 12 juin 1850 à Gentilly, fils de Louis Jean Baptiste Bagary (né en 1808) et de Marie Joséphine Collet (née vers 1806)."
+          }
+        }
+      ],
       "events": [],
       "famc": "F22",
       "fams": []
@@ -12865,6 +12908,14 @@
     {
       "id": "EXT_1797422206772_b50n",
       "name": "Marie Louise Boullenat"
+    },
+    {
+      "id": "EXT_1797422232586_e8xn",
+      "name": "Louis Jean Baptiste Bagary"
+    },
+    {
+      "id": "EXT_1797422232586_4ouw",
+      "name": "Marie Joséphine Collet"
     }
   ],
   "geoCache": {
@@ -13091,11 +13142,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797001879750,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
     {
       "ts": 1797001895508,
       "msg": "Modification birt.date de Marie Félicie Joséphine CAILLET",
@@ -15201,6 +15247,11 @@
     {
       "ts": 1797422206772,
       "msg": "Suggestion acceptée : acte de Louise Emilie BAGARY",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797422232587,
+      "msg": "Suggestion acceptée : acte de Louis Eugène BAGARY",
       "via": "Muse"
     }
   ],
