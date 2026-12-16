@@ -8658,6 +8658,83 @@
               "residence": "Prouilly (51)"
             }
           }
+        },
+        {
+          "id": "DOC_1797422053482_3xf4",
+          "title": "",
+          "category": "Autre",
+          "customCategory": "Publications de mariage",
+          "date": "29 janvier 1888",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Amélie Victoria Quarré",
+              "role": "Conjointe",
+              "age": "21 ans",
+              "residence": "Prouilly (51)",
+              "relation": "future épouse",
+              "birth": "née à Prouilly",
+              "externalId": "EXT_1797422053482_n2df"
+            },
+            {
+              "personId": "",
+              "name": "Alexandre Caillet",
+              "role": "Père",
+              "occupation": "charron",
+              "residence": "Chenay (51)",
+              "relation": "père",
+              "externalId": "EXT_1797422053482_rspe"
+            },
+            {
+              "personId": "",
+              "name": "Joséphine Claire Léonie Herbillon",
+              "role": "Mère",
+              "occupation": "vigneronne",
+              "residence": "Chenay (51)",
+              "relation": "mère",
+              "externalId": "EXT_1797422053482_q27o"
+            },
+            {
+              "personId": "",
+              "name": "Jean Marie Désiré Quarré",
+              "role": "Beau-père",
+              "occupation": "vigneron",
+              "residence": "Prouilly (51)",
+              "relation": "beau-père",
+              "externalId": "EXT_1797422053482_x7f5"
+            },
+            {
+              "personId": "",
+              "name": "Adelle Eugénie Ecart",
+              "role": "Belle-mère",
+              "relation": "belle-mère",
+              "notes": "Décédée avant l'acte.",
+              "deceased": true,
+              "externalId": "EXT_1797422053482_hfb7"
+            }
+          ],
+          "subjectOccupation": "charpentier",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "age": "24 ans",
+              "birth": "né à Chenay",
+              "residence": "Chenay (51)",
+              "status": "futur époux, charpentier"
+            },
+            "c": {},
+            "mil": {},
+            "num": "1 et 2",
+            "cote": "registre 2 E 163/11",
+            "transcr": "Publications de mariage les dimanches 29 janvier et 5 février 1888 à Chenay et Prouilly, actes n°1 et 2 du registre 2 E 163/11. Futur époux : Clément Toussaint Caillet, 24 ans, charpentier, né et domicilié à Chenay, fils d'Alexandre Caillet et de Joséphine Claire Léonie Herbillon. Future épouse : Amélie Victoria Quarré, 21 ans, née à Prouilly, fille de Jean Marie Désiré Quarré et d'Adelle Eugénie Ecart, décédée. Mariage célébré le 13 février 1888 à Prouilly."
+          }
         }
       ],
       "events": [],
@@ -12209,6 +12286,26 @@
     {
       "id": "EXT_1797422047347_bnsw",
       "name": "Marguerite Mélanie Juiart"
+    },
+    {
+      "id": "EXT_1797422053482_n2df",
+      "name": "Amélie Victoria Quarré"
+    },
+    {
+      "id": "EXT_1797422053482_rspe",
+      "name": "Alexandre Caillet"
+    },
+    {
+      "id": "EXT_1797422053482_q27o",
+      "name": "Joséphine Claire Léonie Herbillon"
+    },
+    {
+      "id": "EXT_1797422053482_x7f5",
+      "name": "Jean Marie Désiré Quarré"
+    },
+    {
+      "id": "EXT_1797422053482_hfb7",
+      "name": "Adelle Eugénie Ecart"
     }
   ],
   "geoCache": {
@@ -12435,11 +12532,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797001732483,
-      "msg": "Modification acte de Marie Félicie Joséphine CAILLET",
-      "via": ""
-    },
     {
       "ts": 1797001763804,
       "msg": "Modification birt.date de Séverin Louis Emile MANACHE",
@@ -14546,6 +14638,11 @@
     {
       "ts": 1797422047347,
       "msg": "Suggestion acceptée : acte de Marie Alphonsine CAILLET",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797422053483,
+      "msg": "Suggestion acceptée : acte de Clément Toussaint CAILLET",
       "via": "Muse"
     }
   ],
