@@ -6772,7 +6772,7 @@
           "witnesses": [],
           "subjectOccupation": "Charpentier",
           "spouseOccupation": "",
-          "householdAddress": "Sarcy",
+          "householdAddress": "Sarcy, Marne, France",
           "note": "Suggéré par Muse",
           "mediaType": "url",
           "dataUrl": "",
@@ -6781,7 +6781,7 @@
               "birth": "10 juin 1806 à Sarcy",
               "fatherDead": true,
               "age": "23 ans et 8 mois",
-              "residence": "Sarcy"
+              "residence": "Sarcy, Marne, France"
             },
             "c": {
               "birth": "19 août 1809 à Bouleuse",
@@ -7443,7 +7443,7 @@
           "witnesses": [],
           "subjectOccupation": "",
           "spouseOccupation": "Charpentier",
-          "householdAddress": "Sarcy",
+          "householdAddress": "Sarcy, Marne, France",
           "note": "Suggéré par Muse",
           "mediaType": "url",
           "dataUrl": "",
@@ -7452,7 +7452,7 @@
               "birth": "10 juin 1806 à Sarcy",
               "fatherDead": true,
               "age": "23 ans et 8 mois",
-              "residence": "Sarcy"
+              "residence": "Sarcy, Marne, France"
             },
             "c": {
               "birth": "19 août 1809 à Bouleuse",
@@ -13751,9 +13751,10 @@
       "via": ""
     },
     {
-      "ts": 1797383816211,
+      "ts": 1797383818517,
       "msg": "Détails d’acte de Jean Pierre Marie Antoine CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
