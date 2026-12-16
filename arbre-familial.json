@@ -9662,7 +9662,53 @@
       "occu": "",
       "note": "Acte de naissance : Gentilly, acte n° 114 du 28 juillet 1866. Née le 28/07/1866, fille d'Edouard Alexandre Bagary, 31 ans, chandelier, et de Marie Louise Boullenat, 22 ans, journalière.",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797422206772_h7u9",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "28 juillet 1866",
+          "place": "Gentilly (94)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Edouard Alexandre Bagary",
+              "role": "Père",
+              "age": "31 ans",
+              "occupation": "chandelier",
+              "relation": "père",
+              "birth": "né en 1835",
+              "externalId": "EXT_1797422206771_np0e"
+            },
+            {
+              "personId": "",
+              "name": "Marie Louise Boullenat",
+              "role": "Mère",
+              "age": "22 ans",
+              "occupation": "journalière",
+              "relation": "mère",
+              "externalId": "EXT_1797422206772_b50n"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "114",
+            "birthDate": "28 juillet 1866",
+            "transcr": "Née le 28 juillet 1866 à Gentilly, acte n°114, fille d'Edouard Alexandre Bagary, 31 ans, chandelier, et de Marie Louise Boullenat, 22 ans, journalière."
+          }
+        }
+      ],
       "events": [],
       "famc": "F114",
       "fams": [
@@ -12811,6 +12857,14 @@
     {
       "id": "EXT_1797422201417_e7sg",
       "name": "Louise Emilie Bagary"
+    },
+    {
+      "id": "EXT_1797422206771_np0e",
+      "name": "Edouard Alexandre Bagary"
+    },
+    {
+      "id": "EXT_1797422206772_b50n",
+      "name": "Marie Louise Boullenat"
     }
   ],
   "geoCache": {
@@ -13037,11 +13091,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797001879411,
-      "msg": "Modification birt.date de Marie Félicie Joséphine CAILLET",
-      "via": ""
-    },
     {
       "ts": 1797001879750,
       "msg": "Mise à jour de l’arbre familial",
@@ -15147,6 +15196,11 @@
     {
       "ts": 1797422201417,
       "msg": "Suggestion acceptée : acte de Alice BAGARY",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797422206772,
+      "msg": "Suggestion acceptée : acte de Louise Emilie BAGARY",
       "via": "Muse"
     }
   ],
