@@ -9427,6 +9427,53 @@
             "cote": "FRAD075 RM D4R1 0021, image 333",
             "transcr": "Liste de tirage, cote FRAD075 RM D4R1 0021, image 333. Jules Germain Bagary, né le 29 novembre 1845 à Gentilly, chandelier, 1 m 69, domicilié rue de Bicêtre à Gentilly, matricule 1613, tirage n° 80. Fils de Jean Louis Bagary et de Marie Joséphine Collot, domiciliés rue de Bicêtre à Gentilly. 99e de ligne du 1er novembre au 31 décembre 1866, puis 1er bataillon de chasseurs à pied 1867-1868."
           }
+        },
+        {
+          "id": "DOC_1797422239109_2jjo",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "29 novembre 1845",
+          "place": "Gentilly (94)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Louis Jean Baptiste Bagary",
+              "role": "Père",
+              "age": "environ 37 ans",
+              "residence": "rue de Bicêtre, Gentilly",
+              "relation": "père",
+              "birth": "né en 1808",
+              "externalId": "EXT_1797422239109_qvok"
+            },
+            {
+              "personId": "",
+              "name": "Marie Joséphine Collet",
+              "role": "Mère",
+              "age": "environ 39 ans",
+              "residence": "rue de Bicêtre, Gentilly",
+              "relation": "mère",
+              "birth": "née vers 1806",
+              "externalId": "EXT_1797422239109_m6tk"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "rue de Bicêtre, Gentilly",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "331",
+            "time": "8 h",
+            "birthDate": "29 novembre 1845 à 8 h",
+            "transcr": "Né le 29 novembre 1845 à 8 h à Gentilly, acte n°331, fils de Louis Jean Baptiste Bagary (né en 1808) et de Marie Joséphine Collet (née vers 1806), rue de Bicêtre, Gentilly."
+          }
         }
       ],
       "events": [
@@ -12916,6 +12963,14 @@
     {
       "id": "EXT_1797422232586_4ouw",
       "name": "Marie Joséphine Collet"
+    },
+    {
+      "id": "EXT_1797422239109_qvok",
+      "name": "Louis Jean Baptiste Bagary"
+    },
+    {
+      "id": "EXT_1797422239109_m6tk",
+      "name": "Marie Joséphine Collet"
     }
   ],
   "geoCache": {
@@ -13142,12 +13197,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797001895508,
-      "msg": "Modification birt.date de Marie Félicie Joséphine CAILLET",
-      "via": "",
-      "n": 2
-    },
     {
       "ts": 1797001896397,
       "msg": "Mise à jour de l’arbre familial",
@@ -15252,6 +15301,11 @@
     {
       "ts": 1797422232587,
       "msg": "Suggestion acceptée : acte de Louis Eugène BAGARY",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797422239109,
+      "msg": "Suggestion acceptée : acte de Jules Germain BAGARY",
       "via": "Muse"
     }
   ],
