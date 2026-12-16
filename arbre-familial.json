@@ -6780,7 +6780,7 @@
             "s": {
               "birth": "10 juin 1806 à Sarcy",
               "fatherDead": true,
-              "age": "23 às "
+              "age": "23 ans et 8 mois"
             },
             "c": {
               "birth": "19 août 1809 à Bouleuse",
@@ -7450,7 +7450,7 @@
             "s": {
               "birth": "10 juin 1806 à Sarcy",
               "fatherDead": true,
-              "age": "23 às "
+              "age": "23 ans et 8 mois"
             },
             "c": {
               "birth": "19 août 1809 à Bouleuse",
@@ -13748,10 +13748,10 @@
       "via": ""
     },
     {
-      "ts": 1797383801173,
+      "ts": 1797383805971,
       "msg": "Détails d’acte de Jean Pierre Marie Antoine CAILLET",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1,
