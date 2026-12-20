@@ -9116,6 +9116,47 @@
             "decl": "18 novembre 1863",
             "transcr": "Parents : Alexandre Caillet, 23 ans, charron, et Joséphine Claire Léonie Herbillon, 21 ans, vigneronne. Témoins : Toussaint Antoine Caillet, oncle paternel ; Louis Herbillon, oncle maternel. Acte rédigé le 18/11/1863."
           }
+        },
+        {
+          "id": "DOC_1797779272500_236z",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "13 février 1888",
+          "place": "Prouilly (51)",
+          "url": "https://archives.marne.fr/ark:/86869/lk72wms83bv9/55b10fee-f492-4b2a-a3de-5666fcb8e766",
+          "spouseId": "I34",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Amélie Victoria Quarré",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1797779272500_l4rj"
+            }
+          ],
+          "subjectOccupation": "charpentier",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "age": "24 ans",
+              "birth": "17 novembre 1863 à Chenay"
+            },
+            "c": {
+              "age": "21 ans",
+              "birth": "13 juillet 1866 à Prouilly"
+            },
+            "mil": {},
+            "num": "2",
+            "cote": "2 E 527/11",
+            "time": "11 h",
+            "banns": "29 janvier et 5 février 1888 à Chenay et Prouilly",
+            "contract": "Contrat de mariage chez Me Gallois, notaire à Jonchery-sur-Vesle, 11/02/1888",
+            "transcr": "Époux 24 ans, charpentier, né le 17/11/1863 à Chenay ; épouse 21 ans, née le 13/07/1866 à Prouilly, fille de Jean Marie Désiré Quarré et Adelle-Eugénie Ecart. Publications les 29/01 et 05/02/1888 à Chenay et Prouilly. Contrat de mariage chez Me Gallois, notaire à Jonchery-sur-Vesle, le 11/02/1888."
+          }
         }
       ],
       "events": [],
@@ -9192,6 +9233,48 @@
           "note": "",
           "mediaType": "url",
           "dataUrl": "",
+          "_mirrorOfPersonId": "I33"
+        },
+        {
+          "id": "DOC_1797779272500_236z",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "13 février 1888",
+          "place": "Prouilly (51)",
+          "url": "https://archives.marne.fr/ark:/86869/lk72wms83bv9/55b10fee-f492-4b2a-a3de-5666fcb8e766",
+          "spouseId": "I33",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Amélie Victoria Quarré",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1797779272500_l4rj"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "charpentier",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "age": "24 ans",
+              "birth": "17 novembre 1863 à Chenay"
+            },
+            "c": {
+              "age": "21 ans",
+              "birth": "13 juillet 1866 à Prouilly"
+            },
+            "mil": {},
+            "num": "2",
+            "cote": "2 E 527/11",
+            "time": "11 h",
+            "banns": "29 janvier et 5 février 1888 à Chenay et Prouilly",
+            "contract": "Contrat de mariage chez Me Gallois, notaire à Jonchery-sur-Vesle, 11/02/1888",
+            "transcr": "Époux 24 ans, charpentier, né le 17/11/1863 à Chenay ; épouse 21 ans, née le 13/07/1866 à Prouilly, fille de Jean Marie Désiré Quarré et Adelle-Eugénie Ecart. Publications les 29/01 et 05/02/1888 à Chenay et Prouilly. Contrat de mariage chez Me Gallois, notaire à Jonchery-sur-Vesle, le 11/02/1888."
+          },
           "_mirrorOfPersonId": "I33"
         }
       ],
@@ -13202,6 +13285,10 @@
     {
       "id": "EXT_1797779257016_lx4f",
       "name": "Joséphine Claire Léonie Herbillon"
+    },
+    {
+      "id": "EXT_1797779272500_l4rj",
+      "name": "Amélie Victoria Quarré"
     }
   ],
   "geoCache": {
@@ -15551,9 +15638,10 @@
       "via": "Muse"
     },
     {
-      "ts": 1797779267948,
+      "ts": 1797779272501,
       "msg": "Suggestion acceptée : acte de Clément Toussaint CAILLET",
-      "via": "Muse"
+      "via": "Muse",
+      "n": 2
     }
   ],
   "ageMargin": 1,
