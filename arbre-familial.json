@@ -10542,6 +10542,29 @@
             "cote": "registre 2 E 163/11",
             "transcr": "Publications de mariage les dimanches 29 septembre et 6 octobre 1889 à Chenay, actes n°9 et 10 du registre 2 E 163/11. Future épouse : Marie Alphonsine Caillet, 20 ans, vigneronne, domiciliée à Chenay, fille d'Alexandre Caillet et de Joséphine Claire Léonie Herbillon. Futur époux : Jean Baptiste Albert Jonot, 28 ans, vigneron, fils de Joseph Henri Jonot et de Marguerite Mélanie Juiart."
           }
+        },
+        {
+          "id": "DOC_1797779281605_jjzx",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "18 juin 1869",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "transcr": "Parents : Alexandre Caillet et Joséphine Claire Léonie Herbillon."
+          }
         }
       ],
       "events": [],
@@ -13557,11 +13580,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797014339591,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797014358965,
       "msg": "Modification événement frise",
       "via": ""
@@ -15666,6 +15684,11 @@
     {
       "ts": 1797779276558,
       "msg": "Suggestion acceptée : acte de Anastasie Honorine CAILLET",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797779281605,
+      "msg": "Suggestion acceptée : acte de Marie Alphonsine CAILLET",
       "via": "Muse"
     }
   ],
