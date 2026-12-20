@@ -8645,6 +8645,29 @@
             "transcr": "Époux né le 13/04/1876 à Crugny."
           },
           "_mirrorOfPersonId": "I10"
+        },
+        {
+          "id": "DOC_1797779331846_4cr3",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "13 avril 1876",
+          "place": "Crugny (02)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "transcr": "Date et lieu d'après son acte de mariage du 09/09/1901 à Chenay (acte n°1, registre 2 E 163/12)."
+          }
         }
       ],
       "events": [],
@@ -14014,12 +14037,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797014500290,
-      "msg": "Modification événement frise",
-      "via": "",
-      "n": 3
-    },
-    {
       "ts": 1797014506866,
       "msg": "Lieux géolocalisés",
       "via": ""
@@ -16126,6 +16143,11 @@
       "msg": "Suggestion acceptée : acte de Marie Elisa CAILLET",
       "via": "Muse",
       "n": 2
+    },
+    {
+      "ts": 1797779331846,
+      "msg": "Suggestion acceptée : acte de Henri Victor Ernest BERTHELIN",
+      "via": "Muse"
     }
   ],
   "ageMargin": 1,
