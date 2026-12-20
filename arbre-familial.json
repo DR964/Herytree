@@ -8776,6 +8776,31 @@
             "cote": "registre 2 E 163/11",
             "transcr": "Publications de mariage les dimanches 10 et 17 novembre 1889 à Chenay, actes n°11 et 13 du registre 2 E 163/11. Future épouse : Marie Félicie Joséphine Caillet, 27 ans, couturière, domiciliée à Chenay, fille d'Alexandre Caillet et de Joséphine Claire Léonie Herbillon. Futur époux : Séverin Louis Émile Marache, 29 ans, cordonnier, domicilié à Hermonville, fils de Pacifique Firmin Marache et d'Elisa Eulalie Noël. Mariage célébré le 30 novembre 1889 à Chenay."
           }
+        },
+        {
+          "id": "DOC_1797779263594_nxw4",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "7 juin 1862",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "4",
+            "cote": "2 E 163/8",
+            "transcr": "Parents : Alexandre Caillet et Joséphine Claire Léonie Herbillon."
+          }
         }
       ],
       "events": [],
@@ -13392,11 +13417,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797002024518,
-      "msg": "Profession relevée sur acte de Marie Félicie Joséphine CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797006351562,
       "msg": "Lieux géolocalisés",
       "via": ""
@@ -15500,6 +15520,11 @@
     {
       "ts": 1797779261441,
       "msg": "Suggestion acceptée : acte de Joséphine Claire Léonie HERBILLON",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797779263594,
+      "msg": "Suggestion acceptée : acte de Marie Félicie Joséphine CAILLET",
       "via": "Muse"
     }
   ],
