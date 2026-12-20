@@ -7163,6 +7163,32 @@
             "consent": "Parents de l'épouse présents et consentants",
             "transcr": "Époux 26 ans, charpentier, né le 22/08/1832 à Bouleuse ; épouse née le 10/11/1837 à Chenay, fille de Jean Toussaint Grignon et Marie Jeanne Martin, présents. Témoin : Jean Louis Théophile Grignon, 22 ans, instituteur à Montigny-sur-Vesle, frère de l'épouse."
           }
+        },
+        {
+          "id": "DOC_1797779252963_kk49",
+          "title": "",
+          "category": "Acte de décès",
+          "customCategory": "",
+          "date": "30 mai 1902",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "charpentier",
+          "spouseOccupation": "",
+          "householdAddress": "Chenay (51)",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "3",
+            "cote": "2 E 163/12",
+            "time": "19 h",
+            "transcr": "Décès le 30/05/1902 à 19h à Chenay. Acte rédigé le 31/05/1902."
+          }
         }
       ],
       "events": [],
@@ -13257,11 +13283,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797001928799,
-      "msg": "Ajout témoin sur Marie Félicie Joséphine CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797001931567,
       "msg": "Profession relevée sur acte de Marie Félicie Joséphine CAILLET",
       "via": ""
@@ -15367,6 +15388,11 @@
       "ts": 1797771237884,
       "msg": "Lieux géolocalisés",
       "via": ""
+    },
+    {
+      "ts": 1797779252963,
+      "msg": "Suggestion acceptée : acte de Toussaint Antoine CAILLET",
+      "via": "Muse"
     }
   ],
   "ageMargin": 1,
