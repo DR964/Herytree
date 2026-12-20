@@ -9088,6 +9088,34 @@
             "cote": "registre 2 E 163/11",
             "transcr": "Publications de mariage les dimanches 29 janvier et 5 février 1888 à Chenay et Prouilly, actes n°1 et 2 du registre 2 E 163/11. Futur époux : Clément Toussaint Caillet, 24 ans, charpentier, né et domicilié à Chenay, fils d'Alexandre Caillet et de Joséphine Claire Léonie Herbillon. Future épouse : Amélie Victoria Quarré, 21 ans, née à Prouilly, fille de Jean Marie Désiré Quarré et d'Adelle Eugénie Ecart, décédée. Mariage célébré le 13 février 1888 à Prouilly."
           }
+        },
+        {
+          "id": "DOC_1797779267948_m90p",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "17 novembre 1863",
+          "place": "Chenay (51)",
+          "url": "https://archives.marne.fr/ark:/86869/h1r2zdn8btgm/65c668c5-0a75-493d-8456-bc97a7a35ab8",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "6",
+            "cote": "2 E 163/9",
+            "time": "23 h",
+            "birthDate": "17 novembre 1863 à 23 h",
+            "decl": "18 novembre 1863",
+            "transcr": "Parents : Alexandre Caillet, 23 ans, charron, et Joséphine Claire Léonie Herbillon, 21 ans, vigneronne. Témoins : Toussaint Antoine Caillet, oncle paternel ; Louis Herbillon, oncle maternel. Acte rédigé le 18/11/1863."
+          }
         }
       ],
       "events": [],
@@ -13417,11 +13445,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797006351562,
-      "msg": "Lieux géolocalisés",
-      "via": ""
-    },
-    {
       "ts": 1797014338509,
       "msg": "Modification événement frise",
       "via": ""
@@ -15525,6 +15548,11 @@
     {
       "ts": 1797779263594,
       "msg": "Suggestion acceptée : acte de Marie Félicie Joséphine CAILLET",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797779267948,
+      "msg": "Suggestion acceptée : acte de Clément Toussaint CAILLET",
       "via": "Muse"
     }
   ],
