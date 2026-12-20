@@ -8314,6 +8314,41 @@
             "decl": "27 janvier 1864",
             "transcr": "Parents : Toussaint Antoine Caillet et Marie Cécile Honorine Grignon. Acte rédigé le 27/01/1864."
           }
+        },
+        {
+          "id": "DOC_1797779315927_rxg9",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "3 juillet 1894",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "I21",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Julia Mathilde Disant",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1797779315927_abif"
+            }
+          ],
+          "subjectOccupation": "charpentier",
+          "spouseOccupation": "épicière",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {
+              "age": "20 ans"
+            },
+            "mil": {},
+            "num": "3",
+            "cote": "2 E 163/12",
+            "time": "11 h",
+            "transcr": "Épouse 20 ans, épicière ; témoins dont Aimé Caillet et Jean Baptiste Albert Jonot."
+          }
         }
       ],
       "events": [],
@@ -8427,6 +8462,42 @@
             "mil": {},
             "transcr": "Née le 16 février 1874 à Chenay, fille de Clovis Disant et de Francine Rosalie Petit. Date et lieu de naissance d'après son acte de mariage du 3 juillet 1894 à Chenay (acte n°3, registre 2 E 163/12)."
           }
+        },
+        {
+          "id": "DOC_1797779315927_rxg9",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "3 juillet 1894",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "I20",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Julia Mathilde Disant",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1797779315927_abif"
+            }
+          ],
+          "subjectOccupation": "épicière",
+          "spouseOccupation": "charpentier",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {
+              "age": "20 ans"
+            },
+            "mil": {},
+            "num": "3",
+            "cote": "2 E 163/12",
+            "time": "11 h",
+            "transcr": "Épouse 20 ans, épicière ; témoins dont Aimé Caillet et Jean Baptiste Albert Jonot."
+          },
+          "_mirrorOfPersonId": "I20"
         }
       ],
       "events": [],
@@ -13570,6 +13641,10 @@
     {
       "id": "EXT_1797779285388_8x09",
       "name": "Jean Baptiste Albert Jonot"
+    },
+    {
+      "id": "EXT_1797779315927_abif",
+      "name": "Julia Mathilde Disant"
     }
   ],
   "geoCache": {
@@ -15920,9 +15995,10 @@
       "via": "Muse"
     },
     {
-      "ts": 1797779311061,
+      "ts": 1797779315928,
       "msg": "Suggestion acceptée : acte de Ernest Théophile CAILLET",
-      "via": "Muse"
+      "via": "Muse",
+      "n": 2
     }
   ],
   "ageMargin": 1,
