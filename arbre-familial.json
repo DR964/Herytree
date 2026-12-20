@@ -2675,6 +2675,29 @@
             "num": "1",
             "cote": "registre 2 E 163/13"
           }
+        },
+        {
+          "id": "DOC_1797779337423_tm67",
+          "title": "",
+          "category": "Acte de décès",
+          "customCategory": "",
+          "date": "8 septembre 1995",
+          "place": "Tinqueux (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "transcr": "Décès le 08/09/1995 à Tinqueux (51)."
+          }
         }
       ],
       "events": [],
@@ -14060,11 +14083,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797014506866,
-      "msg": "Lieux géolocalisés",
-      "via": ""
-    },
-    {
       "ts": 1797014520656,
       "msg": "Modification union (frise)",
       "via": ""
@@ -16172,6 +16190,11 @@
       "msg": "Suggestion acceptée : acte de Henri Victor Ernest BERTHELIN",
       "via": "Muse",
       "n": 2
+    },
+    {
+      "ts": 1797779337423,
+      "msg": "Suggestion acceptée : acte de Robert Clément CAILLET",
+      "via": "Muse"
     }
   ],
   "ageMargin": 1,
