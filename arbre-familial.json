@@ -8288,6 +8288,32 @@
             "decl": "27 janvier 1864",
             "transcr": "Parents : Toussaint Antoine Caillet et Marie Cécile Honorine Grignon. Acte rédigé le 27/01/1864."
           }
+        },
+        {
+          "id": "DOC_1797779311061_m9qj",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "21 janvier 1864",
+          "place": "Chenay (51)",
+          "url": "https://archives.marne.fr/ark:/86869/h1r2zdn8btgm/84190820-9cc5-4b46-bc9a-b6f47890efcf",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "1",
+            "cote": "2 E 163/9",
+            "decl": "27 janvier 1864",
+            "transcr": "Parents : Toussaint Antoine Caillet et Marie Cécile Honorine Grignon. Acte rédigé le 27/01/1864."
+          }
         }
       ],
       "events": [],
@@ -13787,12 +13813,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797014410569,
-      "msg": "Modification birt.place de Jules Germain BAGARY",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797014414601,
       "msg": "Lieux géolocalisés",
       "via": ""
@@ -15897,6 +15917,11 @@
     {
       "ts": 1797779307474,
       "msg": "Suggestion acceptée : acte de Henry CAILLET",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797779311061,
+      "msg": "Suggestion acceptée : acte de Ernest Théophile CAILLET",
       "via": "Muse"
     }
   ],
