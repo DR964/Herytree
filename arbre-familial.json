@@ -2698,6 +2698,37 @@
             "mil": {},
             "transcr": "Décès le 08/09/1995 à Tinqueux (51)."
           }
+        },
+        {
+          "id": "DOC_1797779341122_rrp1",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "16 avril 1938",
+          "place": "Tinqueux (51)",
+          "url": "",
+          "spouseId": "I500116",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Cécile Réjane France Bagary",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1797779341122_xdiq"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "marginal": "Mariage le 16/04/1938, d'après mention marginale.",
+            "transcr": "Mariage d'après mention marginale."
+          }
         }
       ],
       "events": [],
@@ -2724,7 +2755,40 @@
       "occu": "",
       "note": "Père au front à la naissance car présenté par officier.\nMariée le 16 avril 1938 à Tinqueux\nActe de décès n°2631, Reims, 24 novembre 1999 (fichier INSEE des décès via acte-deces.fr).",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797779341122_rrp1",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "16 avril 1938",
+          "place": "Tinqueux (51)",
+          "url": "",
+          "spouseId": "I500115",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Cécile Réjane France Bagary",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1797779341122_xdiq"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "marginal": "Mariage le 16/04/1938, d'après mention marginale.",
+            "transcr": "Mariage d'après mention marginale."
+          },
+          "_mirrorOfPersonId": "I500115"
+        }
+      ],
       "events": [],
       "famc": "F500111",
       "fams": [
@@ -13840,6 +13904,10 @@
     {
       "id": "EXT_1797779324093_xxwu",
       "name": "Henri Victor Ernest Berthelin"
+    },
+    {
+      "id": "EXT_1797779341122_xdiq",
+      "name": "Cécile Réjane France Bagary"
     }
   ],
   "geoCache": {
@@ -16192,9 +16260,10 @@
       "n": 2
     },
     {
-      "ts": 1797779337423,
+      "ts": 1797779341122,
       "msg": "Suggestion acceptée : acte de Robert Clément CAILLET",
-      "via": "Muse"
+      "via": "Muse",
+      "n": 2
     }
   ],
   "ageMargin": 1,
