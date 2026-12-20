@@ -8668,6 +8668,29 @@
             "mil": {},
             "transcr": "Date et lieu d'après son acte de mariage du 09/09/1901 à Chenay (acte n°1, registre 2 E 163/12)."
           }
+        },
+        {
+          "id": "DOC_1797779334497_vazu",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "13 avril 1876",
+          "place": "Crugny (02)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "transcr": "Date et lieu d'après son acte de mariage du 09/09/1901 à Chenay (acte n°1, registre 2 E 163/12)."
+          }
         }
       ],
       "events": [],
@@ -16145,9 +16168,10 @@
       "n": 2
     },
     {
-      "ts": 1797779331846,
+      "ts": 1797779334498,
       "msg": "Suggestion acceptée : acte de Henri Victor Ernest BERTHELIN",
-      "via": "Muse"
+      "via": "Muse",
+      "n": 2
     }
   ],
   "ageMargin": 1,
