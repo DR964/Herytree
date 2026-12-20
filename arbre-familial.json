@@ -5863,6 +5863,30 @@
               "residence": "Route De Champigny, Tinqueux, Marne, France"
             }
           }
+        },
+        {
+          "id": "DOC_1797779298186_y5ue",
+          "title": "",
+          "category": "Acte de décès",
+          "customCategory": "",
+          "date": "15 février 1952",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "marginal": "Décès le 15/02/1952 à Chenay, d'après la mention marginale sur son acte de naissance du 24/06/1881 à Chenay.",
+            "transcr": "Décès d'après la mention marginale sur son acte de naissance du 24/06/1881 à Chenay."
+          }
         }
       ],
       "events": [],
@@ -13713,11 +13737,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797014365870,
-      "msg": "Lieux géolocalisés",
-      "via": ""
-    },
-    {
       "ts": 1797014388839,
       "msg": "Modification birt.place de Henri Justin Joseph BAGARY",
       "via": ""
@@ -15823,6 +15842,11 @@
     {
       "ts": 1797779294083,
       "msg": "Suggestion acceptée : acte de Aimé Louis Léon CAILLET",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797779298187,
+      "msg": "Suggestion acceptée : acte de Henry CAILLET",
       "via": "Muse"
     }
   ],
