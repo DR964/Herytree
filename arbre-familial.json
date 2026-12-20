@@ -10767,6 +10767,32 @@
             "transcr": "Époux 28 ans, vigneron, né le 04/02/1861 à Pouillon, fils de Joseph Henri Jonot et Marguerite Mélanie Juiart."
           },
           "_mirrorOfPersonId": "I303"
+        },
+        {
+          "id": "DOC_1797779289859_q72f",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "4 février 1861",
+          "place": "Pouillon (51)",
+          "url": "https://archives.marne.fr/ark:/86869/v1w0lcfmzktq/b36d3f1a-f8b1-422d-976f-0d3be0e3df8f",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "2",
+            "cote": "2 E 522/6",
+            "decl": "5 février 1861",
+            "transcr": "Parents : Joseph Henri Jonot et Marguerite Mélanie Juiart. Acte rédigé le 05/02/1861."
+          }
         }
       ],
       "events": [],
@@ -13659,11 +13685,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797014358965,
-      "msg": "Modification événement frise",
-      "via": ""
-    },
-    {
       "ts": 1797014360962,
       "msg": "Mise à jour",
       "via": ""
@@ -15770,6 +15791,11 @@
       "msg": "Suggestion acceptée : acte de Marie Alphonsine CAILLET",
       "via": "Muse",
       "n": 2
+    },
+    {
+      "ts": 1797779289859,
+      "msg": "Suggestion acceptée : acte de Jean Baptiste Albert JONOT",
+      "via": "Muse"
     }
   ],
   "ageMargin": 1,
