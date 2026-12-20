@@ -10565,6 +10565,43 @@
             "mil": {},
             "transcr": "Parents : Alexandre Caillet et Joséphine Claire Léonie Herbillon."
           }
+        },
+        {
+          "id": "DOC_1797779285388_t9u7",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "12 octobre 1889",
+          "place": "Chenay (51)",
+          "url": "https://archives.marne.fr/ark:/86869/jt4b2pq6s3xk/37b5f22d-bea4-4af4-bc7b-b38e7be24dd1",
+          "spouseId": "I306",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Jean Baptiste Albert Jonot",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1797779285388_8x09"
+            }
+          ],
+          "subjectOccupation": "vigneronne",
+          "spouseOccupation": "vigneron",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {
+              "age": "28 ans",
+              "birth": "4 février 1861 à Pouillon"
+            },
+            "mil": {},
+            "num": "3",
+            "cote": "2 E 163/11",
+            "time": "10 h",
+            "banns": "29 septembre et 6 octobre 1889",
+            "transcr": "Époux 28 ans, vigneron, né le 04/02/1861 à Pouillon, fils de Joseph Henri Jonot et Marguerite Mélanie Juiart."
+          }
         }
       ],
       "events": [],
@@ -10692,6 +10729,44 @@
               "residence": "Thil (51)"
             }
           }
+        },
+        {
+          "id": "DOC_1797779285388_t9u7",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "12 octobre 1889",
+          "place": "Chenay (51)",
+          "url": "https://archives.marne.fr/ark:/86869/jt4b2pq6s3xk/37b5f22d-bea4-4af4-bc7b-b38e7be24dd1",
+          "spouseId": "I303",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Jean Baptiste Albert Jonot",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1797779285388_8x09"
+            }
+          ],
+          "subjectOccupation": "vigneron",
+          "spouseOccupation": "vigneronne",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {
+              "age": "28 ans",
+              "birth": "4 février 1861 à Pouillon"
+            },
+            "mil": {},
+            "num": "3",
+            "cote": "2 E 163/11",
+            "time": "10 h",
+            "banns": "29 septembre et 6 octobre 1889",
+            "transcr": "Époux 28 ans, vigneron, né le 04/02/1861 à Pouillon, fils de Joseph Henri Jonot et Marguerite Mélanie Juiart."
+          },
+          "_mirrorOfPersonId": "I303"
         }
       ],
       "events": [],
@@ -13337,6 +13412,10 @@
     {
       "id": "EXT_1797779272500_l4rj",
       "name": "Amélie Victoria Quarré"
+    },
+    {
+      "id": "EXT_1797779285388_8x09",
+      "name": "Jean Baptiste Albert Jonot"
     }
   ],
   "geoCache": {
@@ -15687,9 +15766,10 @@
       "via": "Muse"
     },
     {
-      "ts": 1797779281605,
+      "ts": 1797779285388,
       "msg": "Suggestion acceptée : acte de Marie Alphonsine CAILLET",
-      "via": "Muse"
+      "via": "Muse",
+      "n": 2
     }
   ],
   "ageMargin": 1,
