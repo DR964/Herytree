@@ -7528,6 +7528,41 @@
             },
             "marginal": "Décès à Paris le 24/06/1966"
           }
+        },
+        {
+          "id": "DOC_1797779324093_h2mu",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "9 septembre 1901",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "I22",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Henri Victor Ernest Berthelin",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1797779324093_xxwu"
+            }
+          ],
+          "subjectOccupation": "vigneronne",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {
+              "birth": "13 avril 1876 à Crugny"
+            },
+            "mil": {},
+            "num": "1",
+            "cote": "2 E 163/12",
+            "time": "11 h",
+            "transcr": "Époux né le 13/04/1876 à Crugny."
+          }
         }
       ],
       "events": [],
@@ -8550,7 +8585,44 @@
       "occu": "jardinier à Trigny",
       "note": "Habitait à Trigny\n\n",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797779324093_h2mu",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "9 septembre 1901",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "I10",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Henri Victor Ernest Berthelin",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1797779324093_xxwu"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "vigneronne",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {
+              "birth": "13 avril 1876 à Crugny"
+            },
+            "mil": {},
+            "num": "1",
+            "cote": "2 E 163/12",
+            "time": "11 h",
+            "transcr": "Époux né le 13/04/1876 à Crugny."
+          },
+          "_mirrorOfPersonId": "I10"
+        }
+      ],
       "events": [],
       "famc": "F13",
       "fams": [
@@ -13671,6 +13743,10 @@
     {
       "id": "EXT_1797779315927_abif",
       "name": "Julia Mathilde Disant"
+    },
+    {
+      "id": "EXT_1797779324093_xxwu",
+      "name": "Henri Victor Ernest Berthelin"
     }
   ],
   "geoCache": {
@@ -13913,11 +13989,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797014414601,
-      "msg": "Lieux géolocalisés",
-      "via": ""
-    },
     {
       "ts": 1797014500290,
       "msg": "Modification événement frise",
@@ -16025,6 +16096,11 @@
       "msg": "Suggestion acceptée : acte de Ernest Théophile CAILLET",
       "via": "Muse",
       "n": 3
+    },
+    {
+      "ts": 1797779324093,
+      "msg": "Suggestion acceptée : acte de Marie Elisa CAILLET",
+      "via": "Muse"
     }
   ],
   "ageMargin": 1,
