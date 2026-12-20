@@ -9525,6 +9525,31 @@
             "cote": "registre 2 E 163/11",
             "transcr": "Publications de mariage les dimanches 23 et 30 octobre 1887 à Chenay, actes n°3 et 4 du registre 2 E 163/11. Future épouse : Anastasie Honorine Caillet, 20 ans, domiciliée à Chenay, fille d'Alexandre Caillet et de Joséphine Claire Léonie Herbillon. Futur époux : Marie Paul Eugène Charlogne, 26 ans, jardinier, domicilié à Merfy, fils de Jean Pierre Oscar Charlogne et de Marie Victoire Dubois. Mariage célébré le 8 novembre 1887 à Chenay."
           }
+        },
+        {
+          "id": "DOC_1797779276558_9xqa",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "14 avril 1867",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "2",
+            "cote": "2 E 163/9",
+            "transcr": "Parents : Alexandre Caillet et Joséphine Claire Léonie Herbillon."
+          }
         }
       ],
       "events": [],
@@ -13532,11 +13557,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797014338509,
-      "msg": "Modification événement frise",
-      "via": ""
-    },
-    {
       "ts": 1797014339591,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -15642,6 +15662,11 @@
       "msg": "Suggestion acceptée : acte de Clément Toussaint CAILLET",
       "via": "Muse",
       "n": 2
+    },
+    {
+      "ts": 1797779276558,
+      "msg": "Suggestion acceptée : acte de Anastasie Honorine CAILLET",
+      "via": "Muse"
     }
   ],
   "ageMargin": 1,
