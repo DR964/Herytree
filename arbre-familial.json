@@ -5887,6 +5887,30 @@
             "marginal": "Décès le 15/02/1952 à Chenay, d'après la mention marginale sur son acte de naissance du 24/06/1881 à Chenay.",
             "transcr": "Décès d'après la mention marginale sur son acte de naissance du 24/06/1881 à Chenay."
           }
+        },
+        {
+          "id": "DOC_1797779307473_0umd",
+          "title": "",
+          "category": "Acte de décès",
+          "customCategory": "",
+          "date": "15 février 1952",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "marginal": "Décès le 15/02/1952 à Chenay, d'après la mention marginale sur son acte de naissance du 24/06/1881 à Chenay.",
+            "transcr": "Décès d'après la mention marginale sur son acte de naissance du 24/06/1881 à Chenay."
+          }
         }
       ],
       "events": [],
@@ -13763,11 +13787,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797014389607,
-      "msg": "Mise à jour",
-      "via": ""
-    },
-    {
       "ts": 1797014410569,
       "msg": "Modification birt.place de Jules Germain BAGARY",
       "via": "",
@@ -15873,6 +15892,11 @@
     {
       "ts": 1797779303033,
       "msg": "Suggestion acceptée : acte de Ernest Théophile CAILLET",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797779307474,
+      "msg": "Suggestion acceptée : acte de Henry CAILLET",
       "via": "Muse"
     }
   ],
