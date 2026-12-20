@@ -13237,14 +13237,25 @@
     "penacova, portugal": [
       40.2702086,
       -8.2810743
+    ],
+    "chenay, marne, france": [
+      49.297547,
+      3.930486
+    ],
+    "rue de bicêtre, gentilly": [
+      48.812317,
+      2.342606
+    ],
+    "47 rue du faubourg-saint-jacques, paris 14e": [
+      48.837177,
+      2.338651
+    ],
+    "123 boulevard de port-royal, paris 14e": [
+      48.839126,
+      2.33793
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797001917898,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
     {
       "ts": 1797001928799,
       "msg": "Ajout témoin sur Marie Félicie Joséphine CAILLET",
@@ -15350,6 +15361,11 @@
     {
       "ts": 1797422613256,
       "msg": "Suppression acte sur Victor Prosper BAGARY",
+      "via": ""
+    },
+    {
+      "ts": 1797771237884,
+      "msg": "Lieux géolocalisés",
       "via": ""
     }
   ],
