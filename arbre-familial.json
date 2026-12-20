@@ -8349,6 +8349,32 @@
             "time": "11 h",
             "transcr": "Épouse 20 ans, épicière ; témoins dont Aimé Caillet et Jean Baptiste Albert Jonot."
           }
+        },
+        {
+          "id": "DOC_1797779320098_2yjp",
+          "title": "",
+          "category": "Acte de décès",
+          "customCategory": "",
+          "date": "19 mars 1899",
+          "place": "Chenay (51)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "charpentier",
+          "spouseOccupation": "",
+          "householdAddress": "Chenay (51)",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "1",
+            "cote": "2 E 163/12",
+            "time": "6 h",
+            "transcr": "Décès le 19/03/1899 à Chenay."
+          }
         }
       ],
       "events": [],
@@ -15995,10 +16021,10 @@
       "via": "Muse"
     },
     {
-      "ts": 1797779315928,
+      "ts": 1797779320098,
       "msg": "Suggestion acceptée : acte de Ernest Théophile CAILLET",
       "via": "Muse",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1,
