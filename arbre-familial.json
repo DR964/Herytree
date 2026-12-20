@@ -8238,6 +8238,32 @@
             "cote": "registre 2 E 163/12",
             "transcr": "Publications de mariage les dimanches 17 et 24 juin 1894 à Chenay, actes n°7 et 8 du registre 2 E 163/12. Futur époux : Ernest Théophile Caillet, 30 ans, charpentier, domicilié à Chenay, fils de Toussaint Antoine Caillet et de Marie Cécile Honorine Grignon. Future épouse : Julia Mathilde Disant, 20 ans, fille de Clovis Disant, décédé, et de Francine Rosalie Petit, aubergiste. Mariage célébré le 3 juillet 1894 à Chenay."
           }
+        },
+        {
+          "id": "DOC_1797779303033_7alc",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "21 janvier 1864",
+          "place": "Chenay (51)",
+          "url": "https://archives.marne.fr/ark:/86869/h1r2zdn8btgm/84190820-9cc5-4b46-bc9a-b6f47890efcf",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "1",
+            "cote": "2 E 163/9",
+            "decl": "27 janvier 1864",
+            "transcr": "Parents : Toussaint Antoine Caillet et Marie Cécile Honorine Grignon. Acte rédigé le 27/01/1864."
+          }
         }
       ],
       "events": [],
@@ -13737,11 +13763,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797014388839,
-      "msg": "Modification birt.place de Henri Justin Joseph BAGARY",
-      "via": ""
-    },
-    {
       "ts": 1797014389607,
       "msg": "Mise à jour",
       "via": ""
@@ -15847,6 +15868,11 @@
     {
       "ts": 1797779298187,
       "msg": "Suggestion acceptée : acte de Henry CAILLET",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797779303033,
+      "msg": "Suggestion acceptée : acte de Ernest Théophile CAILLET",
       "via": "Muse"
     }
   ],
