@@ -2940,6 +2940,39 @@
             "transcr": "Mariage d'après mention marginale."
           },
           "_mirrorOfPersonId": "I500115"
+        },
+        {
+          "id": "DOC_1797869286189_l0jf",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "15 novembre 1914",
+          "place": "Courcelles-Sapicourt",
+          "url": "https://archives.marne.fr/ark:/86869/spk13gr47bm2/f7be7ebb-9543-40f8-801f-4d4f42e0e5d6",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "I500259",
+              "name": "Henri Justin Joseph BAGARY",
+              "role": "Père"
+            },
+            {
+              "personId": "I500258",
+              "name": "Suzanne Emilie HERBLIN",
+              "role": "Mère"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {}
+          }
         }
       ],
       "events": [],
@@ -15395,11 +15428,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797255695399,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797255920226,
       "msg": "Détails d’acte de Rose Ernest CAILLET",
       "via": "",
@@ -17497,6 +17525,11 @@
     {
       "ts": 1797869281424,
       "msg": "Suggestion acceptée : acte de Robert Clément CAILLET",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797869286189,
+      "msg": "Suggestion acceptée : acte de Cécile Réjane France BAGARY",
       "via": "Muse"
     }
   ],
