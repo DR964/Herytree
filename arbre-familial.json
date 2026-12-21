@@ -10453,7 +10453,35 @@
       "occu": "",
       "note": "Descendance prouvée par actes : Edouard Alexandre Bagary (né 26 mars 1835 Gentilly) ; sa fille Louise Emilie Bagary (née 28 juillet 1866 Gentilly, acte n° 114, mère Marie Louise Boullenat) ; ses enfants Alice (née 20 mai 1888 Paris 14e, acte n° 2481), Eugénie (née 14 octobre 1890 Paris 14e, acte n° 5411) et Eugène (né 20 juillet 1892 Paris 14e, acte n° 4412), père non dénommé. Vigilance : Louise est dite Emilie sur son acte de naissance mais Eugénie sur les actes de ses enfants — identification très probable (âges concordants) mais à confirmer avant fusion. Pistes non vérifiées par acte : Hyppolite Auguste Bagary (11 juin 1839) et Henry Constant Bagary (20 février 1841), vus seulement dans la table décennale de Gentilly 1833-1842. Variante d'orthographe : la mère est écrite Callot sur l'acte de 1835. Acte de naissance n°2, Gentilly, 8 janvier 1808 : né le 7 janvier 1808 à 22h, fils de François Honoré Bagary, déchargeur à Gentilly, et de Marie Moltige (mariés à Paris vers 1800).",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797856914939_gv25",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "7 janvier 1808",
+          "place": "Gentilly (94)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "2",
+            "time": "22 h",
+            "birthDate": "7 janvier 1808 à 22 h",
+            "decl": "8 janvier 1808",
+            "transcr": "Parents : François Honoré Bagary et Marie Moltige. Acte n°2 du 8 janvier 1808 à Gentilly, né le 7 janvier 1808 à 22h, d'après la note de la fiche."
+          }
+        }
+      ],
       "events": [],
       "famc": "F116",
       "fams": [
@@ -14387,12 +14415,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797015227497,
-      "msg": "Modification birt.place de Suzanne Emilie HERBLIN",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797015330052,
       "msg": "Modification union (frise)",
       "via": "",
@@ -16499,6 +16521,11 @@
     {
       "ts": 1797856902661,
       "msg": "Suggestion acceptée : acte de Amélie Victoria QUARRÉ",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797856914939,
+      "msg": "Suggestion acceptée : acte de Louis Jean Baptiste BAGARY",
       "via": "Muse"
     }
   ],
