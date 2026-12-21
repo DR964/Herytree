@@ -15545,17 +15545,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797256171719,
-      "msg": "Détails d’acte de Marie Elisa CAILLET",
-      "via": "",
-      "n": 4
-    },
-    {
-      "ts": 1797256176688,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797256339205,
       "msg": "Détails d’acte de Marie Elisa CAILLET",
       "via": "",
@@ -17645,6 +17634,16 @@
       "msg": "Détails d’acte de Louis Jean Baptiste BAGARY",
       "via": "",
       "n": 5
+    },
+    {
+      "ts": 1797869578491,
+      "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797869579302,
+      "msg": "Mise à jour",
+      "via": ""
     }
   ],
   "ageMargin": 1,
