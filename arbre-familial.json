@@ -11086,7 +11086,7 @@
           ],
           "subjectOccupation": "",
           "spouseOccupation": "",
-          "householdAddress": "Rue du Vieux Marché, faubourg Saint-Léonard, Corbeil (Corbeil Essonnem, chez le sieur Defaye, aubergiste (domicile de l’époux)",
+          "householdAddress": "Rue du Vieux Marché, faubourg Saint-Léonard, Corbeil (Corbeil Essonne), chez le sieur Defaye, aubergiste (domicile de l’époux)",
           "note": "Suggéré par Muse",
           "mediaType": "url",
           "dataUrl": "",
@@ -11102,7 +11102,7 @@
             "c": {
               "age": "23 ans passés",
               "birth": "Née à Corbeil le 18/02/1806",
-              "residence": "Rue du Vieux Marché, faubourg Saint-Léonard, Corbeil (Corbeil Essonnem, chez le sieur Defaye, aubergiste (domicile de l’époux)",
+              "residence": "Rue du Vieux Marché, faubourg Saint-Léonard, Corbeil (Corbeil Essonne), chez le sieur Defaye, aubergiste (domicile de l’époux)",
               "withParents": "oui",
               "status": "Majeure ; profession non indiquée dans l’acte"
             },
@@ -11235,7 +11235,7 @@
           ],
           "subjectOccupation": "",
           "spouseOccupation": "",
-          "householdAddress": "Rue du Vieux Marché, faubourg Saint-Léonard, Corbeil (Corbeil Essonnem, chez le sieur Defaye, aubergiste (domicile de l’époux)",
+          "householdAddress": "Rue du Vieux Marché, faubourg Saint-Léonard, Corbeil (Corbeil Essonne), chez le sieur Defaye, aubergiste (domicile de l’époux)",
           "note": "Suggéré par Muse",
           "mediaType": "url",
           "dataUrl": "",
@@ -17641,10 +17641,10 @@
       "via": ""
     },
     {
-      "ts": 1797869572298,
+      "ts": 1797869577868,
       "msg": "Détails d’acte de Louis Jean Baptiste BAGARY",
       "via": "",
-      "n": 4
+      "n": 5
     }
   ],
   "ageMargin": 1,
