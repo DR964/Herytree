@@ -10480,6 +10480,129 @@
             "decl": "8 janvier 1808",
             "transcr": "Parents : François Honoré Bagary et Marie Moltige. Acte n°2 du 8 janvier 1808 à Gentilly, né le 7 janvier 1808 à 22h, d'après la note de la fiche."
           }
+        },
+        {
+          "id": "DOC_1797856926036_d87h",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "14/07/1829",
+          "place": "Corbeil (aujourd’hui Corbeil-Essonnes, Essonne), hôtel de la mairie",
+          "url": "https://archives.essonne.fr/ark:/28047/nm80pl9hv6xj/6108a63e-790e-4249-98d4-767c7c57f33d",
+          "spouseId": "I42",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Joséphine Calot",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1797856926036_qbi8"
+            },
+            {
+              "personId": "",
+              "name": "Valentin Honoré Bagary",
+              "role": "Père de l’époux",
+              "age": "65 ans",
+              "occupation": "Marchand de vins",
+              "residence": "Barrière de Fontainebleau, commune de Gentilly",
+              "sign": "ne sait pas signer",
+              "notes": "Présent et consentant ; déclare ne savoir signer",
+              "externalId": "EXT_1797856926036_3n64"
+            },
+            {
+              "personId": "",
+              "name": "Marie Mottiège",
+              "role": "Mère de l’époux",
+              "notes": "Décédée à Paris le 23/01/1808 ; orthographe du nom à confirmer sur l’image",
+              "deceased": true,
+              "externalId": "EXT_1797856926036_c5lm"
+            },
+            {
+              "personId": "",
+              "name": "Pierre Calot",
+              "role": "Père de l’épouse",
+              "age": "54 ans",
+              "occupation": "Tonnelier",
+              "residence": "Rue de la Juiverie, Corbeil",
+              "notes": "Présent et consentant",
+              "externalId": "EXT_1797856926036_zdff"
+            },
+            {
+              "personId": "",
+              "name": "Charlotte Derouin",
+              "role": "Mère de l’épouse",
+              "age": "44 ans",
+              "residence": "Rue de la Juiverie, Corbeil",
+              "sign": "ne sait pas signer",
+              "notes": "Présente et consentante ; déclare ne savoir signer. Lue Derouin dans l’acte de naissance de Joséphine, Drouin possible dans l’acte de mariage",
+              "externalId": "EXT_1797856926036_umdg"
+            },
+            {
+              "personId": "",
+              "name": "Louis Jean Étienne Duval",
+              "role": "Témoin",
+              "age": "36 ans",
+              "occupation": "Charron",
+              "externalId": "EXT_1797856926036_v8ty"
+            },
+            {
+              "personId": "",
+              "name": "Jean Matier",
+              "role": "Témoin",
+              "age": "27 ans",
+              "occupation": "Employé à la barrière de Fontainebleau",
+              "residence": "Barrière de Fontainebleau, commune de Gentilly",
+              "notes": "Nom incertain (lecture Matier à confirmer)",
+              "externalId": "EXT_1797856926036_0lat"
+            },
+            {
+              "personId": "",
+              "name": "Aubert dit Dubois",
+              "role": "Témoin",
+              "age": "63 ans",
+              "occupation": "Boulanger",
+              "residence": "Rue de la Juiverie, Corbeil",
+              "externalId": "EXT_1797856926036_7ub4"
+            },
+            {
+              "personId": "",
+              "name": "Pierre Matthieu Roger",
+              "role": "Témoin",
+              "age": "25 ans",
+              "occupation": "Chapelier",
+              "residence": "Corbeil",
+              "externalId": "EXT_1797856926036_30h6"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "Rue du Vieux Marché, faubourg Saint-Léonard, Corbeil, chez le sieur Defaye, aubergiste (domicile de l’époux)",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "age": "21 ans",
+              "birth": "Né à Gentilly le 07/01/1808",
+              "residence": "Corbeil, rue du Vieux Marché, faubourg Saint-Léonard, chez le sieur Defaye, aubergiste",
+              "withParents": "autre",
+              "status": "Mineur quant au mariage ; profession non indiquée dans l’acte",
+              "motherDead": true
+            },
+            "c": {
+              "age": "23 ans passés",
+              "birth": "Née à Corbeil le 18/02/1806",
+              "residence": "Corbeil, rue de la Juiverie, faubourg Saint-Spire, chez son père",
+              "withParents": "oui",
+              "status": "Majeure ; profession non indiquée dans l’acte"
+            },
+            "mil": {},
+            "num": "12",
+            "cote": "4E/699, registre des mariages de Corbeil 1827-1831, image 99",
+            "time": "midi",
+            "banns": "Publications à Corbeil et à Gentilly les dimanches 20 et 28 juin 1829, sans opposition",
+            "consent": "Consentements donnés à haute voix par le père de l’époux et les père et mère de l’épouse, présents ; mère de l’époux décédée",
+            "transcr": "Mariage célébré à Corbeil, hôtel de la mairie, le 14/07/1829 à midi, entre Louis Jean Baptiste Bagary, 21 ans, mineur quant au mariage, né à Gentilly le 07/01/1808, demeurant à Corbeil, rue du Vieux Marché, faubourg Saint-Léonard, chez le sieur Defaye, aubergiste, et Joséphine Calot, 23 ans passés, majeure, née à Corbeil le 18/02/1806, demeurant à Corbeil, rue de la Juiverie, faubourg Saint-Spire, chez son père. Professions des époux non indiquées dans l’acte. Publications à Corbeil et à Gentilly les dimanches 20 et 28 juin 1829 sans opposition ; consentements donnés à haute voix par le père de l’époux et les père et mère de l’épouse, présents."
+          }
         }
       ],
       "events": [],
@@ -10506,7 +10629,132 @@
       "occu": "",
       "note": "Domiciliée Maison Blanche, Gentilly, avec son mari Louis Jean Baptiste Bagary. Mère de Edouard Alexandre (1835), Joséphine Catherine Adeline (1837), Victor Prosper (1843), Jules Germain (1845) et Louis Eugène (1850). Nom orthographié Collet, Collot ou Callot selon les actes.",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797856926036_d87h",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "14/07/1829",
+          "place": "Corbeil (aujourd’hui Corbeil-Essonnes, Essonne), hôtel de la mairie",
+          "url": "https://archives.essonne.fr/ark:/28047/nm80pl9hv6xj/6108a63e-790e-4249-98d4-767c7c57f33d",
+          "spouseId": "I41",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Joséphine Calot",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1797856926036_qbi8"
+            },
+            {
+              "personId": "",
+              "name": "Valentin Honoré Bagary",
+              "role": "Père de l’époux",
+              "age": "65 ans",
+              "occupation": "Marchand de vins",
+              "residence": "Barrière de Fontainebleau, commune de Gentilly",
+              "sign": "ne sait pas signer",
+              "notes": "Présent et consentant ; déclare ne savoir signer",
+              "externalId": "EXT_1797856926036_3n64"
+            },
+            {
+              "personId": "",
+              "name": "Marie Mottiège",
+              "role": "Mère de l’époux",
+              "notes": "Décédée à Paris le 23/01/1808 ; orthographe du nom à confirmer sur l’image",
+              "deceased": true,
+              "externalId": "EXT_1797856926036_c5lm"
+            },
+            {
+              "personId": "",
+              "name": "Pierre Calot",
+              "role": "Père de l’épouse",
+              "age": "54 ans",
+              "occupation": "Tonnelier",
+              "residence": "Rue de la Juiverie, Corbeil",
+              "notes": "Présent et consentant",
+              "externalId": "EXT_1797856926036_zdff"
+            },
+            {
+              "personId": "",
+              "name": "Charlotte Derouin",
+              "role": "Mère de l’épouse",
+              "age": "44 ans",
+              "residence": "Rue de la Juiverie, Corbeil",
+              "sign": "ne sait pas signer",
+              "notes": "Présente et consentante ; déclare ne savoir signer. Lue Derouin dans l’acte de naissance de Joséphine, Drouin possible dans l’acte de mariage",
+              "externalId": "EXT_1797856926036_umdg"
+            },
+            {
+              "personId": "",
+              "name": "Louis Jean Étienne Duval",
+              "role": "Témoin",
+              "age": "36 ans",
+              "occupation": "Charron",
+              "externalId": "EXT_1797856926036_v8ty"
+            },
+            {
+              "personId": "",
+              "name": "Jean Matier",
+              "role": "Témoin",
+              "age": "27 ans",
+              "occupation": "Employé à la barrière de Fontainebleau",
+              "residence": "Barrière de Fontainebleau, commune de Gentilly",
+              "notes": "Nom incertain (lecture Matier à confirmer)",
+              "externalId": "EXT_1797856926036_0lat"
+            },
+            {
+              "personId": "",
+              "name": "Aubert dit Dubois",
+              "role": "Témoin",
+              "age": "63 ans",
+              "occupation": "Boulanger",
+              "residence": "Rue de la Juiverie, Corbeil",
+              "externalId": "EXT_1797856926036_7ub4"
+            },
+            {
+              "personId": "",
+              "name": "Pierre Matthieu Roger",
+              "role": "Témoin",
+              "age": "25 ans",
+              "occupation": "Chapelier",
+              "residence": "Corbeil",
+              "externalId": "EXT_1797856926036_30h6"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "Rue du Vieux Marché, faubourg Saint-Léonard, Corbeil, chez le sieur Defaye, aubergiste (domicile de l’époux)",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "age": "21 ans",
+              "birth": "Né à Gentilly le 07/01/1808",
+              "residence": "Corbeil, rue du Vieux Marché, faubourg Saint-Léonard, chez le sieur Defaye, aubergiste",
+              "withParents": "autre",
+              "status": "Mineur quant au mariage ; profession non indiquée dans l’acte",
+              "motherDead": true
+            },
+            "c": {
+              "age": "23 ans passés",
+              "birth": "Née à Corbeil le 18/02/1806",
+              "residence": "Corbeil, rue de la Juiverie, faubourg Saint-Spire, chez son père",
+              "withParents": "oui",
+              "status": "Majeure ; profession non indiquée dans l’acte"
+            },
+            "mil": {},
+            "num": "12",
+            "cote": "4E/699, registre des mariages de Corbeil 1827-1831, image 99",
+            "time": "midi",
+            "banns": "Publications à Corbeil et à Gentilly les dimanches 20 et 28 juin 1829, sans opposition",
+            "consent": "Consentements donnés à haute voix par le père de l’époux et les père et mère de l’épouse, présents ; mère de l’époux décédée",
+            "transcr": "Mariage célébré à Corbeil, hôtel de la mairie, le 14/07/1829 à midi, entre Louis Jean Baptiste Bagary, 21 ans, mineur quant au mariage, né à Gentilly le 07/01/1808, demeurant à Corbeil, rue du Vieux Marché, faubourg Saint-Léonard, chez le sieur Defaye, aubergiste, et Joséphine Calot, 23 ans passés, majeure, née à Corbeil le 18/02/1806, demeurant à Corbeil, rue de la Juiverie, faubourg Saint-Spire, chez son père. Professions des époux non indiquées dans l’acte. Publications à Corbeil et à Gentilly les dimanches 20 et 28 juin 1829 sans opposition ; consentements donnés à haute voix par le père de l’époux et les père et mère de l’épouse, présents."
+          },
+          "_mirrorOfPersonId": "I41"
+        }
+      ],
       "events": [
         {
           "type": "move",
@@ -14198,6 +14446,42 @@
     {
       "id": "EXT_1797856712049_ggc9",
       "name": "Adelle-Eugénie Ecart"
+    },
+    {
+      "id": "EXT_1797856926036_qbi8",
+      "name": "Joséphine Calot"
+    },
+    {
+      "id": "EXT_1797856926036_3n64",
+      "name": "Valentin Honoré Bagary"
+    },
+    {
+      "id": "EXT_1797856926036_c5lm",
+      "name": "Marie Mottiège"
+    },
+    {
+      "id": "EXT_1797856926036_zdff",
+      "name": "Pierre Calot"
+    },
+    {
+      "id": "EXT_1797856926036_umdg",
+      "name": "Charlotte Derouin"
+    },
+    {
+      "id": "EXT_1797856926036_v8ty",
+      "name": "Louis Jean Étienne Duval"
+    },
+    {
+      "id": "EXT_1797856926036_0lat",
+      "name": "Jean Matier"
+    },
+    {
+      "id": "EXT_1797856926036_7ub4",
+      "name": "Aubert dit Dubois"
+    },
+    {
+      "id": "EXT_1797856926036_30h6",
+      "name": "Pierre Matthieu Roger"
     }
   ],
   "geoCache": {
@@ -14440,11 +14724,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797247288580,
-      "msg": "Suppression relation F3",
-      "via": ""
-    },
     {
       "ts": 1797247304975,
       "msg": "Liaison mother entre Aimé Louis Léon CAILLET et Joséphine Claire Léonie HERBILLON",
@@ -16551,6 +16830,11 @@
     {
       "ts": 1797856919061,
       "msg": "Suggestion acceptée : acte de Edouard Alexandre BAGARY",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797856926037,
+      "msg": "Suggestion acceptée : acte de Louis Jean Baptiste BAGARY",
       "via": "Muse"
     }
   ],
