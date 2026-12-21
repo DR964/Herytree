@@ -9505,13 +9505,13 @@
               "age": "46 ans"
             },
             {
-              "personId": "",
-              "name": "Jean Marie Désiré Quarré",
+              "personId": "I35",
+              "name": "Jean Marie Désiré QUARRÉ",
               "role": "Beau-père",
               "occupation": "vigneron",
               "residence": "Prouilly (51)",
               "relation": "beau-père",
-              "externalId": "EXT_1797422053482_x7f5"
+              "age": "63 ans"
             },
             {
               "personId": "",
@@ -16980,10 +16980,10 @@
       "via": ""
     },
     {
-      "ts": 1797857132236,
+      "ts": 1797857138827,
       "msg": "Personnes citées complétées",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1,
