@@ -11014,7 +11014,7 @@
               "role": "Père de l’époux",
               "age": "65 ans",
               "occupation": "Marchand de vins",
-              "residence": "Barrière de Fontainebleau, Gentilly",
+              "residence": "Barrière de Fontainebleau, Gentilly (51)",
               "sign": "ne sait pas signer",
               "notes": "Présent et consentant ; déclare ne savoir signer",
               "externalId": "EXT_1797856926036_3n64"
@@ -11163,7 +11163,7 @@
               "role": "Père de l’époux",
               "age": "65 ans",
               "occupation": "Marchand de vins",
-              "residence": "Barrière de Fontainebleau, Gentilly",
+              "residence": "Barrière de Fontainebleau, Gentilly (51)",
               "sign": "ne sait pas signer",
               "notes": "Présent et consentant ; déclare ne savoir signer",
               "externalId": "EXT_1797856926036_3n64"
@@ -17641,9 +17641,10 @@
       "via": ""
     },
     {
-      "ts": 1797869496877,
+      "ts": 1797869500213,
       "msg": "Détails d’acte de Louis Jean Baptiste BAGARY",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
