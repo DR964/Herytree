@@ -9496,13 +9496,13 @@
               "age": "48 ans"
             },
             {
-              "personId": "",
-              "name": "Joséphine Claire Léonie Herbillon",
+              "personId": "I4",
+              "name": "Joséphine Claire Léonie HERBILLON",
               "role": "Mère",
               "occupation": "vigneronne",
               "residence": "Chenay (51)",
               "relation": "mère",
-              "externalId": "EXT_1797422053482_q27o"
+              "age": "46 ans"
             },
             {
               "personId": "",
@@ -16980,10 +16980,10 @@
       "via": ""
     },
     {
-      "ts": 1797857125970,
+      "ts": 1797857132236,
       "msg": "Personnes citées complétées",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1,
