@@ -14878,16 +14878,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797248836904,
-      "msg": "Lieux géolocalisés",
-      "via": ""
-    },
-    {
-      "ts": 1797252161695,
-      "msg": "Marge de vérification des âges",
-      "via": ""
-    },
-    {
       "ts": 1797254017722,
       "msg": "Modification given de Jean Baptistee HERBILLON",
       "via": ""
@@ -16987,6 +16977,16 @@
     {
       "ts": 1797857022482,
       "msg": "Personnes citées complétées",
+      "via": ""
+    },
+    {
+      "ts": 1797857022743,
+      "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797857024030,
+      "msg": "Mise à jour",
       "via": ""
     }
   ],
