@@ -11080,7 +11080,7 @@
               "role": "Témoin",
               "age": "25 ans",
               "occupation": "Chapelier",
-              "residence": "Corbeil (Corbeil ",
+              "residence": "Corbeil (Corbeil Essonne)",
               "externalId": "EXT_1797856926036_30h6"
             }
           ],
@@ -11229,7 +11229,7 @@
               "role": "Témoin",
               "age": "25 ans",
               "occupation": "Chapelier",
-              "residence": "Corbeil (Corbeil ",
+              "residence": "Corbeil (Corbeil Essonne)",
               "externalId": "EXT_1797856926036_30h6"
             }
           ],
@@ -17641,10 +17641,10 @@
       "via": ""
     },
     {
-      "ts": 1797869687174,
+      "ts": 1797869690098,
       "msg": "Détails d’acte de Louis Jean Baptiste BAGARY",
       "via": "",
-      "n": 9
+      "n": 10
     }
   ],
   "ageMargin": 1,
