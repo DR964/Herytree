@@ -10538,7 +10538,33 @@
       "occu": "",
       "note": "Acte de naissance : Gentilly, acte n° 66 du 27 mars 1835. Né le 26/03/1835, fils de Louis Jean Baptiste Bagary et de Marie Joséphine Callot. Attention : le n° 101 donné par la table alphabétique est faux, l'acte n° 101 de 1835 est celui de Joseph Benoît Brayez.",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797856919060_0i7e",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "26 mars 1835",
+          "place": "Gentilly (94)",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "66",
+            "decl": "27 mars 1835",
+            "transcr": "Né le 26 mars 1835 à Gentilly, fils de Louis Jean Baptiste Bagary et de Marie Joséphine Collet. Acte n°66 du 27 mars 1835."
+          }
+        }
+      ],
       "events": [],
       "famc": "F22",
       "fams": [
@@ -14415,12 +14441,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797015330052,
-      "msg": "Modification union (frise)",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797247288580,
       "msg": "Suppression relation F3",
       "via": ""
@@ -16526,6 +16546,11 @@
     {
       "ts": 1797856914939,
       "msg": "Suggestion acceptée : acte de Louis Jean Baptiste BAGARY",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797856919061,
+      "msg": "Suggestion acceptée : acte de Edouard Alexandre BAGARY",
       "via": "Muse"
     }
   ],
