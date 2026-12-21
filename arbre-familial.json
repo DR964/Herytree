@@ -6241,6 +6241,40 @@
             "cote": "FRAD075 RM D4R1 1147, images 878-879",
             "transcr": "Fiche matricule, classe 1902, matricule 997, cote FRAD075 RM D4R1 1147, images 878-879. Henri Justin Joseph Bagary, né le 17 août 1882 à Montrouge, fils de Jean Jules Germain Bagary et de Maria Amélie Denekre, domiciliés 56 rue de Flandre à Pantin. 26e RI à partir du 15 novembre 1903, puis 12e RI et 240e RI ; blessé le 12 novembre 1914 ; congé illimité le 14 août 1919 ; libéré le 15 octobre 1921."
           }
+        },
+        {
+          "id": "DOC_1797869234273_ety8",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "18 août 1882",
+          "place": "Montrouge",
+          "url": "https://archives.hauts-de-seine.fr/ark:/74903/vtafcd7f1dc2aa2d6ee/dao/0/26",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "I39",
+              "name": "Jules Germain BAGARY",
+              "role": "Père"
+            },
+            {
+              "personId": "",
+              "name": "Marie Amélie Denekre",
+              "role": "Mère",
+              "externalId": "EXT_1797869234273_s7xe"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {}
+          }
         }
       ],
       "events": [
@@ -14953,6 +14987,10 @@
     {
       "id": "EXT_1797867969120_g85t",
       "name": "Louise Alfredine ROUSSEL"
+    },
+    {
+      "id": "EXT_1797869234273_s7xe",
+      "name": "Marie Amélie Denekre"
     }
   ],
   "geoCache": {
@@ -15195,11 +15233,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797255380619,
-      "msg": "Enregistrement manuel",
-      "via": ""
-    },
     {
       "ts": 1797255476036,
       "msg": "Ajout d'un acte sur la fiche de Rose Ernest CAILLET",
@@ -17298,6 +17331,11 @@
     {
       "ts": 1797869229123,
       "msg": "Suggestion acceptée : acte de Marie Cécile Honorine GRIGNON",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797869234273,
+      "msg": "Suggestion acceptée : acte de Henri Justin Joseph BAGARY",
       "via": "Muse"
     }
   ],
