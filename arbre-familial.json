@@ -6358,6 +6358,35 @@
             "c": {},
             "mil": {}
           }
+        },
+        {
+          "id": "DOC_1797869295961_b69l",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "25 octobre 1904",
+          "place": "Merfy",
+          "url": "https://archives.marne.fr/ark:/86869/1wt6qbxfj495/342cba25-3487-4b2d-ac96-1d60d4a4672d",
+          "spouseId": "I500261",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Marthe Elisa DELIGAT",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1797869295961_5ad1"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {}
+          }
         }
       ],
       "events": [],
@@ -6600,7 +6629,38 @@
       "occu": "Sans Profession",
       "note": "",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797869295961_b69l",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "25 octobre 1904",
+          "place": "Merfy",
+          "url": "https://archives.marne.fr/ark:/86869/1wt6qbxfj495/342cba25-3487-4b2d-ac96-1d60d4a4672d",
+          "spouseId": "I500257",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Marthe Elisa DELIGAT",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1797869295961_5ad1"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {}
+          },
+          "_mirrorOfPersonId": "I500257"
+        }
+      ],
       "events": [],
       "famc": "",
       "fams": [
@@ -15218,6 +15278,10 @@
     {
       "id": "EXT_1797869274114_ue80",
       "name": "Maria"
+    },
+    {
+      "id": "EXT_1797869295961_5ad1",
+      "name": "Marthe Elisa DELIGAT"
     }
   ],
   "geoCache": {
@@ -17560,9 +17624,10 @@
       "via": "Muse"
     },
     {
-      "ts": 1797869290958,
+      "ts": 1797869295961,
       "msg": "Suggestion acceptée : acte de Henry CAILLET",
-      "via": "Muse"
+      "via": "Muse",
+      "n": 2
     }
   ],
   "ageMargin": 1,
