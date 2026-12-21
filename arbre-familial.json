@@ -11314,14 +11314,14 @@
           ],
           "subjectOccupation": "",
           "spouseOccupation": "",
-          "householdAddress": "Rue des Boucheries, faubourg Saint-Jacques, Corbeil",
+          "householdAddress": "Rue des Boucheries, faubourg Saint-Jacques, Corbeil (Corbeil Essonne)",
           "note": "Suggéré par Muse",
           "mediaType": "url",
           "dataUrl": "",
           "det": {
             "s": {
               "birth": "Née à Corbeil le 18/02/1806 à 6 h du matin",
-              "residence": "Rue des Boucheries, faubourg Saint-Jacques, Corbeil (domicile des parents)",
+              "residence": "Rue des Boucheries, faubourg Saint-Jacques, Corbeil (Corbeil Essonne)",
               "status": "Enfant nommée Joséphine Calot, aucun second prénom dans l’acte"
             },
             "c": {},
@@ -15546,12 +15546,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797256370580,
-      "msg": "Détails d’acte de Marie Elisa CAILLET",
-      "via": "",
-      "n": 3
-    },
-    {
       "ts": 1797256372920,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17644,6 +17638,11 @@
     {
       "ts": 1797869754159,
       "msg": "Modification acte de Marie Joséphine CALOT",
+      "via": ""
+    },
+    {
+      "ts": 1797869767748,
+      "msg": "Détails d’acte de Marie Joséphine CALOT",
       "via": ""
     }
   ],
