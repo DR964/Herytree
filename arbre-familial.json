@@ -11734,6 +11734,39 @@
             "banns": "29 septembre et 6 octobre 1889",
             "transcr": "Époux 28 ans, vigneron, né le 04/02/1861 à Pouillon, fils de Joseph Henri Jonot et Marguerite Mélanie Juiart."
           }
+        },
+        {
+          "id": "DOC_1797867984689_msg2",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "18 juin 1869",
+          "place": "Chenay",
+          "url": "https://archives.marne.fr/ark:/86869/h1r2zdn8btgm/8577436d-1e37-4330-a982-9bcd6470885c",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "I3",
+              "name": "Alexandre CAILLET",
+              "role": "Père"
+            },
+            {
+              "personId": "I4",
+              "name": "Joséphine Claire Léonie HERBILLON",
+              "role": "Mère"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {}
+          }
         }
       ],
       "events": [],
@@ -15106,11 +15139,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797255185088,
-      "msg": "Ajout témoin sur Robert Clément CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797255203057,
       "msg": "Détails d’acte de Robert Clément CAILLET",
       "via": ""
@@ -17208,6 +17236,11 @@
     {
       "ts": 1797867978879,
       "msg": "Suggestion acceptée : fiche de Séverin Louis Emile MANACHE",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797867984689,
+      "msg": "Suggestion acceptée : acte de Marie Alphonsine CAILLET",
       "via": "Muse"
     }
   ],
