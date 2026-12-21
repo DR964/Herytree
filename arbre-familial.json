@@ -15521,15 +15521,28 @@
     "123 boulevard de port-royal, paris 14e": [
       48.839126,
       2.33793
-    ]
+    ],
+    "rue du vieux marché, faubourg saint-léonard, corbeil, chez le sieur defaye, aubergiste (domicile de l’époux)": [
+      48.576244,
+      4.42962
+    ],
+    "corbeil, rue du vieux marché, faubourg saint-léonard, chez le sieur defaye, aubergiste": null,
+    "maison 28, ménage 37, route de champigny, tinqueux": [
+      49.249951,
+      3.989012
+    ],
+    "sarcy, marne, france": [
+      49.206697,
+      3.825832
+    ],
+    "corbeil, rue de la juiverie, faubourg saint-spire, chez son père": null,
+    "rue des boucheries, faubourg saint-jacques, corbeil": [
+      48.576244,
+      4.42962
+    ],
+    "rue des boucheries, faubourg saint-jacques, corbeil (domicile des parents)": null
   },
   "changeLog": [
-    {
-      "ts": 1797255937319,
-      "msg": "Enregistrement manuel",
-      "via": "",
-      "n": 2
-    },
     {
       "ts": 1797255993261,
       "msg": "Détails d’acte de Rose Ernest CAILLET",
@@ -17628,6 +17641,11 @@
       "msg": "Suggestion acceptée : acte de Henry CAILLET",
       "via": "Muse",
       "n": 2
+    },
+    {
+      "ts": 1797869308658,
+      "msg": "Lieux géolocalisés",
+      "via": ""
     }
   ],
   "ageMargin": 1,
