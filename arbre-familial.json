@@ -9818,10 +9818,11 @@
           "spouseId": "I36",
           "witnesses": [
             {
-              "personId": "",
-              "name": "Adelle-Eugénie Ecart",
+              "personId": "I36",
+              "name": "Adelle Eugénie ECART",
               "role": "Conjoint(e)",
-              "externalId": "EXT_1797856712049_ggc9"
+              "age": "25 ans",
+              "residence": "Prouilly (51)"
             }
           ],
           "subjectOccupation": "cultivateur",
@@ -9947,10 +9948,11 @@
           "spouseId": "I35",
           "witnesses": [
             {
-              "personId": "",
-              "name": "Adelle-Eugénie Ecart",
+              "personId": "I36",
+              "name": "Adelle Eugénie ECART",
               "role": "Conjoint(e)",
-              "externalId": "EXT_1797856712049_ggc9"
+              "age": "25 ans",
+              "residence": "Prouilly (51)"
             }
           ],
           "subjectOccupation": "",
@@ -14876,11 +14878,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797254833406,
-      "msg": "Ajout d'un acte sur la fiche de Robert Clément CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797254869206,
       "msg": "Modification acte de Robert Clément CAILLET",
       "via": "",
@@ -16981,6 +16978,11 @@
     {
       "ts": 1797857166891,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797857182814,
+      "msg": "Personnes citées complétées",
       "via": ""
     }
   ],
