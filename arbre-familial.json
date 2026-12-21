@@ -5493,6 +5493,36 @@
             "num": "37",
             "birthDate": "21 mai 1895"
           }
+        },
+        {
+          "id": "DOC_1797867969120_ptvb",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "28 janvier 1919",
+          "place": "Gouvieux",
+          "url": "https://ressources.archives.oise.fr/v2/ad60/visualiseur/registre.html?id=600304279",
+          "spouseId": "I500241",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Louise Alfredine ROUSSEL",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1797867969120_g85t"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "6"
+          }
         }
       ],
       "events": [],
@@ -5558,6 +5588,37 @@
             "num": "55",
             "birthDate": "1er août 1895"
           }
+        },
+        {
+          "id": "DOC_1797867969120_ptvb",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "28 janvier 1919",
+          "place": "Gouvieux",
+          "url": "https://ressources.archives.oise.fr/v2/ad60/visualiseur/registre.html?id=600304279",
+          "spouseId": "I500240",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Louise Alfredine ROUSSEL",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1797867969120_g85t"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "6"
+          },
+          "_mirrorOfPersonId": "I500240"
         }
       ],
       "events": [],
@@ -14798,6 +14859,10 @@
     {
       "id": "EXT_1797867963536_8chg",
       "name": "Amélie Angéline"
+    },
+    {
+      "id": "EXT_1797867969120_g85t",
+      "name": "Louise Alfredine ROUSSEL"
     }
   ],
   "geoCache": {
@@ -15040,11 +15105,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797255114177,
-      "msg": "Enregistrement manuel",
-      "via": ""
-    },
     {
       "ts": 1797255115571,
       "msg": "Acte enregistré",
@@ -17143,6 +17203,11 @@
     {
       "ts": 1797867963536,
       "msg": "Suggestion acceptée : acte de Louise Alfredine ROUSSEL",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797867969121,
+      "msg": "Suggestion acceptée : acte de Léon Henri RENAUD",
       "via": "Muse"
     }
   ],
