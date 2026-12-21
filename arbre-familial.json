@@ -6325,6 +6325,39 @@
             "marginal": "Décès le 15/02/1952 à Chenay, d'après la mention marginale sur son acte de naissance du 24/06/1881 à Chenay.",
             "transcr": "Décès d'après la mention marginale sur son acte de naissance du 24/06/1881 à Chenay."
           }
+        },
+        {
+          "id": "DOC_1797869290958_lehc",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "24 juin 1881",
+          "place": "Chenay",
+          "url": "https://archives.marne.fr/ark:/86869/1zs4xvfq0mwp/4f1f496a-9765-47b1-8aac-9fc2e294cfdf",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "I3",
+              "name": "Alexandre CAILLET",
+              "role": "Père"
+            },
+            {
+              "personId": "I4",
+              "name": "Joséphine Claire Léonie HERBILLON",
+              "role": "Mère"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {}
+          }
         }
       ],
       "events": [],
@@ -15428,12 +15461,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797255920226,
-      "msg": "Détails d’acte de Rose Ernest CAILLET",
-      "via": "",
-      "n": 12
-    },
-    {
       "ts": 1797255937319,
       "msg": "Enregistrement manuel",
       "via": "",
@@ -17530,6 +17557,11 @@
     {
       "ts": 1797869286189,
       "msg": "Suggestion acceptée : acte de Cécile Réjane France BAGARY",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797869290958,
+      "msg": "Suggestion acceptée : acte de Henry CAILLET",
       "via": "Muse"
     }
   ],
