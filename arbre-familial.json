@@ -14878,12 +14878,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797254869206,
-      "msg": "Modification acte de Robert Clément CAILLET",
-      "via": "",
-      "n": 3
-    },
-    {
       "ts": 1797255049579,
       "msg": "Détails d’acte de Robert Clément CAILLET",
       "via": "",
@@ -16983,6 +16977,11 @@
     {
       "ts": 1797857182814,
       "msg": "Personnes citées complétées",
+      "via": ""
+    },
+    {
+      "ts": 1797857183140,
+      "msg": "Fiche enregistrée",
       "via": ""
     }
   ],
