@@ -7889,7 +7889,31 @@
       "occu": "",
       "note": "",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797869224335_9lh9",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "14 novembre 1881",
+          "place": "Trigny",
+          "url": "https://archives.marne.fr/ark:/86869/9czst3vn1x5q/7d5985aa-e8d7-4ba1-8430-988154093b9f",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "marginal": "Décès : 17/08/1960 à Reims (simple date portée en marge)"
+          }
+        }
+      ],
       "events": [],
       "famc": "",
       "fams": [
@@ -15139,11 +15163,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797255207844,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797255380469,
       "msg": "Détails d’acte de Robert Clément CAILLET",
       "via": "",
@@ -17243,6 +17262,11 @@
       "msg": "Détails d’acte de Alexandre CAILLET",
       "via": "",
       "n": 4
+    },
+    {
+      "ts": 1797869224335,
+      "msg": "Suggestion acceptée : acte de Léna Victorine GUILLEMART",
+      "via": "Muse"
     }
   ],
   "ageMargin": 1,
