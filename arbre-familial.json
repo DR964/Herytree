@@ -11061,7 +11061,7 @@
               "role": "Témoin",
               "age": "27 ans",
               "occupation": "Employé à la barrière de Fontainebleau",
-              "residence": "Barrière de Fontainebleau, Gentilly",
+              "residence": "Barrière de Fontainebleau, Gentilly (51)",
               "notes": "Nom incertain (lecture Matier à confirmer)",
               "externalId": "EXT_1797856926036_0lat"
             },
@@ -11210,7 +11210,7 @@
               "role": "Témoin",
               "age": "27 ans",
               "occupation": "Employé à la barrière de Fontainebleau",
-              "residence": "Barrière de Fontainebleau, Gentilly",
+              "residence": "Barrière de Fontainebleau, Gentilly (51)",
               "notes": "Nom incertain (lecture Matier à confirmer)",
               "externalId": "EXT_1797856926036_0lat"
             },
@@ -17641,10 +17641,10 @@
       "via": ""
     },
     {
-      "ts": 1797869665104,
+      "ts": 1797869668584,
       "msg": "Détails d’acte de Louis Jean Baptiste BAGARY",
       "via": "",
-      "n": 5
+      "n": 6
     }
   ],
   "ageMargin": 1,
