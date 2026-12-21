@@ -6903,7 +6903,7 @@
             {
               "personId": "I7",
               "name": "Jean Pierre Marie Antoine CAILLET",
-              "role": "Témoin / Présent"
+              "role": ""
             },
             {
               "personId": "I19",
@@ -15139,11 +15139,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797255203057,
-      "msg": "Détails d’acte de Robert Clément CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797255207844,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17242,6 +17237,11 @@
       "ts": 1797867984689,
       "msg": "Suggestion acceptée : acte de Marie Alphonsine CAILLET",
       "via": "Muse"
+    },
+    {
+      "ts": 1797868103497,
+      "msg": "Détails d’acte de Alexandre CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1,
