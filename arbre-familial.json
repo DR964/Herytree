@@ -11271,7 +11271,7 @@
           "category": "Acte de naissance",
           "customCategory": "",
           "date": "18/02/1806",
-          "place": "Corbeil (aujourd’hui Corbeil-Essonnes, Essonne)",
+          "place": "Corbeil (Corbeil-Essonnes, Essonne)",
           "url": "https://archives.essonne.fr/ark:/28047/1t04wgmpks6c/b44ff92e-0d60-4190-84ea-bff7e30b7545",
           "spouseId": "",
           "witnesses": [
@@ -15546,11 +15546,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797256355809,
-      "msg": "Ajout témoin sur Marie Elisa CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797256370580,
       "msg": "Détails d’acte de Marie Elisa CAILLET",
       "via": "",
@@ -17645,6 +17640,11 @@
       "msg": "Détails d’acte de Louis Jean Baptiste BAGARY",
       "via": "",
       "n": 10
+    },
+    {
+      "ts": 1797869754159,
+      "msg": "Modification acte de Marie Joséphine CALOT",
+      "via": ""
     }
   ],
   "ageMargin": 1,
