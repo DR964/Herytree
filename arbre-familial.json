@@ -11337,13 +11337,13 @@
               "externalId": "EXT_1797422252321_5nsj"
             },
             {
-              "personId": "",
-              "name": "Marie Joséphine Collet",
+              "personId": "I42",
+              "name": "Marie Joséphine CALOT",
               "role": "Mère",
               "age": "environ 37 ans",
               "relation": "mère",
               "birth": "née vers 1806",
-              "externalId": "EXT_1797422252321_kb33"
+              "residence": "rue de Bicêtre, Gentilly"
             }
           ],
           "subjectOccupation": "",
@@ -14877,12 +14877,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797254394117,
-      "msg": "Détails d’acte de Henri Georges RENAUD",
-      "via": "",
-      "n": 11
-    },
-    {
       "ts": 1797254397685,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -16985,6 +16979,11 @@
     {
       "ts": 1797857065361,
       "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797857079690,
+      "msg": "Personnes citées complétées",
       "via": ""
     }
   ],
