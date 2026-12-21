@@ -9420,7 +9420,7 @@
         "cause": ""
       },
       "occu": "Cordonnierà Hermonville",
-      "note": "",
+      "note": "Naissance 25/10/1860 à Hermonville, parents Étienne × Adèle Noël d’après mariage (simple date, pas de justificatif d’acte de naissance).",
       "photo": "",
       "documents": [
         {
@@ -15106,11 +15106,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797255115571,
-      "msg": "Acte enregistré",
-      "via": ""
-    },
-    {
       "ts": 1797255185088,
       "msg": "Ajout témoin sur Robert Clément CAILLET",
       "via": ""
@@ -17208,6 +17203,11 @@
     {
       "ts": 1797867969121,
       "msg": "Suggestion acceptée : acte de Léon Henri RENAUD",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797867978879,
+      "msg": "Suggestion acceptée : fiche de Séverin Louis Emile MANACHE",
       "via": "Muse"
     }
   ],
