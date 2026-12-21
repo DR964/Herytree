@@ -15546,11 +15546,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797256372920,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797256493820,
       "msg": "Détails d’acte de Marie Elisa CAILLET",
       "via": "",
@@ -17643,6 +17638,11 @@
     {
       "ts": 1797869767748,
       "msg": "Détails d’acte de Marie Joséphine CALOT",
+      "via": ""
+    },
+    {
+      "ts": 1797869768566,
+      "msg": "Fiche enregistrée",
       "via": ""
     }
   ],
