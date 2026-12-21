@@ -11033,7 +11033,7 @@
               "role": "Père de l’épouse",
               "age": "54 ans",
               "occupation": "Tonnelier",
-              "residence": "Rue de la Juiverie, Corbeil",
+              "residence": "Rue de la Juiverie, Corbeil (Corbeil ",
               "notes": "Présent et consentant",
               "externalId": "EXT_1797856926036_zdff"
             },
@@ -11182,7 +11182,7 @@
               "role": "Père de l’épouse",
               "age": "54 ans",
               "occupation": "Tonnelier",
-              "residence": "Rue de la Juiverie, Corbeil",
+              "residence": "Rue de la Juiverie, Corbeil (Corbeil ",
               "notes": "Présent et consentant",
               "externalId": "EXT_1797856926036_zdff"
             },
@@ -15546,11 +15546,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797256341189,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797256355809,
       "msg": "Ajout témoin sur Marie Elisa CAILLET",
       "via": ""
@@ -17643,6 +17638,11 @@
     {
       "ts": 1797869583205,
       "msg": "Lieux géolocalisés",
+      "via": ""
+    },
+    {
+      "ts": 1797869636822,
+      "msg": "Détails d’acte de Louis Jean Baptiste BAGARY",
       "via": ""
     }
   ],
