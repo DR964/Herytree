@@ -9730,6 +9730,31 @@
             "transcr": "Époux 24 ans, charpentier, né le 17/11/1863 à Chenay ; épouse 21 ans, née le 13/07/1866 à Prouilly, fille de Jean Marie Désiré Quarré et Adelle-Eugénie Ecart. Publications les 29/01 et 05/02/1888 à Chenay et Prouilly. Contrat de mariage chez Me Gallois, notaire à Jonchery-sur-Vesle, le 11/02/1888."
           },
           "_mirrorOfPersonId": "I33"
+        },
+        {
+          "id": "DOC_1797856902661_m6in",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "13 juillet 1866",
+          "place": "Prouilly (51)",
+          "url": "https://archives.marne.fr/ark:/86869/tk568q4cd071/f2b40dc7-0827-4ee5-a117-e6c6e4db90d4",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "11",
+            "cote": "2 E 527/9",
+            "transcr": "Parents : Jean-Marie Désiré Quarré, vigneron, et Adelle-Eugénie Ecart. Témoins : Antoine Isidore Raguet, oncle ; Jean-Marie Augustin Fauvet, cousin."
+          }
         }
       ],
       "events": [],
@@ -14362,11 +14387,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797014623398,
-      "msg": "Lieux géolocalisés",
-      "via": ""
-    },
-    {
       "ts": 1797015227497,
       "msg": "Modification birt.place de Suzanne Emilie HERBLIN",
       "via": "",
@@ -16474,6 +16494,11 @@
     {
       "ts": 1797856770199,
       "msg": "Suggestion acceptée : famille de Muse",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797856902661,
+      "msg": "Suggestion acceptée : acte de Amélie Victoria QUARRÉ",
       "via": "Muse"
     }
   ],
