@@ -14877,17 +14877,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797254397685,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
-      "ts": 1797254494622,
-      "msg": "Détails d’acte de Henri Georges RENAUD",
-      "via": "",
-      "n": 6
-    },
-    {
       "ts": 1797254523751,
       "msg": "Acte enregistré",
       "via": "",
@@ -16984,6 +16973,16 @@
     {
       "ts": 1797857079690,
       "msg": "Personnes citées complétées",
+      "via": ""
+    },
+    {
+      "ts": 1797857079813,
+      "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797857080450,
+      "msg": "Mise à jour",
       "via": ""
     }
   ],
