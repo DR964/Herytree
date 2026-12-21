@@ -9477,14 +9477,14 @@
           "spouseId": "",
           "witnesses": [
             {
-              "personId": "",
-              "name": "Amélie Victoria Quarré",
+              "personId": "I34",
+              "name": "Amélie Victoria QUARRÉ",
               "role": "Conjointe",
               "age": "21 ans",
               "residence": "Prouilly (51)",
               "relation": "future épouse",
               "birth": "née à Prouilly",
-              "externalId": "EXT_1797422053482_n2df"
+              "occupation": "SP"
             },
             {
               "personId": "",
@@ -14877,12 +14877,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797254523751,
-      "msg": "Acte enregistré",
-      "via": "",
-      "n": 4
-    },
-    {
       "ts": 1797254542977,
       "msg": "Modification acte de Henri Georges RENAUD",
       "via": ""
@@ -16983,6 +16977,11 @@
     {
       "ts": 1797857080450,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797857121115,
+      "msg": "Personnes citées complétées",
       "via": ""
     }
   ],
