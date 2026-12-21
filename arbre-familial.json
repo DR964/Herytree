@@ -9827,7 +9827,7 @@
         }
       ],
       "events": [],
-      "famc": "",
+      "famc": "F123",
       "fams": [
         "F18"
       ]
@@ -11643,6 +11643,56 @@
       "id": "I316",
       "given": "Marie Jeanne",
       "surname": "Martin",
+      "sex": "F"
+    },
+    "I317": {
+      "birt": {
+        "date": "",
+        "place": ""
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "",
+      "fams": [
+        "F123"
+      ],
+      "id": "I317",
+      "given": "Jean-Marie Antoine",
+      "surname": "Quarré",
+      "sex": "M"
+    },
+    "I318": {
+      "birt": {
+        "date": "",
+        "place": ""
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "",
+      "fams": [
+        "F123"
+      ],
+      "id": "I318",
+      "given": "Marie-Emilie",
+      "surname": "Ragaut",
       "sex": "F"
     }
   },
@@ -13746,6 +13796,23 @@
         "date": "",
         "place": ""
       }
+    },
+    "F123": {
+      "id": "F123",
+      "husb": "I317",
+      "wife": "I318",
+      "children": [
+        "I35"
+      ],
+      "unionType": "marriage",
+      "marr": {
+        "date": "",
+        "place": ""
+      },
+      "div": {
+        "date": "",
+        "place": ""
+      }
     }
   },
   "externalWitnesses": [
@@ -14294,11 +14361,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797014614117,
-      "msg": "Modification événement frise",
-      "via": ""
-    },
     {
       "ts": 1797014623398,
       "msg": "Lieux géolocalisés",
@@ -16407,6 +16469,11 @@
     {
       "ts": 1797856712049,
       "msg": "Suggestion acceptée : acte de Jean Marie Désiré QUARRÉ",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797856770199,
+      "msg": "Suggestion acceptée : famille de Muse",
       "via": "Muse"
     }
   ],
