@@ -11042,7 +11042,7 @@
               "name": "Charlotte Derouin",
               "role": "Mère de l’épouse",
               "age": "44 ans",
-              "residence": "Rue de la Juiverie, Corbeil",
+              "residence": "Rue de la Juiverie, Corbeil (",
               "sign": "ne sait pas signer",
               "notes": "Présente et consentante ; déclare ne savoir signer. Lue Derouin dans l’acte de naissance de Joséphine, Drouin possible dans l’acte de mariage",
               "externalId": "EXT_1797856926036_umdg"
@@ -11191,7 +11191,7 @@
               "name": "Charlotte Derouin",
               "role": "Mère de l’épouse",
               "age": "44 ans",
-              "residence": "Rue de la Juiverie, Corbeil",
+              "residence": "Rue de la Juiverie, Corbeil (",
               "sign": "ne sait pas signer",
               "notes": "Présente et consentante ; déclare ne savoir signer. Lue Derouin dans l’acte de naissance de Joséphine, Drouin possible dans l’acte de mariage",
               "externalId": "EXT_1797856926036_umdg"
@@ -17641,10 +17641,10 @@
       "via": ""
     },
     {
-      "ts": 1797869639346,
+      "ts": 1797869646287,
       "msg": "Détails d’acte de Louis Jean Baptiste BAGARY",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1,
