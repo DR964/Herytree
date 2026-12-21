@@ -10291,13 +10291,13 @@
               "externalId": "EXT_1797422075166_3bqo"
             },
             {
-              "personId": "",
-              "name": "Marie Joséphine Collot",
+              "personId": "I42",
+              "name": "Marie Joséphine CALOT",
               "role": "Mère",
               "residence": "rue de Bicêtre, Gentilly",
               "relation": "mère",
               "notes": "Nom tel qu'écrit sur la fiche matricule : Marie Joséphine Collot. La fiche de l'arbre affiche « Marie Joséphine COLLOT OU CULLOT ».",
-              "externalId": "EXT_1797422075166_z5af"
+              "age": "60 ans"
             }
           ],
           "subjectOccupation": "chandelier",
@@ -14878,11 +14878,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797247735027,
-      "msg": "Mise à jour",
-      "via": ""
-    },
-    {
       "ts": 1797248836904,
       "msg": "Lieux géolocalisés",
       "via": ""
@@ -16987,6 +16982,11 @@
     {
       "ts": 1797856988627,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797857022482,
+      "msg": "Personnes citées complétées",
       "via": ""
     }
   ],
