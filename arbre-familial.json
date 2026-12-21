@@ -5454,7 +5454,47 @@
       "occu": "Employer au chemin de fer",
       "note": "Profession et domicile : employé des chemins de fer, à Braine (acte de naissance de son fils Henri Georges, n° 31 du 1er mai 1920).",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797867957289_jky9",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "21 mai 1895",
+          "place": "Selongey",
+          "url": "https://archives.cotedor.fr/v2/ad21/visualiseur/ir_ead_visu_lien.html?ir=26564&id=845641268",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Jean Claude RENAUD",
+              "role": "Père",
+              "externalId": "EXT_1797867957289_63ms"
+            },
+            {
+              "personId": "",
+              "name": "Marie Joséphine Delay",
+              "role": "Mère",
+              "externalId": "EXT_1797867957289_225c"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "birth": "21 mai 1895 à Selongey"
+            },
+            "c": {},
+            "mil": {},
+            "num": "37",
+            "birthDate": "21 mai 1895"
+          }
+        }
+      ],
       "events": [],
       "famc": "F500104",
       "fams": [
@@ -14702,6 +14742,14 @@
     {
       "id": "EXT_1797856958376_bs8v",
       "name": "Jean-Baptiste Bagnolet"
+    },
+    {
+      "id": "EXT_1797867957289_63ms",
+      "name": "Jean Claude RENAUD"
+    },
+    {
+      "id": "EXT_1797867957289_225c",
+      "name": "Marie Joséphine Delay"
     }
   ],
   "geoCache": {
@@ -14944,11 +14992,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797255050342,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
     {
       "ts": 1797255093424,
       "msg": "Détails d’acte de Robert Clément CAILLET",
@@ -17048,6 +17091,11 @@
     {
       "ts": 1797857216188,
       "msg": "Suggestion acceptée : famille de Muse",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797867957289,
+      "msg": "Suggestion acceptée : acte de Léon Henri RENAUD",
       "via": "Muse"
     }
   ],
