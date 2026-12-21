@@ -2849,6 +2849,39 @@
             "marginal": "Mariage le 16/04/1938, d'après mention marginale.",
             "transcr": "Mariage d'après mention marginale."
           }
+        },
+        {
+          "id": "DOC_1797869281424_8ke6",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "19 septembre 1908",
+          "place": "Chenay",
+          "url": "https://archives.marne.fr/ark:/86869/021rcvwhzq4j/78213d08-eae4-4e83-86ad-8a21f5a3033a",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "I500257",
+              "name": "Henry CAILLET",
+              "role": "Père"
+            },
+            {
+              "personId": "I500261",
+              "name": "Marthe Elisa DELIGAT",
+              "role": "Mère"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {}
+          }
         }
       ],
       "events": [],
@@ -15362,12 +15395,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797255695032,
-      "msg": "Détails d’acte de Rose Ernest CAILLET",
-      "via": "",
-      "n": 17
-    },
-    {
       "ts": 1797255695399,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17466,6 +17493,11 @@
       "msg": "Suggestion acceptée : acte de Albino Cordeiro PEREIRA",
       "via": "Muse",
       "n": 2
+    },
+    {
+      "ts": 1797869281424,
+      "msg": "Suggestion acceptée : acte de Robert Clément CAILLET",
+      "via": "Muse"
     }
   ],
   "ageMargin": 1,
