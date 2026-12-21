@@ -9756,7 +9756,34 @@
       "occu": "Vigneron",
       "note": "",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797856637617_exx6",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "26 août 1841",
+          "place": "Prouilly (51)",
+          "url": "https://archives.marne.fr/ark:/86869/qkv3mp7z01d4/8023a1c5-8831-49dc-b666-775573215751",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "23",
+            "cote": "2 E 527/6",
+            "decl": "27 août 1841",
+            "transcr": "Déclaré par son père Jean-Marie Antoine Quarré, 23 ans et demi, vigneron ; mère Marie-Emilie Ragaut, 21 ans et demi. Acte rédigé le 27/08/1841."
+          }
+        }
+      ],
       "events": [],
       "famc": "",
       "fams": [
@@ -14151,11 +14178,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797014520656,
-      "msg": "Modification union (frise)",
-      "via": ""
-    },
-    {
       "ts": 1797014521920,
       "msg": "Mise à jour",
       "via": ""
@@ -16264,6 +16286,11 @@
       "msg": "Suggestion acceptée : acte de Robert Clément CAILLET",
       "via": "Muse",
       "n": 2
+    },
+    {
+      "ts": 1797856637618,
+      "msg": "Suggestion acceptée : acte de Jean Marie Désiré QUARRÉ",
+      "via": "Muse"
     }
   ],
   "ageMargin": 1,
