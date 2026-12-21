@@ -15541,15 +15541,10 @@
       4.42962
     ],
     "rue des boucheries, faubourg saint-jacques, corbeil (domicile des parents)": null,
-    "corbeil (corbeil essone), rue du vieux marché, faubourg saint-léonard, chez le sieur defaye, aubergiste": null
+    "corbeil (corbeil essone), rue du vieux marché, faubourg saint-léonard, chez le sieur defaye, aubergiste": null,
+    "rue du vieux marché, faubourg saint-léonard, corbeil (corbeil essonne), chez le sieur defaye, aubergiste (domicile de l’époux)": null
   },
   "changeLog": [
-    {
-      "ts": 1797256339205,
-      "msg": "Détails d’acte de Marie Elisa CAILLET",
-      "via": "",
-      "n": 13
-    },
     {
       "ts": 1797256341189,
       "msg": "Mise à jour de l’arbre familial",
@@ -17643,6 +17638,11 @@
     {
       "ts": 1797869579302,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797869583205,
+      "msg": "Lieux géolocalisés",
       "via": ""
     }
   ],
