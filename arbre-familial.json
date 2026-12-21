@@ -9514,13 +9514,12 @@
               "age": "63 ans"
             },
             {
-              "personId": "",
-              "name": "Adelle Eugénie Ecart",
+              "personId": "I36",
+              "name": "Adelle Eugénie ECART",
               "role": "Belle-mère",
               "relation": "belle-mère",
               "notes": "Décédée avant l'acte.",
-              "deceased": true,
-              "externalId": "EXT_1797422053482_hfb7"
+              "deceased": true
             }
           ],
           "subjectOccupation": "charpentier",
@@ -14877,11 +14876,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797254636501,
-      "msg": "Enregistrement manuel",
-      "via": ""
-    },
-    {
       "ts": 1797254782968,
       "msg": "Modification note de Henri Georges RENAUD",
       "via": ""
@@ -16982,6 +16976,11 @@
     {
       "ts": 1797857140410,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797857165242,
+      "msg": "Détails d’acte de Clément Toussaint CAILLET",
       "via": ""
     }
   ],
