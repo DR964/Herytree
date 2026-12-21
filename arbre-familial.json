@@ -10753,6 +10753,76 @@
             "transcr": "Mariage célébré à Corbeil, hôtel de la mairie, le 14/07/1829 à midi, entre Louis Jean Baptiste Bagary, 21 ans, mineur quant au mariage, né à Gentilly le 07/01/1808, demeurant à Corbeil, rue du Vieux Marché, faubourg Saint-Léonard, chez le sieur Defaye, aubergiste, et Joséphine Calot, 23 ans passés, majeure, née à Corbeil le 18/02/1806, demeurant à Corbeil, rue de la Juiverie, faubourg Saint-Spire, chez son père. Professions des époux non indiquées dans l’acte. Publications à Corbeil et à Gentilly les dimanches 20 et 28 juin 1829 sans opposition ; consentements donnés à haute voix par le père de l’époux et les père et mère de l’épouse, présents."
           },
           "_mirrorOfPersonId": "I41"
+        },
+        {
+          "id": "DOC_1797856958376_1n7t",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "18/02/1806",
+          "place": "Corbeil (aujourd’hui Corbeil-Essonnes, Essonne)",
+          "url": "https://archives.essonne.fr/ark:/28047/1t04wgmpks6c/b44ff92e-0d60-4190-84ea-bff7e30b7545",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Pierre Calot",
+              "role": "Père",
+              "occupation": "Tonnelier",
+              "residence": "Rue des Boucheries, faubourg Saint-Jacques, Corbeil",
+              "notes": "Père de l’enfant, déclarant",
+              "externalId": "EXT_1797856958376_id6s"
+            },
+            {
+              "personId": "",
+              "name": "Charlotte Derouin",
+              "role": "Mère",
+              "residence": "Rue des Boucheries, faubourg Saint-Jacques, Corbeil",
+              "notes": "Mère de l’enfant, épouse en légitime mariage de Pierre Calot ; orthographe Derouin lue dans cet acte",
+              "externalId": "EXT_1797856958376_3vnf"
+            },
+            {
+              "personId": "",
+              "name": "Pierre Calot",
+              "role": "Témoin",
+              "occupation": "Tonnelier",
+              "residence": "Rue de la Pêcherie (lecture incertaine), faubourg Saint-Jacques, Corbeil",
+              "relation": "Grand-père paternel de l’enfant",
+              "notes": "Témoin, grand-père paternel de l’enfant",
+              "externalId": "EXT_1797856958376_8z4d"
+            },
+            {
+              "personId": "",
+              "name": "Jean-Baptiste Bagnolet",
+              "role": "Témoin",
+              "age": "39 ans",
+              "occupation": "Jardinier",
+              "residence": "Rue et faubourg Saint-Jacques, Corbeil",
+              "externalId": "EXT_1797856958376_bs8v"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "Rue des Boucheries, faubourg Saint-Jacques, Corbeil",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "birth": "Née à Corbeil le 18/02/1806 à 6 h du matin",
+              "residence": "Rue des Boucheries, faubourg Saint-Jacques, Corbeil (domicile des parents)",
+              "status": "Enfant nommée Joséphine Calot, aucun second prénom dans l’acte"
+            },
+            "c": {},
+            "mil": {},
+            "num": "39",
+            "cote": "4E/639, registre des naissances de Corbeil an XI-1807, image 171",
+            "time": "6 h du matin",
+            "birthDate": "18/02/1806 à 6 h du matin, Corbeil",
+            "decl": "28/02/1806 (date de rédaction)",
+            "legit": "légitime",
+            "transcr": "Naissance à Corbeil le 18/02/1806 à 6 h du matin de Joséphine Calot, aucun second prénom dans l’acte, fille de Pierre Calot, tonnelier, et de Charlotte Derouin, son épouse en légitime mariage, demeurant rue des Boucheries, faubourg Saint-Jacques à Corbeil. Acte rédigé le 28/02/1806."
+          }
         }
       ],
       "events": [
@@ -14482,6 +14552,22 @@
     {
       "id": "EXT_1797856926036_30h6",
       "name": "Pierre Matthieu Roger"
+    },
+    {
+      "id": "EXT_1797856958376_id6s",
+      "name": "Pierre Calot"
+    },
+    {
+      "id": "EXT_1797856958376_3vnf",
+      "name": "Charlotte Derouin"
+    },
+    {
+      "id": "EXT_1797856958376_8z4d",
+      "name": "Pierre Calot"
+    },
+    {
+      "id": "EXT_1797856958376_bs8v",
+      "name": "Jean-Baptiste Bagnolet"
     }
   ],
   "geoCache": {
@@ -14724,11 +14810,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797247304975,
-      "msg": "Liaison mother entre Aimé Louis Léon CAILLET et Joséphine Claire Léonie HERBILLON",
-      "via": ""
-    },
     {
       "ts": 1797247356149,
       "msg": "Changement de relation de conception pour Aimé Louis Léon CAILLET",
@@ -16835,6 +16916,11 @@
     {
       "ts": 1797856926037,
       "msg": "Suggestion acceptée : acte de Louis Jean Baptiste BAGARY",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797856958376,
+      "msg": "Suggestion acceptée : acte de Marie Joséphine COLLOT OU CULLOT",
       "via": "Muse"
     }
   ],
