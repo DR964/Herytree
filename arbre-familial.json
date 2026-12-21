@@ -9841,6 +9841,34 @@
             "mil": {},
             "transcr": "Adelle-Eugénie Ecart, épouse de Jean-Marie Désiré Quarré, vigneron à Prouilly, décédée le 5 novembre 1880 (lieu non confirmé, référence d'acte à retrouver)."
           }
+        },
+        {
+          "id": "DOC_1797856677842_uk73",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "22 février 1841",
+          "place": "Prouilly (51)",
+          "url": "https://archives.marne.fr/ark:/86869/qkv3mp7z01d4/52c59d37-2847-4e13-8fce-5d7acbfe7012",
+          "spouseId": "",
+          "witnesses": [],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "3",
+            "cote": "2 E 527/6",
+            "time": "16 h",
+            "birthDate": "22 février 1841 à 16 h",
+            "decl": "23 février 1841",
+            "transcr": "Déclarée par son père Eugène-Pierre-Marie Ecart, 23 ans, propriétaire ; mère Marie-Antoinette Meura, 32 ans. Acte rédigé le 23/02/1841."
+          }
         }
       ],
       "events": [],
@@ -14178,11 +14206,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797014521920,
-      "msg": "Mise à jour",
-      "via": ""
-    },
-    {
       "ts": 1797014538822,
       "msg": "Modification union (frise)",
       "via": ""
@@ -16290,6 +16313,11 @@
     {
       "ts": 1797856637618,
       "msg": "Suggestion acceptée : acte de Jean Marie Désiré QUARRÉ",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797856677842,
+      "msg": "Suggestion acceptée : acte de Adelle Eugénie ECART",
       "via": "Muse"
     }
   ],
