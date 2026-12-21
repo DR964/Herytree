@@ -11033,7 +11033,7 @@
               "role": "Père de l’épouse",
               "age": "54 ans",
               "occupation": "Tonnelier",
-              "residence": "Rue de la Juiverie, Corbeil (Corbeil ",
+              "residence": "Rue de la Juiverie, Corbeil (Corbeil Essonne)",
               "notes": "Présent et consentant",
               "externalId": "EXT_1797856926036_zdff"
             },
@@ -11182,7 +11182,7 @@
               "role": "Père de l’épouse",
               "age": "54 ans",
               "occupation": "Tonnelier",
-              "residence": "Rue de la Juiverie, Corbeil (Corbeil ",
+              "residence": "Rue de la Juiverie, Corbeil (Corbeil Essonne)",
               "notes": "Présent et consentant",
               "externalId": "EXT_1797856926036_zdff"
             },
@@ -17641,9 +17641,10 @@
       "via": ""
     },
     {
-      "ts": 1797869636822,
+      "ts": 1797869639346,
       "msg": "Détails d’acte de Louis Jean Baptiste BAGARY",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
