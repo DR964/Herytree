@@ -11094,7 +11094,7 @@
             "s": {
               "age": "21 ans",
               "birth": "Né à Gentilly le 07/01/1808",
-              "residence": "Corbeil, rue du Vieux Marché, faubourg Saint-Léonard, chez le sieur Defaye, aubergiste",
+              "residence": "Corbeil (Corbeil Essone), rue du Vieux Marché, faubourg Saint-Léonard, chez le sieur Defaye, aubergiste",
               "withParents": "autre",
               "status": "Mineur quant au mariage ; profession non indiquée dans l’acte",
               "motherDead": true
@@ -15544,12 +15544,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797255993261,
-      "msg": "Détails d’acte de Rose Ernest CAILLET",
-      "via": "",
-      "n": 4
-    },
-    {
       "ts": 1797256048422,
       "msg": "Ajout d'un acte sur la fiche de Marie Elisa CAILLET",
       "via": ""
@@ -17645,6 +17639,11 @@
     {
       "ts": 1797869308658,
       "msg": "Lieux géolocalisés",
+      "via": ""
+    },
+    {
+      "ts": 1797869455769,
+      "msg": "Détails d’acte de Louis Jean Baptiste BAGARY",
       "via": ""
     }
   ],
