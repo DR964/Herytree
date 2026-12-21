@@ -14877,16 +14877,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797254043571,
-      "msg": "Modification given de Jean Baptiste HERBILLON",
-      "via": ""
-    },
-    {
-      "ts": 1797254221431,
-      "msg": "Ajout d'un acte sur la fiche de Henri Georges RENAUD",
-      "via": ""
-    },
-    {
       "ts": 1797254300828,
       "msg": "Détails d’acte de Henri Georges RENAUD",
       "via": "",
@@ -16986,6 +16976,16 @@
     {
       "ts": 1797857047209,
       "msg": "Détails d’acte de Jules Germain BAGARY",
+      "via": ""
+    },
+    {
+      "ts": 1797857047318,
+      "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797857048007,
+      "msg": "Mise à jour",
       "via": ""
     }
   ],
