@@ -764,7 +764,37 @@
       "occu": "",
       "note": "",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797869241841_d23b",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "20 décembre 1911",
+          "place": "",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJN-Q9XR-2",
+          "spouseId": "I500036",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Virgínia CORDEIRO",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1797869241841_4p6y"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {}
+          }
+        }
+      ],
       "events": [],
       "famc": "F500014",
       "fams": [
@@ -789,7 +819,38 @@
       "occu": "",
       "note": "",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797869241841_d23b",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "20 décembre 1911",
+          "place": "",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJN-Q9XR-2",
+          "spouseId": "I500035",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Virgínia CORDEIRO",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1797869241841_4p6y"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {}
+          },
+          "_mirrorOfPersonId": "I500035"
+        }
+      ],
       "events": [],
       "famc": "F500015",
       "fams": [
@@ -14991,6 +15052,10 @@
     {
       "id": "EXT_1797869234273_s7xe",
       "name": "Marie Amélie Denekre"
+    },
+    {
+      "id": "EXT_1797869241841_4p6y",
+      "name": "Virgínia CORDEIRO"
     }
   ],
   "geoCache": {
@@ -15233,11 +15298,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797255476036,
-      "msg": "Ajout d'un acte sur la fiche de Rose Ernest CAILLET",
-      "via": ""
-    },
     {
       "ts": 1797255695032,
       "msg": "Détails d’acte de Rose Ernest CAILLET",
@@ -17336,6 +17396,11 @@
     {
       "ts": 1797869234273,
       "msg": "Suggestion acceptée : acte de Henri Justin Joseph BAGARY",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797869241841,
+      "msg": "Suggestion acceptée : acte de Albino Cordeiro PEREIRA",
       "via": "Muse"
     }
   ],
