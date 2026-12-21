@@ -10614,7 +10614,7 @@
     "I42": {
       "id": "I42",
       "given": "Marie Joséphine",
-      "surname": "Collot ou Cullot",
+      "surname": "Calot",
       "sex": "F",
       "birt": {
         "date": "vers 1806",
@@ -14878,11 +14878,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797247359939,
-      "msg": "Suppression relation F3",
-      "via": ""
-    },
-    {
       "ts": 1797247734157,
       "msg": "Modification acte de Alexandre CAILLET",
       "via": "",
@@ -16989,6 +16984,11 @@
       "ts": 1797856965930,
       "msg": "Suggestion acceptée : famille de Muse",
       "via": "Muse"
+    },
+    {
+      "ts": 1797856987698,
+      "msg": "Fiche enregistrée",
+      "via": ""
     }
   ],
   "ageMargin": 1,
