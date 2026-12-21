@@ -793,6 +793,35 @@
             "c": {},
             "mil": {}
           }
+        },
+        {
+          "id": "DOC_1797869274114_75iu",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "29 décembre 1920",
+          "place": "",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJN-Q9VS-R",
+          "spouseId": "I500036",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Maria",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1797869274114_ue80"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {}
+          }
         }
       ],
       "events": [],
@@ -835,6 +864,36 @@
               "name": "Virgínia CORDEIRO",
               "role": "Conjoint(e)",
               "externalId": "EXT_1797869241841_4p6y"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {}
+          },
+          "_mirrorOfPersonId": "I500035"
+        },
+        {
+          "id": "DOC_1797869274114_75iu",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "29 décembre 1920",
+          "place": "",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJN-Q9VS-R",
+          "spouseId": "I500035",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Maria",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1797869274114_ue80"
             }
           ],
           "subjectOccupation": "",
@@ -15056,6 +15115,10 @@
     {
       "id": "EXT_1797869241841_4p6y",
       "name": "Virgínia CORDEIRO"
+    },
+    {
+      "id": "EXT_1797869274114_ue80",
+      "name": "Maria"
     }
   ],
   "geoCache": {
@@ -17399,9 +17462,10 @@
       "via": "Muse"
     },
     {
-      "ts": 1797869241841,
+      "ts": 1797869274114,
       "msg": "Suggestion acceptée : acte de Albino Cordeiro PEREIRA",
-      "via": "Muse"
+      "via": "Muse",
+      "n": 2
     }
   ],
   "ageMargin": 1,
