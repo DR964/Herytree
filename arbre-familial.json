@@ -7663,6 +7663,39 @@
             "transcr": "Époux 26 ans, charpentier, né le 22/08/1832 à Bouleuse ; épouse née le 10/11/1837 à Chenay, fille de Jean Toussaint Grignon et Marie Jeanne Martin, présents. Témoin : Jean Louis Théophile Grignon, 22 ans, instituteur à Montigny-sur-Vesle, frère de l'épouse."
           },
           "_mirrorOfPersonId": "I8"
+        },
+        {
+          "id": "DOC_1797869229122_nd0f",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "10 novembre 1837",
+          "place": "Chenay",
+          "url": "https://archives.marne.fr/ark:/86869/d9lh1pbcwkq7/8d1cdf81-d5bc-4380-b556-4c0de3c9f7a7",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "I315",
+              "name": "Jean Toussaint GRIGNON",
+              "role": "Père"
+            },
+            {
+              "personId": "I316",
+              "name": "Marie Jeanne MARTIN",
+              "role": "Mère"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {}
+          }
         }
       ],
       "events": [],
@@ -15163,12 +15196,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797255380469,
-      "msg": "Détails d’acte de Robert Clément CAILLET",
-      "via": "",
-      "n": 13
-    },
-    {
       "ts": 1797255380619,
       "msg": "Enregistrement manuel",
       "via": ""
@@ -17266,6 +17293,11 @@
     {
       "ts": 1797869224335,
       "msg": "Suggestion acceptée : acte de Léna Victorine GUILLEMART",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797869229123,
+      "msg": "Suggestion acceptée : acte de Marie Cécile Honorine GRIGNON",
       "via": "Muse"
     }
   ],
