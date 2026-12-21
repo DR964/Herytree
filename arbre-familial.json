@@ -11014,7 +11014,7 @@
               "role": "Père de l’époux",
               "age": "65 ans",
               "occupation": "Marchand de vins",
-              "residence": "Barrière de Fontainebleau, commune de Gentilly",
+              "residence": "Barrière de Fontainebleau, Gentilly",
               "sign": "ne sait pas signer",
               "notes": "Présent et consentant ; déclare ne savoir signer",
               "externalId": "EXT_1797856926036_3n64"
@@ -11163,7 +11163,7 @@
               "role": "Père de l’époux",
               "age": "65 ans",
               "occupation": "Marchand de vins",
-              "residence": "Barrière de Fontainebleau, commune de Gentilly",
+              "residence": "Barrière de Fontainebleau, Gentilly",
               "sign": "ne sait pas signer",
               "notes": "Présent et consentant ; déclare ne savoir signer",
               "externalId": "EXT_1797856926036_3n64"
@@ -15545,11 +15545,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797256103111,
-      "msg": "Modification acte de Marie Elisa CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797256171719,
       "msg": "Détails d’acte de Marie Elisa CAILLET",
       "via": "",
@@ -17643,6 +17638,11 @@
     {
       "ts": 1797869461812,
       "msg": "Lieux géolocalisés",
+      "via": ""
+    },
+    {
+      "ts": 1797869496877,
+      "msg": "Détails d’acte de Louis Jean Baptiste BAGARY",
       "via": ""
     }
   ],
