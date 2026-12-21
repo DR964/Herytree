@@ -5519,7 +5519,47 @@
       "occu": "sp",
       "note": "Acte de naissance de son fils Henri Georges (Braine, n° 31 du 1er mai 1920) : « Louise Alphonsine Roussel », 25 ans, sans profession.",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1797867963536_doex",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "1er août 1895",
+          "place": "Gouvieux",
+          "url": "https://ressources.archives.oise.fr/v2/ad60/visualiseur/registre.html?id=600031782",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Alfred Alphonse ROUSSEL",
+              "role": "Père",
+              "externalId": "EXT_1797867963536_do5x"
+            },
+            {
+              "personId": "",
+              "name": "Amélie Angéline",
+              "role": "Mère",
+              "externalId": "EXT_1797867963536_8chg"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "birth": "1er août 1895 à Gouvieux"
+            },
+            "c": {},
+            "mil": {},
+            "num": "55",
+            "birthDate": "1er août 1895"
+          }
+        }
+      ],
       "events": [],
       "famc": "F500106",
       "fams": [
@@ -14750,6 +14790,14 @@
     {
       "id": "EXT_1797867957289_225c",
       "name": "Marie Joséphine Delay"
+    },
+    {
+      "id": "EXT_1797867963536_do5x",
+      "name": "Alfred Alphonse ROUSSEL"
+    },
+    {
+      "id": "EXT_1797867963536_8chg",
+      "name": "Amélie Angéline"
     }
   ],
   "geoCache": {
@@ -14992,12 +15040,6 @@
     ]
   },
   "changeLog": [
-    {
-      "ts": 1797255093424,
-      "msg": "Détails d’acte de Robert Clément CAILLET",
-      "via": "",
-      "n": 7
-    },
     {
       "ts": 1797255114177,
       "msg": "Enregistrement manuel",
@@ -17096,6 +17138,11 @@
     {
       "ts": 1797867957289,
       "msg": "Suggestion acceptée : acte de Léon Henri RENAUD",
+      "via": "Muse"
+    },
+    {
+      "ts": 1797867963536,
+      "msg": "Suggestion acceptée : acte de Louise Alfredine ROUSSEL",
       "via": "Muse"
     }
   ],
