@@ -11071,7 +11071,7 @@
               "role": "Témoin",
               "age": "63 ans",
               "occupation": "Boulanger",
-              "residence": "Rue de la Juiverie, Corbeil",
+              "residence": "Rue de la Juiverie, Corbeil (Corbeil Essonne)",
               "externalId": "EXT_1797856926036_7ub4"
             },
             {
@@ -11220,7 +11220,7 @@
               "role": "Témoin",
               "age": "63 ans",
               "occupation": "Boulanger",
-              "residence": "Rue de la Juiverie, Corbeil",
+              "residence": "Rue de la Juiverie, Corbeil (Corbeil Essonne)",
               "externalId": "EXT_1797856926036_7ub4"
             },
             {
@@ -17641,10 +17641,10 @@
       "via": ""
     },
     {
-      "ts": 1797869668584,
+      "ts": 1797869677564,
       "msg": "Détails d’acte de Louis Jean Baptiste BAGARY",
       "via": "",
-      "n": 6
+      "n": 7
     }
   ],
   "ageMargin": 1,
