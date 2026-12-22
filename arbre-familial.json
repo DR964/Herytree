@@ -2234,7 +2234,7 @@
       "deat": {
         "status": true,
         "date": "21/04/2011",
-        "place": "Tremblay En France",
+        "place": "Tremblay En France, Seine-Saint-Denis, France",
         "cause": "Cancer"
       },
       "occu": "",
@@ -15547,16 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797258244749,
-      "msg": "Lieux géolocalisés",
-      "via": ""
-    },
-    {
-      "ts": 1797258293678,
-      "msg": "Modification acte de Henri Georges RENAUD",
-      "via": ""
-    },
-    {
       "ts": 1797258294799,
       "msg": "Fiche enregistrée",
       "via": ""
@@ -17649,6 +17639,16 @@
       "msg": "Modification deat.place de Antonio HERNIQUES FERNANDES",
       "via": "",
       "n": 3
+    },
+    {
+      "ts": 1797945478253,
+      "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797945479415,
+      "msg": "Modification deat.place de Antonio HERNIQUES FERNANDES",
+      "via": ""
     }
   ],
   "ageMargin": 1,
