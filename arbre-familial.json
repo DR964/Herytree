@@ -2279,7 +2279,7 @@
       "sex": "M",
       "birt": {
         "date": "entre 1934 et 1969",
-        "place": "Luf"
+        "place": "Lufreu "
       },
       "deat": {
         "status": true,
@@ -17642,10 +17642,10 @@
       "n": 3
     },
     {
-      "ts": 1797944574411,
+      "ts": 1797944576208,
       "msg": "Modification birt.place de José DE OLIVEIRA COSTA",
       "via": "",
-      "n": 4
+      "n": 5
     }
   ],
   "ageMargin": 1,
