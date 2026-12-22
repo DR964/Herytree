@@ -2309,7 +2309,7 @@
       "deat": {
         "status": true,
         "date": "",
-        "place": "",
+        "place": "Bordeaux",
         "cause": ""
       },
       "occu": "",
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797256776470,
-      "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
-      "via": "",
-      "n": 5
-    },
-    {
       "ts": 1797256778898,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17644,6 +17638,11 @@
     {
       "ts": 1797944329089,
       "msg": "Naissances estimées (fourchettes)",
+      "via": ""
+    },
+    {
+      "ts": 1797944460453,
+      "msg": "Modification deat.place de José Carlos COSTA",
       "via": ""
     }
   ],
