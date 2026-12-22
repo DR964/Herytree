@@ -6779,7 +6779,7 @@
         "cause": ""
       },
       "occu": "",
-      "note": "",
+      "note": "https://www.facebook.com/share/1GXHAXnrPF/",
       "photo": "",
       "documents": [],
       "events": [],
@@ -15614,11 +15614,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330265327,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797330303458,
       "msg": "Détails d’acte de Joséphine Catherine Adeline BAGARY",
       "via": "",
@@ -17697,6 +17692,11 @@
     {
       "ts": 1797948647710,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797948793474,
+      "msg": "Fiche enregistrée",
       "via": ""
     }
   ],
