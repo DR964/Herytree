@@ -2285,7 +2285,7 @@
         "status": true,
         "date": "Septembre ",
         "place": "Vale Do Barco, Coïmbre, Portugal",
-        "cause": "Suicide pendaison"
+        "cause": "Suicide / pendaison"
       },
       "occu": "",
       "note": "",
@@ -17643,9 +17643,10 @@
       "via": ""
     },
     {
-      "ts": 1797944720160,
+      "ts": 1797944724175,
       "msg": "Modification deat.cause de José DE OLIVEIRA COSTA",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
