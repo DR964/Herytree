@@ -2309,7 +2309,7 @@
       "deat": {
         "status": true,
         "date": "20/09/1998",
-        "place": "Tonneins",
+        "place": "Tonneins, Lot-et-Garonne, France",
         "cause": "Accident de voiture"
       },
       "occu": "",
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797259084927,
-      "msg": "Fiche enregistrée",
-      "via": ""
-    },
-    {
       "ts": 1797259227349,
       "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
       "via": ""
@@ -17646,6 +17641,11 @@
     {
       "ts": 1797946149123,
       "msg": "Modification deat.place de José Carlos COSTA",
+      "via": ""
+    },
+    {
+      "ts": 1797946150730,
+      "msg": "Mise à jour de l’arbre familial",
       "via": ""
     }
   ],
