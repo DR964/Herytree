@@ -2284,7 +2284,7 @@
       "deat": {
         "status": true,
         "date": "",
-        "place": "Vale Do Barco",
+        "place": "Vale Do Barco, Coïmbre, Portugal",
         "cause": "Suicide"
       },
       "occu": "",
@@ -17641,10 +17641,10 @@
       "via": ""
     },
     {
-      "ts": 1797944537236,
+      "ts": 1797944540740,
       "msg": "Modification deat.place de José DE OLIVEIRA COSTA",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1,
