@@ -1907,7 +1907,9 @@
       "documents": [],
       "events": [],
       "famc": "F500034",
-      "fams": []
+      "fams": [
+        "F126"
+      ]
     },
     "I500078": {
       "id": "I500078",
@@ -12735,6 +12737,31 @@
       "given": "Marie-Antoinette",
       "surname": "Meura",
       "sex": "F"
+    },
+    "I323": {
+      "id": "I323",
+      "given": "Conjoint(e)",
+      "surname": "",
+      "sex": "M",
+      "birt": {
+        "date": "",
+        "place": ""
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "",
+      "fams": [
+        "F126"
+      ]
     }
   },
   "families": {
@@ -14888,6 +14915,21 @@
         "date": "",
         "place": ""
       }
+    },
+    "F126": {
+      "id": "F126",
+      "husb": "I323",
+      "wife": "I500077",
+      "children": [],
+      "unionType": "marriage",
+      "marr": {
+        "date": "",
+        "place": ""
+      },
+      "div": {
+        "date": "",
+        "place": ""
+      }
     }
   },
   "externalWitnesses": [
@@ -15546,11 +15588,6 @@
     "rue des boucheries, faubourg saint-jacques, corbeil (corbeil essonne)": null
   },
   "changeLog": [
-    {
-      "ts": 1797260959719,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
     {
       "ts": 1797260988773,
       "msg": "Détails d’acte de Ernest Théophile CAILLET",
@@ -17635,6 +17672,11 @@
     {
       "ts": 1797948095153,
       "msg": "Modification birt.date de Carine ALVES DA CUNHA",
+      "via": ""
+    },
+    {
+      "ts": 1797948105828,
+      "msg": "Ajout d'un proche (spouse) à Carine ALVES DA CUNHA",
       "via": ""
     }
   ],
