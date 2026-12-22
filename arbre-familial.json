@@ -2228,7 +2228,7 @@
       "surname": "Herniques Fernandes",
       "sex": "M",
       "birt": {
-        "date": "19/12/19",
+        "date": "19/12/1947",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797258026769,
-      "msg": "Détails d’acte de Rose Ernest CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797258050577,
       "msg": "Détails d’acte de Robert Clément CAILLET",
       "via": "",
@@ -17647,6 +17642,11 @@
     {
       "ts": 1797945384223,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797945389506,
+      "msg": "Modification birt.date de Antonio HERNIQUES FERNANDES",
       "via": ""
     }
   ],
