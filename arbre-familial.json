@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797258106513,
-      "msg": "Fiche enregistrée",
-      "via": ""
-    },
-    {
       "ts": 1797258167312,
       "msg": "Lieux géolocalisés",
       "via": ""
@@ -17646,6 +17641,11 @@
     {
       "ts": 1797945425526,
       "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797945427668,
+      "msg": "Modification birt.place de Antonio HERNIQUES FERNANDES",
       "via": ""
     }
   ],
