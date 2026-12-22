@@ -15614,16 +15614,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330254573,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
-      "ts": 1797330261621,
-      "msg": "Détails d’acte de Joséphine Catherine Adeline BAGARY",
-      "via": ""
-    },
-    {
       "ts": 1797330265327,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17697,6 +17687,16 @@
     {
       "ts": 1797948646807,
       "msg": "Modification note de Arthur BECHEVAT",
+      "via": ""
+    },
+    {
+      "ts": 1797948646916,
+      "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797948647710,
+      "msg": "Mise à jour",
       "via": ""
     }
   ],
