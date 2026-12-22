@@ -15614,11 +15614,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797328507121,
-      "msg": "Ajout témoin sur Henry CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797328508030,
       "msg": "Personnes citées complétées",
       "via": ""
@@ -17698,6 +17693,11 @@
     {
       "ts": 1797948207896,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797948215111,
+      "msg": "Modification birt.date de Louis ENGENHEIRO",
       "via": ""
     }
   ],
