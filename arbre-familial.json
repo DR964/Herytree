@@ -654,7 +654,7 @@
       "surname": "Alves Da Cunha",
       "sex": "F",
       "birt": {
-        "date": "Entre ",
+        "date": "",
         "place": ""
       },
       "deat": {
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797257418949,
-      "msg": "Détails d’acte de Anastasie Honorine CAILLET",
-      "via": "",
-      "n": 9
-    },
-    {
       "ts": 1797257426338,
       "msg": "Modification given de Marie Victoire DUBOIS",
       "via": ""
@@ -17651,6 +17645,11 @@
       "msg": "Modification birt.date de Carlos ALVES DA CUNHA",
       "via": "",
       "n": 3
+    },
+    {
+      "ts": 1797945145594,
+      "msg": "Modification birt.date de Maria De Lourdes ALVES DA CUNHA",
+      "via": ""
     }
   ],
   "ageMargin": 1,
