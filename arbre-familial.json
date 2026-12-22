@@ -2309,7 +2309,7 @@
       "deat": {
         "status": true,
         "date": "20/09/1998",
-        "place": "Vers Bordeaux",
+        "place": "Tonneins",
         "cause": "Accident de voiture"
       },
       "occu": "",
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797259084178,
-      "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797259084927,
       "msg": "Fiche enregistrée",
       "via": ""
@@ -17648,6 +17642,11 @@
       "msg": "Modification deat.date de José Carlos COSTA",
       "via": "",
       "n": 4
+    },
+    {
+      "ts": 1797946149123,
+      "msg": "Modification deat.place de José Carlos COSTA",
+      "via": ""
     }
   ],
   "ageMargin": 1,
