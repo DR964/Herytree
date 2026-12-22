@@ -2233,7 +2233,7 @@
       },
       "deat": {
         "status": true,
-        "date": "2104/2011",
+        "date": "21/04/2011",
         "place": "Villeparisis, Seine-et-Marne, France",
         "cause": "Cancer"
       },
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797258210455,
-      "msg": "Modification acte de Henri Georges RENAUD",
-      "via": ""
-    },
-    {
       "ts": 1797258215662,
       "msg": "Enregistrement manuel",
       "via": ""
@@ -17644,8 +17639,14 @@
       "via": ""
     },
     {
-      "ts": 1797945440668,
+      "ts": 1797945441636,
       "msg": "Modification deat.date de Antonio HERNIQUES FERNANDES",
+      "via": "",
+      "n": 2
+    },
+    {
+      "ts": 1797945442768,
+      "msg": "Mise à jour de l’arbre familial",
       "via": ""
     }
   ],
