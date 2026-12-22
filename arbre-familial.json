@@ -2304,7 +2304,7 @@
       "sex": "M",
       "birt": {
         "date": "24/12/1974",
-        "place": "Parada Ou Sao Pedro De Alva"
+        "place": "Penacova"
       },
       "deat": {
         "status": true,
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797259064699,
-      "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
-      "via": "",
-      "n": 7
-    },
-    {
       "ts": 1797259066122,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17647,6 +17641,11 @@
     {
       "ts": 1797946119156,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797946128465,
+      "msg": "Modification birt.place de José Carlos COSTA",
       "via": ""
     }
   ],
