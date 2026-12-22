@@ -14214,7 +14214,7 @@
       ],
       "unionType": "marriage",
       "marr": {
-        "date": "5/",
+        "date": "5/08/2023",
         "place": ""
       },
       "div": {
@@ -17642,9 +17642,10 @@
       "via": ""
     },
     {
-      "ts": 1797947204192,
+      "ts": 1797947207017,
       "msg": "Modification union (frise)",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
