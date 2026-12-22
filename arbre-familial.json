@@ -1915,7 +1915,7 @@
       "surname": "Alves Da Cunha",
       "sex": "F",
       "birt": {
-        "date": "entre 1984 et 2004",
+        "date": "1999",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797260707807,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797260746382,
       "msg": "Modification acte de Ernest Théophile CAILLET",
       "via": ""
@@ -17638,6 +17633,11 @@
     {
       "ts": 1797947936662,
       "msg": "Modification surname de Pedro HENRIQUES",
+      "via": ""
+    },
+    {
+      "ts": 1797948052089,
+      "msg": "Modification birt.date de Sandrine ALVES DA CUNHA",
       "via": ""
     }
   ],
