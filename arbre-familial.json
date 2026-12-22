@@ -2304,11 +2304,11 @@
       "sex": "M",
       "birt": {
         "date": "24/12/1974",
-        "place": "Penacova"
+        "place": "Penacova, Asturies, Espagne"
       },
       "deat": {
         "status": true,
-        "date": "Avant 2000",
+        "date": "",
         "place": "Vers Bordeaux",
         "cause": "Accident de voiture"
       },
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797259066122,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797259084178,
       "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
       "via": "",
@@ -17646,6 +17641,11 @@
     {
       "ts": 1797946128465,
       "msg": "Modification birt.place de José Carlos COSTA",
+      "via": ""
+    },
+    {
+      "ts": 1797946131888,
+      "msg": "Modification deat.date de José Carlos COSTA",
       "via": ""
     }
   ],
