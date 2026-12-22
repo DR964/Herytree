@@ -2572,7 +2572,7 @@
       "surname": "Henriques",
       "sex": "F",
       "birt": {
-        "date": "10/06/19",
+        "date": "10/06/1981",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797259323473,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797259375226,
       "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
       "via": "",
@@ -17645,6 +17640,11 @@
     {
       "ts": 1797946937731,
       "msg": "Modification birt.date de Marisa Alexandra HENRIQUES",
+      "via": ""
+    },
+    {
+      "ts": 1797946938225,
+      "msg": "Mise à jour de l’arbre familial",
       "via": ""
     }
   ],
