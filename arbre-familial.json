@@ -3524,7 +3524,7 @@
       "surname": "",
       "sex": "M",
       "birt": {
-        "date": "vers 2005",
+        "date": "vers 2023",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797257145856,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797257161388,
       "msg": "Ajout témoin sur Henry CAILLET",
       "via": ""
@@ -17649,6 +17644,11 @@
     {
       "ts": 1797944954065,
       "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797944978074,
+      "msg": "Modification birt.date de San Tiago",
       "via": ""
     }
   ],
