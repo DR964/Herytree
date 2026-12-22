@@ -629,7 +629,7 @@
       "sex": "M",
       "birt": {
         "date": "25/04/1954",
-        "place": "Sobral, Sao Pedro De Alva"
+        "place": "Sobral, Sao Pedro De Alva, Coïmbre, Portugal"
       },
       "deat": {
         "status": false,
@@ -15547,17 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797258599254,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
-      "ts": 1797258619028,
-      "msg": "Détails d’acte de Clément Toussaint CAILLET",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797258758302,
       "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
       "via": ""
@@ -17650,6 +17639,16 @@
       "msg": "Modification birt.place de Carlos ALVES DA CUNHA",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797945819022,
+      "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797945821266,
+      "msg": "Mise à jour de l’arbre familial",
+      "via": ""
     }
   ],
   "ageMargin": 1,
