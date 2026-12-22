@@ -15547,17 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797258479449,
-      "msg": "Détails d’acte de Clément Toussaint CAILLET",
-      "via": "",
-      "n": 2
-    },
-    {
-      "ts": 1797258483055,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797258558514,
       "msg": "Détails d’acte de Clément Toussaint CAILLET",
       "via": "",
@@ -17650,6 +17639,16 @@
     {
       "ts": 1797945684745,
       "msg": "Modification birt.date de Hugo",
+      "via": ""
+    },
+    {
+      "ts": 1797945685249,
+      "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797945685923,
+      "msg": "Mise à jour",
       "via": ""
     }
   ],
