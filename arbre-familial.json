@@ -628,7 +628,7 @@
       "surname": "Alves Da Cunha",
       "sex": "M",
       "birt": {
-        "date": "Vers mars 1959",
+        "date": "Vers mars 1",
         "place": ""
       },
       "deat": {
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797257589543,
-      "msg": "Modification acte de Anastasie Honorine CAILLET",
-      "via": "",
-      "n": 4
-    },
-    {
       "ts": 1797257605077,
       "msg": "Détails d’acte de Anastasie Honorine CAILLET",
       "via": "",
@@ -17649,6 +17643,11 @@
     {
       "ts": 1797945230401,
       "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797945242185,
+      "msg": "Modification birt.date de Carlos ALVES DA CUNHA",
       "via": ""
     }
   ],
