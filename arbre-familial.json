@@ -2303,7 +2303,7 @@
       "surname": "Costa",
       "sex": "M",
       "birt": {
-        "date": "24",
+        "date": "24/12/",
         "place": "Parada Ou Sao Pedro De Alva"
       },
       "deat": {
@@ -17644,9 +17644,10 @@
       "via": ""
     },
     {
-      "ts": 1797946108748,
+      "ts": 1797946111435,
       "msg": "Modification birt.date de José Carlos COSTA",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
