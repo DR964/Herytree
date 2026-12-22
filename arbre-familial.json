@@ -2376,7 +2376,7 @@
       "surname": "Almeida",
       "sex": "F",
       "birt": {
-        "date": "30/072000",
+        "date": "30/07/2000",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797259229348,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797259260363,
       "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
       "via": "",
@@ -17644,8 +17639,14 @@
       "via": ""
     },
     {
-      "ts": 1797946666771,
+      "ts": 1797946667879,
       "msg": "Modification birt.date de Filomena ALMEIDA",
+      "via": "",
+      "n": 2
+    },
+    {
+      "ts": 1797946668394,
+      "msg": "Fiche enregistrée",
       "via": ""
     }
   ],
