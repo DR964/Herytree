@@ -2284,7 +2284,7 @@
       "deat": {
         "status": true,
         "date": "",
-        "place": "",
+        "place": "Vale Di Barco",
         "cause": "Suicide"
       },
       "occu": "",
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797256796749,
-      "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
-      "via": "",
-      "n": 6
-    },
-    {
       "ts": 1797256800006,
       "msg": "Enregistrement manuel",
       "via": ""
@@ -17644,6 +17638,11 @@
     {
       "ts": 1797944515977,
       "msg": "Modification deat.cause de José DE OLIVEIRA COSTA",
+      "via": ""
+    },
+    {
+      "ts": 1797944535026,
+      "msg": "Modification deat.place de José DE OLIVEIRA COSTA",
       "via": ""
     }
   ],
