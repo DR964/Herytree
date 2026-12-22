@@ -2233,7 +2233,7 @@
       },
       "deat": {
         "status": true,
-        "date": "2011",
+        "date": "04/2011",
         "place": "",
         "cause": ""
       },
@@ -17646,9 +17646,10 @@
       "n": 2
     },
     {
-      "ts": 1797945268237,
+      "ts": 1797945271433,
       "msg": "Modification deat.date de Antonio HERNIQUES FERNANDES",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
