@@ -2310,7 +2310,7 @@
         "status": true,
         "date": "",
         "place": "Vers Bordeaux",
-        "cause": ""
+        "cause": "Accident"
       },
       "occu": "",
       "note": "",
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797256927172,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797256935261,
       "msg": "Enregistrement manuel",
       "via": ""
@@ -17647,6 +17642,11 @@
       "msg": "Modification deat.date de José DE OLIVEIRA COSTA",
       "via": "",
       "n": 3
+    },
+    {
+      "ts": 1797944810351,
+      "msg": "Modification deat.cause de José Carlos COSTA",
+      "via": ""
     }
   ],
   "ageMargin": 1,
