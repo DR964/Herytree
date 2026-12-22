@@ -12769,7 +12769,7 @@
       "surname": "Engenheiro",
       "sex": "M",
       "birt": {
-        "date": "Vers 15/08/",
+        "date": "Vers 15/08/2026",
         "place": "Luxembourg"
       },
       "deat": {
@@ -15614,11 +15614,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797328508030,
-      "msg": "Personnes citées complétées",
-      "via": ""
-    },
-    {
       "ts": 1797328524941,
       "msg": "Détails d’acte de Henry CAILLET",
       "via": "",
@@ -17700,6 +17695,11 @@
       "msg": "Modification birt.date de Louis ENGENHEIRO",
       "via": "",
       "n": 3
+    },
+    {
+      "ts": 1797948225283,
+      "msg": "Fiche enregistrée",
+      "via": ""
     }
   ],
   "ageMargin": 1,
