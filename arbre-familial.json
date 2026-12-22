@@ -6119,7 +6119,7 @@
       "surname": "",
       "sex": "F",
       "birt": {
-        "date": "Vers 2015",
+        "date": "01/052015",
         "place": ""
       },
       "deat": {
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797259798968,
-      "msg": "Détails d’acte de Robert Emile CAILLET",
-      "via": "",
-      "n": 9
-    },
-    {
       "ts": 1797259829986,
       "msg": "Ajout témoin sur Robert Emile CAILLET",
       "via": ""
@@ -17646,6 +17640,11 @@
       "msg": "Modification union (frise)",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797947404693,
+      "msg": "Modification birt.date de Mathilda",
+      "via": ""
     }
   ],
   "ageMargin": 1,
