@@ -284,7 +284,7 @@
       "sex": "F",
       "birt": {
         "date": "15 MAR 1972",
-        "place": "Montmirail"
+        "place": "Montmirail, Marne, France"
       },
       "deat": {
         "status": false,
@@ -15614,16 +15614,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797328790878,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
-      "ts": 1797330103705,
-      "msg": "Ajout d'un acte sur la fiche de Joséphine Catherine Adeline BAGARY",
-      "via": ""
-    },
-    {
       "ts": 1797330193326,
       "msg": "Modification acte de Joséphine Catherine Adeline BAGARY",
       "via": "",
@@ -17698,6 +17688,16 @@
     {
       "ts": 1797948406929,
       "msg": "Modification birt.place de Marie Isabel PEREIRA DE ALMEIDA",
+      "via": ""
+    },
+    {
+      "ts": 1797948407534,
+      "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797948408850,
+      "msg": "Mise à jour",
       "via": ""
     }
   ],
