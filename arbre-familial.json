@@ -484,7 +484,7 @@
       "sex": "M",
       "birt": {
         "date": "29/04/1970",
-        "place": ""
+        "place": "Reims"
       },
       "deat": {
         "status": false,
@@ -15614,11 +15614,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330202981,
-      "msg": "Modification acte de Joséphine Catherine Adeline BAGARY",
-      "via": ""
-    },
-    {
       "ts": 1797330242617,
       "msg": "Détails d’acte de Joséphine Catherine Adeline BAGARY",
       "via": "",
@@ -17699,6 +17694,11 @@
       "msg": "Modification birt.place de Pauline FOLLEREAU",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797948434134,
+      "msg": "Modification birt.place de Pascal FOLLEREAU",
+      "via": ""
     }
   ],
   "ageMargin": 1,
