@@ -628,7 +628,7 @@
       "surname": "Alves Da Cunha",
       "sex": "M",
       "birt": {
-        "date": "entre 1934 et 1969",
+        "date": "Verd 1959",
         "place": ""
       },
       "deat": {
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797257194426,
-      "msg": "Détails d’acte de Henry CAILLET",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797257418949,
       "msg": "Détails d’acte de Anastasie Honorine CAILLET",
       "via": "",
@@ -17651,6 +17645,11 @@
       "msg": "Modification birt.date de Maria De Lourdes ALVES DA CUNHA",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797945128406,
+      "msg": "Modification birt.date de Carlos ALVES DA CUNHA",
+      "via": ""
     }
   ],
   "ageMargin": 1,
