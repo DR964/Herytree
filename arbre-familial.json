@@ -3524,7 +3524,7 @@
       "surname": "",
       "sex": "M",
       "birt": {
-        "date": "vers 20",
+        "date": "vers 2009",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797256496027,
-      "msg": "Fiche enregistrée",
-      "via": ""
-    },
-    {
       "ts": 1797256512562,
       "msg": "Détails d’acte de Marie Elisa CAILLET",
       "via": ""
@@ -17641,8 +17636,14 @@
       "via": ""
     },
     {
-      "ts": 1797935775812,
+      "ts": 1797935777348,
       "msg": "Modification birt.date de San Tiago",
+      "via": "",
+      "n": 2
+    },
+    {
+      "ts": 1797935777531,
+      "msg": "Fiche enregistrée",
       "via": ""
     }
   ],
