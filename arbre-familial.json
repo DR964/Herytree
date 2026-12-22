@@ -2278,7 +2278,7 @@
       "surname": "De Oliveira Costa",
       "sex": "M",
       "birt": {
-        "date": "entre 1934 et 1969",
+        "date": "",
         "place": "Lufreu ? Ou Cruz Du Soito"
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797256855722,
-      "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797256864161,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17645,6 +17640,11 @@
     {
       "ts": 1797944595243,
       "msg": "Modification deat.date de José DE OLIVEIRA COSTA",
+      "via": ""
+    },
+    {
+      "ts": 1797944646100,
+      "msg": "Modification birt.date de José DE OLIVEIRA COSTA",
       "via": ""
     }
   ],
