@@ -2595,7 +2595,7 @@
       "surname": "Marques",
       "sex": "M",
       "birt": {
-        "date": "15/02/1977",
+        "date": "1984",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797260163246,
-      "msg": "Détails d’acte de Lucienne Louise CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797260167236,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17640,6 +17635,11 @@
     {
       "ts": 1797947867442,
       "msg": "Modification surname de Pedro Tiago MARQUES",
+      "via": ""
+    },
+    {
+      "ts": 1797947915566,
+      "msg": "Modification birt.date de Pedro Tiago MARQUES",
       "via": ""
     }
   ],
