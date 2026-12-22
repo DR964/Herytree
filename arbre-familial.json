@@ -560,7 +560,7 @@
       "sex": "F",
       "birt": {
         "date": "24 NOV 2000",
-        "place": ""
+        "place": "Moulins"
       },
       "deat": {
         "status": false,
@@ -15614,12 +15614,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330193326,
-      "msg": "Modification acte de Joséphine Catherine Adeline BAGARY",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797330194856,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17698,6 +17692,11 @@
     {
       "ts": 1797948408850,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797948418790,
+      "msg": "Modification birt.place de Julie FOLLEREAU",
       "via": ""
     }
   ],
