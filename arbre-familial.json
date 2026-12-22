@@ -654,7 +654,7 @@
       "surname": "Alves Da Cunha",
       "sex": "F",
       "birt": {
-        "date": "Vers 19",
+        "date": "Vers 1948",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797258295582,
-      "msg": "Mise à jour",
-      "via": ""
-    },
-    {
       "ts": 1797258310349,
       "msg": "Modification acte de Robert Clément CAILLET",
       "via": ""
@@ -17646,10 +17641,15 @@
       "via": ""
     },
     {
-      "ts": 1797945534522,
+      "ts": 1797945535856,
       "msg": "Modification birt.date de Maria De Lourdes ALVES DA CUNHA",
       "via": "",
-      "n": 2
+      "n": 3
+    },
+    {
+      "ts": 1797945536633,
+      "msg": "Fiche enregistrée",
+      "via": ""
     }
   ],
   "ageMargin": 1,
