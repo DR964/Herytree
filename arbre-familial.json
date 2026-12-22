@@ -6139,7 +6139,7 @@
     "I500256": {
       "id": "I500256",
       "given": "Valentin",
-      "surname": "",
+      "surname": "Ramos",
       "sex": "M",
       "birt": {
         "date": "Vers decembre 2021",
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797259857352,
-      "msg": "Détails d’acte de Robert Emile CAILLET",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797259903671,
       "msg": "Ajout témoin sur Robert Emile CAILLET",
       "via": ""
@@ -17644,6 +17638,11 @@
     {
       "ts": 1797947411152,
       "msg": "Modification surname de Mathilda RAMOS",
+      "via": ""
+    },
+    {
+      "ts": 1797947416323,
+      "msg": "Modification surname de Valentin RAMOS",
       "via": ""
     }
   ],
