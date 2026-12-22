@@ -2526,7 +2526,7 @@
       "surname": "",
       "sex": "M",
       "birt": {
-        "date": "entre 197 et 1980",
+        "date": "entre 1970 et 1980",
         "place": ""
       },
       "deat": {
@@ -17696,10 +17696,10 @@
       "via": ""
     },
     {
-      "ts": 1797948286420,
+      "ts": 1797948287821,
       "msg": "Modification birt.date de Nuno Miguel",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1,
