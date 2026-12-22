@@ -14214,7 +14214,7 @@
       ],
       "unionType": "marriage",
       "marr": {
-        "date": "",
+        "date": "5/",
         "place": ""
       },
       "div": {
@@ -15546,11 +15546,6 @@
     "rue des boucheries, faubourg saint-jacques, corbeil (corbeil essonne)": null
   },
   "changeLog": [
-    {
-      "ts": 1797259657276,
-      "msg": "Ajout d'un acte sur la fiche de Robert Emile CAILLET",
-      "via": ""
-    },
     {
       "ts": 1797259798968,
       "msg": "Détails d’acte de Robert Emile CAILLET",
@@ -17644,6 +17639,11 @@
     {
       "ts": 1797947124549,
       "msg": "Modification birt.date de Rafaël ALMEIDA",
+      "via": ""
+    },
+    {
+      "ts": 1797947204192,
+      "msg": "Modification union (frise)",
       "via": ""
     }
   ],
