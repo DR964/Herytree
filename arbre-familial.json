@@ -2303,7 +2303,7 @@
       "surname": "Costa",
       "sex": "M",
       "birt": {
-        "date": "Avant 1980",
+        "date": "",
         "place": "Parada Ou Sao Pedro De Alva"
       },
       "deat": {
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797258782708,
-      "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797258783591,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17648,6 +17642,11 @@
     {
       "ts": 1797945929226,
       "msg": "Modification birt.date de Élisabeth",
+      "via": ""
+    },
+    {
+      "ts": 1797946101690,
+      "msg": "Modification birt.date de José Carlos COSTA",
       "via": ""
     }
   ],
