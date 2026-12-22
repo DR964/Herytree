@@ -2229,7 +2229,7 @@
       "sex": "M",
       "birt": {
         "date": "19/12/1947",
-        "place": ""
+        "place": "T'avance Do Mindego,"
       },
       "deat": {
         "status": true,
@@ -17644,10 +17644,10 @@
       "via": ""
     },
     {
-      "ts": 1797945402418,
+      "ts": 1797945408131,
       "msg": "Modification birt.place de Antonio HERNIQUES FERNANDES",
       "via": "",
-      "n": 4
+      "n": 5
     }
   ],
   "ageMargin": 1,
