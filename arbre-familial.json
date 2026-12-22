@@ -6069,7 +6069,7 @@
       "surname": "",
       "sex": "F",
       "birt": {
-        "date": "",
+        "date": "Vers 1996",
         "place": ""
       },
       "deat": {
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797258440444,
-      "msg": "Modification acte de Clément Toussaint CAILLET",
-      "via": "",
-      "n": 4
-    },
-    {
       "ts": 1797258454328,
       "msg": "Détails d’acte de Clément Toussaint CAILLET",
       "via": "",
@@ -17653,6 +17647,11 @@
       "msg": "Modification birt.date de Inès",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797945668155,
+      "msg": "Fiche enregistrée",
+      "via": ""
     }
   ],
   "ageMargin": 1,
