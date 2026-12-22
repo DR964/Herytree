@@ -629,7 +629,7 @@
       "sex": "M",
       "birt": {
         "date": "25/04/1954",
-        "place": "Sobral"
+        "place": "Sobral, Sao Pedro De Alva"
       },
       "deat": {
         "status": false,
@@ -17646,9 +17646,10 @@
       "via": ""
     },
     {
-      "ts": 1797945812048,
+      "ts": 1797945818479,
       "msg": "Modification birt.place de Carlos ALVES DA CUNHA",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
