@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797260117118,
-      "msg": "Détails d’acte de Lucienne Louise CAILLET",
-      "via": "",
-      "n": 3
-    },
-    {
       "ts": 1797260151052,
       "msg": "Ajout témoin sur Lucienne Louise CAILLET",
       "via": ""
@@ -17641,6 +17635,11 @@
     {
       "ts": 1797947860499,
       "msg": "Modification birt.date de Pedro Tiago",
+      "via": ""
+    },
+    {
+      "ts": 1797947862223,
+      "msg": "Mise à jour de l’arbre familial",
       "via": ""
     }
   ],
