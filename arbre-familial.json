@@ -2303,7 +2303,7 @@
       "surname": "Costa",
       "sex": "M",
       "birt": {
-        "date": "",
+        "date": "Avant 1989",
         "place": "Parada Ou Sao Pedro De Alva"
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797257104763,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797257122380,
       "msg": "Ajout témoin sur Henry CAILLET",
       "via": ""
@@ -17649,6 +17644,11 @@
       "msg": "Modification deat.date de José Carlos COSTA",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797944908513,
+      "msg": "Modification birt.date de José Carlos COSTA",
+      "via": ""
     }
   ],
   "ageMargin": 1,
