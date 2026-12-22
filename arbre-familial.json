@@ -3544,7 +3544,7 @@
     "I500148": {
       "id": "I500148",
       "given": "Rui",
-      "surname": "",
+      "surname": "Marques",
       "sex": "M",
       "birt": {
         "date": "Avant 2002",
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797259261340,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797259302637,
       "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
       "via": "",
@@ -17646,6 +17641,11 @@
     {
       "ts": 1797946740122,
       "msg": "Modification given de Rui",
+      "via": ""
+    },
+    {
+      "ts": 1797946742157,
+      "msg": "Fiche enregistrée",
       "via": ""
     }
   ],
