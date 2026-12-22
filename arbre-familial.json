@@ -6069,7 +6069,7 @@
       "surname": "",
       "sex": "F",
       "birt": {
-        "date": "entre 2001 et 2052",
+        "date": "entre 20",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797258385552,
-      "msg": "Ajout d'un acte sur la fiche de Clément Toussaint CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797258440444,
       "msg": "Modification acte de Clément Toussaint CAILLET",
       "via": "",
@@ -17652,6 +17647,11 @@
       "msg": "Modification birt.date de Valentin",
       "via": "",
       "n": 3
+    },
+    {
+      "ts": 1797945649334,
+      "msg": "Modification birt.date de Inès",
+      "via": ""
     }
   ],
   "ageMargin": 1,
