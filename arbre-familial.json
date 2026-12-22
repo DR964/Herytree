@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797258454328,
-      "msg": "Détails d’acte de Clément Toussaint CAILLET",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797258454869,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17651,6 +17645,11 @@
     {
       "ts": 1797945668155,
       "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797945668986,
+      "msg": "Mise à jour",
       "via": ""
     }
   ],
