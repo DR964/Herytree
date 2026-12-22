@@ -2308,7 +2308,7 @@
       },
       "deat": {
         "status": true,
-        "date": "",
+        "date": "20/1",
         "place": "Vers Bordeaux",
         "cause": "Accident de voiture"
       },
@@ -17644,9 +17644,10 @@
       "via": ""
     },
     {
-      "ts": 1797946131888,
+      "ts": 1797946137591,
       "msg": "Modification deat.date de José Carlos COSTA",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
