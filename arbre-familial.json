@@ -654,7 +654,7 @@
       "surname": "Alves Da Cunha",
       "sex": "F",
       "birt": {
-        "date": "Vers 1857",
+        "date": "Vers 1957",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797258294799,
-      "msg": "Fiche enregistrée",
-      "via": ""
-    },
-    {
       "ts": 1797258295582,
       "msg": "Mise à jour",
       "via": ""
@@ -17648,6 +17643,11 @@
     {
       "ts": 1797945479415,
       "msg": "Modification deat.place de Antonio HERNIQUES FERNANDES",
+      "via": ""
+    },
+    {
+      "ts": 1797945532046,
+      "msg": "Modification birt.date de Maria De Lourdes ALVES DA CUNHA",
       "via": ""
     }
   ],
