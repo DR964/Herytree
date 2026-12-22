@@ -2303,7 +2303,7 @@
       "surname": "Costa",
       "sex": "M",
       "birt": {
-        "date": "entre 1984 et 2004",
+        "date": "entre 1984 ",
         "place": "Parada Ou Sao Pedro De Alva"
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797257013932,
-      "msg": "Ajout d'un acte sur la fiche de Henry CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797257095847,
       "msg": "Détails d’acte de Henry CAILLET",
       "via": "",
@@ -17647,6 +17642,11 @@
     {
       "ts": 1797944837613,
       "msg": "Modification birt.place de José Carlos COSTA",
+      "via": ""
+    },
+    {
+      "ts": 1797944853141,
+      "msg": "Modification birt.date de José Carlos COSTA",
       "via": ""
     }
   ],
