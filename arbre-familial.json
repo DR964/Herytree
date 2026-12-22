@@ -12438,7 +12438,7 @@
     },
     "I311": {
       "birt": {
-        "date": "",
+        "date": "entre 1747 et 1754",
         "place": ""
       },
       "deat": {
@@ -12488,7 +12488,7 @@
     },
     "I313": {
       "birt": {
-        "date": "",
+        "date": "entre 1739 et 1794",
         "place": ""
       },
       "deat": {
@@ -12513,7 +12513,7 @@
     },
     "I314": {
       "birt": {
-        "date": "",
+        "date": "entre 1759 et 1794",
         "place": ""
       },
       "deat": {
@@ -12538,7 +12538,7 @@
     },
     "I315": {
       "birt": {
-        "date": "",
+        "date": "entre 1767 et 1822",
         "place": ""
       },
       "deat": {
@@ -12563,7 +12563,7 @@
     },
     "I316": {
       "birt": {
-        "date": "",
+        "date": "entre 1787 et 1822",
         "place": ""
       },
       "deat": {
@@ -12588,7 +12588,7 @@
     },
     "I317": {
       "birt": {
-        "date": "",
+        "date": "vers 1782",
         "place": ""
       },
       "deat": {
@@ -12688,7 +12688,7 @@
     },
     "I321": {
       "birt": {
-        "date": "",
+        "date": "entre 1782 et 1802",
         "place": ""
       },
       "deat": {
@@ -12713,7 +12713,7 @@
     },
     "I322": {
       "birt": {
-        "date": "",
+        "date": "vers 1802",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797256726837,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797256776470,
       "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
       "via": "",
@@ -17645,6 +17640,11 @@
       "msg": "Modification acte de Aimé Louis Léon CAILLET",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797944329089,
+      "msg": "Naissances estimées (fourchettes)",
+      "via": ""
     }
   ],
   "ageMargin": 1,
