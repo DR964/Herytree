@@ -2283,7 +2283,7 @@
       },
       "deat": {
         "status": true,
-        "date": "Septembre vers ",
+        "date": "Septembre vers 2007",
         "place": "Vale Do Barco, Coïmbre, Portugal",
         "cause": "Suicide / pendaison"
       },
@@ -17643,10 +17643,10 @@
       "via": ""
     },
     {
-      "ts": 1797944795038,
+      "ts": 1797944796451,
       "msg": "Modification deat.date de José DE OLIVEIRA COSTA",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1,
