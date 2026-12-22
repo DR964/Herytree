@@ -1892,7 +1892,7 @@
       "surname": "Alves Da Cunha",
       "sex": "F",
       "birt": {
-        "date": "30/04/",
+        "date": "30/04/1997",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797260869913,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797260957661,
       "msg": "Détails d’acte de Ernest Théophile CAILLET",
       "via": "",
@@ -17636,6 +17631,11 @@
     {
       "ts": 1797948091636,
       "msg": "Modification birt.date de Carine ALVES DA CUNHA",
+      "via": ""
+    },
+    {
+      "ts": 1797948092163,
+      "msg": "Mise à jour de l’arbre familial",
       "via": ""
     }
   ],
