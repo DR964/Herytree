@@ -2526,7 +2526,7 @@
       "surname": "",
       "sex": "M",
       "birt": {
-        "date": "entre 1984 et 2004",
+        "date": "entre 1984 et ",
         "place": ""
       },
       "deat": {
@@ -15614,11 +15614,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797328542398,
-      "msg": "Personnes citées complétées",
-      "via": ""
-    },
-    {
       "ts": 1797328558451,
       "msg": "Détails d’acte de Henry CAILLET",
       "via": "",
@@ -17698,6 +17693,11 @@
     {
       "ts": 1797948271638,
       "msg": "Modification surname de Nuno Miguel",
+      "via": ""
+    },
+    {
+      "ts": 1797948281366,
+      "msg": "Modification birt.date de Nuno Miguel",
       "via": ""
     }
   ],
