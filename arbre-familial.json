@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797258783591,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797258868107,
       "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
       "via": "",
@@ -17647,6 +17642,11 @@
     {
       "ts": 1797946101690,
       "msg": "Modification birt.date de José Carlos COSTA",
+      "via": ""
+    },
+    {
+      "ts": 1797946102364,
+      "msg": "Mise à jour de l’arbre familial",
       "via": ""
     }
   ],
