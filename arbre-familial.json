@@ -12741,7 +12741,7 @@
     "I323": {
       "id": "I323",
       "given": "Johnny",
-      "surname": "Enge",
+      "surname": "Engenheur",
       "sex": "M",
       "birt": {
         "date": "",
@@ -15589,11 +15589,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797261319095,
-      "msg": "Mise à jour",
-      "via": ""
-    },
-    {
       "ts": 1797261324665,
       "msg": "Lieux géolocalisés",
       "via": ""
@@ -17675,6 +17670,11 @@
     {
       "ts": 1797948133783,
       "msg": "Modification surname de Johnny ENGE",
+      "via": ""
+    },
+    {
+      "ts": 1797948134126,
+      "msg": "Mise à jour de l’arbre familial",
       "via": ""
     }
   ],
