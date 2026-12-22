@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797260006441,
-      "msg": "Détails d’acte de Lucienne Louise CAILLET",
-      "via": "",
-      "n": 4
-    },
-    {
       "ts": 1797260007987,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17642,6 +17636,11 @@
     {
       "ts": 1797947500763,
       "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797947501573,
+      "msg": "Mise à jour",
       "via": ""
     }
   ],
