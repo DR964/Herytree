@@ -15547,16 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797257426338,
-      "msg": "Modification given de Marie Victoire DUBOIS",
-      "via": ""
-    },
-    {
-      "ts": 1797257427153,
-      "msg": "Fiche enregistrée",
-      "via": ""
-    },
-    {
       "ts": 1797257471976,
       "msg": "Détails d’acte de Anastasie Honorine CAILLET",
       "via": "",
@@ -17651,6 +17641,16 @@
       "msg": "Modification birt.date de Maria De Lourdes ALVES DA CUNHA",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797945149310,
+      "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797945150810,
+      "msg": "Mise à jour",
+      "via": ""
     }
   ],
   "ageMargin": 1,
