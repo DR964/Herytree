@@ -12740,7 +12740,7 @@
     },
     "I323": {
       "id": "I323",
-      "given": "Conjoint(e)",
+      "given": "Jon",
       "surname": "",
       "sex": "M",
       "birt": {
@@ -15589,12 +15589,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797260988773,
-      "msg": "Détails d’acte de Ernest Théophile CAILLET",
-      "via": "",
-      "n": 3
-    },
-    {
       "ts": 1797261284579,
       "msg": "Lieux géolocalisés",
       "via": ""
@@ -17677,6 +17671,11 @@
     {
       "ts": 1797948105828,
       "msg": "Ajout d'un proche (spouse) à Carine ALVES DA CUNHA",
+      "via": ""
+    },
+    {
+      "ts": 1797948116608,
+      "msg": "Modification given de Jon",
       "via": ""
     }
   ],
