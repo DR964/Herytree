@@ -7019,38 +7019,7 @@
       "occu": "",
       "note": "",
       "photo": "",
-      "documents": [
-        {
-          "id": "DOC_1797948636035_osok",
-          "title": "",
-          "category": "Acte de naissance",
-          "customCategory": "",
-          "date": "entre 2009 et 2029",
-          "place": "",
-          "url": "",
-          "spouseId": "",
-          "witnesses": [
-            {
-              "personId": "I500128",
-              "name": "Vincent BECHEVAT",
-              "role": "Père",
-              "age": "42 ans"
-            },
-            {
-              "personId": "I500130",
-              "name": "Sans nom",
-              "role": "Mère",
-              "age": "32 ans"
-            }
-          ],
-          "subjectOccupation": "",
-          "spouseOccupation": "",
-          "householdAddress": "",
-          "note": "",
-          "mediaType": "url",
-          "dataUrl": ""
-        }
-      ],
+      "documents": [],
       "events": [],
       "famc": "F500057",
       "fams": []
@@ -15645,11 +15614,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330243591,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797330253927,
       "msg": "Détails d’acte de Joséphine Catherine Adeline BAGARY",
       "via": ""
@@ -17728,6 +17692,11 @@
     {
       "ts": 1797948636186,
       "msg": "Ajout d'un acte sur la fiche de Arthur BECHEVAT",
+      "via": ""
+    },
+    {
+      "ts": 1797948639539,
+      "msg": "Suppression acte sur Arthur BECHEVAT",
       "via": ""
     }
   ],
