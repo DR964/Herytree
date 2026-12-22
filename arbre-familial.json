@@ -2523,7 +2523,7 @@
     "I500105": {
       "id": "I500105",
       "given": "Nuno Miguel",
-      "surname": "Alves Da Cunha",
+      "surname": "",
       "sex": "M",
       "birt": {
         "date": "entre 1984 et 2004",
@@ -15614,11 +15614,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797328541485,
-      "msg": "Ajout témoin sur Henry CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797328542398,
       "msg": "Personnes citées complétées",
       "via": ""
@@ -17698,6 +17693,11 @@
     {
       "ts": 1797948244691,
       "msg": "Modification given de Nuno Miguel ALVES DA CUNHA",
+      "via": ""
+    },
+    {
+      "ts": 1797948271638,
+      "msg": "Modification surname de Nuno Miguel",
       "via": ""
     }
   ],
