@@ -2595,7 +2595,7 @@
       "surname": "",
       "sex": "M",
       "birt": {
-        "date": "entre 1984 et 2004",
+        "date": "15/02/1977",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797260091788,
-      "msg": "Ajout témoin sur Lucienne Louise CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797260117118,
       "msg": "Détails d’acte de Lucienne Louise CAILLET",
       "via": "",
@@ -17641,6 +17636,11 @@
     {
       "ts": 1797947571349,
       "msg": "Modification birt.date de Anabela",
+      "via": ""
+    },
+    {
+      "ts": 1797947860499,
+      "msg": "Modification birt.date de Pedro Tiago",
       "via": ""
     }
   ],
