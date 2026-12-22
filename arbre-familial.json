@@ -2592,7 +2592,7 @@
     "I500108": {
       "id": "I500108",
       "given": "Pedro ",
-      "surname": "Marques",
+      "surname": "Henrique",
       "sex": "M",
       "birt": {
         "date": "1984",
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797260678972,
-      "msg": "Ajout d'un acte sur la fiche de Ernest Théophile CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797260703531,
       "msg": "Modification acte de Ernest Théophile CAILLET",
       "via": "",
@@ -17639,6 +17634,11 @@
     {
       "ts": 1797947930301,
       "msg": "Modification given de Pedro MARQUES",
+      "via": ""
+    },
+    {
+      "ts": 1797947933711,
+      "msg": "Modification surname de Pedro HENRIQUE",
       "via": ""
     }
   ],
