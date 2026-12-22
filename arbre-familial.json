@@ -6091,7 +6091,7 @@
     "I500254": {
       "id": "I500254",
       "given": "Hugo",
-      "surname": "",
+      "surname": "Ramos",
       "sex": "M",
       "birt": {
         "date": "Avant 1996",
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797259929609,
-      "msg": "Fiche enregistrée",
-      "via": ""
-    },
-    {
       "ts": 1797259974714,
       "msg": "Ajout d'un acte sur la fiche de Lucienne Louise CAILLET",
       "via": ""
@@ -17642,6 +17637,11 @@
     {
       "ts": 1797947422242,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797947428549,
+      "msg": "Modification surname de Hugo RAMOS",
       "via": ""
     }
   ],
