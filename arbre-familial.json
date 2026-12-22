@@ -1864,7 +1864,7 @@
     "I500076": {
       "id": "I500076",
       "given": "Alice",
-      "surname": "",
+      "surname": "Alves",
       "sex": "F",
       "birt": {
         "date": "entre 1954 et 1969",
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797260847401,
-      "msg": "Détails d’acte de Ernest Théophile CAILLET",
-      "via": "",
-      "n": 4
-    },
-    {
       "ts": 1797260865993,
       "msg": "Modification acte de Ernest Théophile CAILLET",
       "via": ""
@@ -17637,6 +17631,11 @@
     {
       "ts": 1797948064390,
       "msg": "Modification surname de Sandrine ALVES",
+      "via": ""
+    },
+    {
+      "ts": 1797948071352,
+      "msg": "Modification surname de Alice ALVES",
       "via": ""
     }
   ],
