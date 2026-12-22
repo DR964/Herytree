@@ -628,7 +628,7 @@
       "surname": "Alves Da Cunha",
       "sex": "M",
       "birt": {
-        "date": "Vers mars 1948",
+        "date": "25/04/1954",
         "place": ""
       },
       "deat": {
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797258558514,
-      "msg": "Détails d’acte de Clément Toussaint CAILLET",
-      "via": "",
-      "n": 11
-    },
-    {
       "ts": 1797258566639,
       "msg": "Modification acte de Clément Toussaint CAILLET",
       "via": ""
@@ -17649,6 +17643,11 @@
     {
       "ts": 1797945685923,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797945800177,
+      "msg": "Modification birt.date de Carlos ALVES DA CUNHA",
       "via": ""
     }
   ],
