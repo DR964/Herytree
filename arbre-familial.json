@@ -2228,7 +2228,7 @@
       "surname": "Herniques Fernandes",
       "sex": "M",
       "birt": {
-        "date": "19/12",
+        "date": "19/12/19",
         "place": ""
       },
       "deat": {
@@ -15547,18 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797257893797,
-      "msg": "Détails d’acte de Anastasie Honorine CAILLET",
-      "via": "",
-      "n": 5
-    },
-    {
-      "ts": 1797258001449,
-      "msg": "Détails d’acte de Marie Elisa CAILLET",
-      "via": "",
-      "n": 3
-    },
-    {
       "ts": 1797258026769,
       "msg": "Détails d’acte de Rose Ernest CAILLET",
       "via": ""
@@ -17648,6 +17636,16 @@
     },
     {
       "ts": 1797945379744,
+      "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797945383894,
+      "msg": "Modification birt.date de Antonio HERNIQUES FERNANDES",
+      "via": ""
+    },
+    {
+      "ts": 1797945384223,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
     }
