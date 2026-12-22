@@ -3524,7 +3524,7 @@
       "surname": "",
       "sex": "M",
       "birt": {
-        "date": "vers 20",
+        "date": "vers 202",
         "place": ""
       },
       "deat": {
@@ -17642,9 +17642,10 @@
       "via": ""
     },
     {
-      "ts": 1797935789957,
+      "ts": 1797935792288,
       "msg": "Modification birt.date de San Tiago",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
