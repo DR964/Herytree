@@ -2303,7 +2303,7 @@
       "surname": "Costa",
       "sex": "M",
       "birt": {
-        "date": "entre 1984 ",
+        "date": "Vers 1984 ",
         "place": "Parada Ou Sao Pedro De Alva"
       },
       "deat": {
@@ -17645,9 +17645,10 @@
       "via": ""
     },
     {
-      "ts": 1797944853141,
+      "ts": 1797944856975,
       "msg": "Modification birt.date de José Carlos COSTA",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
