@@ -3912,7 +3912,7 @@
       "surname": "",
       "sex": "F",
       "birt": {
-        "date": "vers 1984",
+        "date": "vers 1972",
         "place": ""
       },
       "deat": {
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797260063143,
-      "msg": "Détails d’acte de Lucienne Louise CAILLET",
-      "via": "",
-      "n": 10
-    },
-    {
       "ts": 1797260091788,
       "msg": "Ajout témoin sur Lucienne Louise CAILLET",
       "via": ""
@@ -17643,6 +17637,11 @@
       "msg": "Modification birt.date de Vitor BRANCO",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797947571349,
+      "msg": "Modification birt.date de Anabela",
+      "via": ""
     }
   ],
   "ageMargin": 1,
