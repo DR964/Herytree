@@ -458,7 +458,7 @@
       "surname": "",
       "sex": "F",
       "birt": {
-        "date": "entre 19",
+        "date": "entre 1949",
         "place": ""
       },
       "deat": {
@@ -17647,9 +17647,10 @@
       "via": ""
     },
     {
-      "ts": 1797945208254,
+      "ts": 1797945209369,
       "msg": "Modification birt.date de Maria dos Anjos",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
