@@ -2401,7 +2401,7 @@
       "surname": "Almeida",
       "sex": "M",
       "birt": {
-        "date": "entre 2019 et 2054",
+        "date": "Vers 2003",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797259443608,
-      "msg": "Mise à jour",
-      "via": ""
-    },
-    {
       "ts": 1797259657276,
       "msg": "Ajout d'un acte sur la fiche de Robert Emile CAILLET",
       "via": ""
@@ -17644,6 +17639,11 @@
     {
       "ts": 1797947022901,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797947124549,
+      "msg": "Modification birt.date de Rafaël ALMEIDA",
       "via": ""
     }
   ],
