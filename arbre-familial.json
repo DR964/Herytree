@@ -6142,7 +6142,7 @@
       "surname": "",
       "sex": "M",
       "birt": {
-        "date": "",
+        "date": "Vers 2010",
         "place": ""
       },
       "deat": {
@@ -17647,9 +17647,10 @@
       "via": ""
     },
     {
-      "ts": 1797945559355,
+      "ts": 1797945576338,
       "msg": "Modification birt.date de Valentin",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
