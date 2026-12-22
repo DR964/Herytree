@@ -15614,12 +15614,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330303458,
-      "msg": "Détails d’acte de Joséphine Catherine Adeline BAGARY",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797330303771,
       "msg": "Fiche enregistrée",
       "via": ""
@@ -17697,6 +17691,11 @@
     {
       "ts": 1797948793474,
       "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797948794157,
+      "msg": "Mise à jour",
       "via": ""
     }
   ],
