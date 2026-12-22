@@ -2234,7 +2234,7 @@
       "deat": {
         "status": true,
         "date": "21/04/2011",
-        "place": "Villeparisis, Seine-et-Marne, France",
+        "place": "Tremblait En F",
         "cause": "Cancer"
       },
       "occu": "",
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797258215662,
-      "msg": "Enregistrement manuel",
-      "via": ""
-    },
-    {
       "ts": 1797258244749,
       "msg": "Lieux géolocalisés",
       "via": ""
@@ -17647,6 +17642,11 @@
     {
       "ts": 1797945442768,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797945462139,
+      "msg": "Modification deat.place de Antonio HERNIQUES FERNANDES",
       "via": ""
     }
   ],
