@@ -3547,7 +3547,7 @@
       "surname": "",
       "sex": "M",
       "birt": {
-        "date": "entre 2001 et 2052",
+        "date": "Avant 2002",
         "place": ""
       },
       "deat": {
@@ -17647,9 +17647,10 @@
       "via": ""
     },
     {
-      "ts": 1797944978751,
+      "ts": 1797945093653,
       "msg": "Fiche enregistrée",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
