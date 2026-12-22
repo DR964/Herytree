@@ -3524,7 +3524,7 @@
       "surname": "",
       "sex": "M",
       "birt": {
-        "date": "vers 20",
+        "date": "vers 2005",
         "place": ""
       },
       "deat": {
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797257144890,
-      "msg": "Détails d’acte de Henry CAILLET",
-      "via": "",
-      "n": 4
-    },
-    {
       "ts": 1797257145856,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17647,8 +17641,14 @@
       "n": 3
     },
     {
-      "ts": 1797944951603,
+      "ts": 1797944953050,
       "msg": "Modification birt.date de San Tiago",
+      "via": "",
+      "n": 2
+    },
+    {
+      "ts": 1797944954065,
+      "msg": "Fiche enregistrée",
       "via": ""
     }
   ],
