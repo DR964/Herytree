@@ -15547,17 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797256641788,
-      "msg": "Détails d’acte de Marie Elisa CAILLET",
-      "via": "",
-      "n": 3
-    },
-    {
-      "ts": 1797256642506,
-      "msg": "Enregistrement manuel",
-      "via": ""
-    },
-    {
       "ts": 1797256696395,
       "msg": "Ajout d'un acte sur la fiche de Aimé Louis Léon CAILLET",
       "via": ""
@@ -17645,6 +17634,16 @@
     {
       "ts": 1797935811103,
       "msg": "Modification birt.date de Filomena ALMEIDA",
+      "via": ""
+    },
+    {
+      "ts": 1797935811355,
+      "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797935813263,
+      "msg": "Mise à jour",
       "via": ""
     }
   ],
