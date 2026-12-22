@@ -15547,16 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797258566639,
-      "msg": "Modification acte de Clément Toussaint CAILLET",
-      "via": ""
-    },
-    {
-      "ts": 1797258568200,
-      "msg": "Enregistrement manuel",
-      "via": ""
-    },
-    {
       "ts": 1797258598064,
       "msg": "Détails d’acte de Clément Toussaint CAILLET",
       "via": ""
@@ -17648,6 +17638,16 @@
     {
       "ts": 1797945800177,
       "msg": "Modification birt.date de Carlos ALVES DA CUNHA",
+      "via": ""
+    },
+    {
+      "ts": 1797945801002,
+      "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797945802532,
+      "msg": "Mise à jour de l’arbre familial",
       "via": ""
     }
   ],
