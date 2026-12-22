@@ -629,7 +629,7 @@
       "sex": "M",
       "birt": {
         "date": "25/04/1954",
-        "place": ""
+        "place": "Sobral"
       },
       "deat": {
         "status": false,
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797258598064,
-      "msg": "Détails d’acte de Clément Toussaint CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797258599254,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17648,6 +17643,11 @@
     {
       "ts": 1797945802532,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797945812048,
+      "msg": "Modification birt.place de Carlos ALVES DA CUNHA",
       "via": ""
     }
   ],
