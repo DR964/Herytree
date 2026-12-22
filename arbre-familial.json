@@ -4371,7 +4371,7 @@
       "surname": "",
       "sex": "F",
       "birt": {
-        "date": "vers 2002",
+        "date": "vers 1972",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797258761556,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797258782708,
       "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
       "via": "",
@@ -17648,6 +17643,11 @@
     {
       "ts": 1797945920618,
       "msg": "Modification birt.date de Victor CORDEIRO",
+      "via": ""
+    },
+    {
+      "ts": 1797945929226,
+      "msg": "Modification birt.date de Élisabeth",
       "via": ""
     }
   ],
