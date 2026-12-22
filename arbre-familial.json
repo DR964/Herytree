@@ -2285,7 +2285,7 @@
         "status": true,
         "date": "",
         "place": "",
-        "cause": ""
+        "cause": "Suicide"
       },
       "occu": "",
       "note": "",
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797256778898,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797256796749,
       "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
       "via": "",
@@ -17645,6 +17640,11 @@
       "msg": "Modification deat.place de José Carlos COSTA",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797944515977,
+      "msg": "Modification deat.cause de José DE OLIVEIRA COSTA",
+      "via": ""
     }
   ],
   "ageMargin": 1,
