@@ -7515,7 +7515,7 @@
           "title": "",
           "category": "Fiche matricule",
           "customCategory": "",
-          "date": "1898",
+          "date": "",
           "place": "Reims (51)",
           "url": "",
           "spouseId": "",
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797256725713,
-      "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797256726837,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17644,6 +17638,11 @@
     {
       "ts": 1797943998596,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797944100074,
+      "msg": "Modification acte de Aimé Louis Léon CAILLET",
       "via": ""
     }
   ],
