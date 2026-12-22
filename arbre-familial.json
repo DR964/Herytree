@@ -702,7 +702,7 @@
       "surname": "Alves Cunha",
       "sex": "F",
       "birt": {
-        "date": "entre 1934 et 1969",
+        "date": "Vers 1956",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797259974714,
-      "msg": "Ajout d'un acte sur la fiche de Lucienne Louise CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797260006441,
       "msg": "Détails d’acte de Lucienne Louise CAILLET",
       "via": "",
@@ -17642,6 +17637,11 @@
     {
       "ts": 1797947428549,
       "msg": "Modification surname de Hugo RAMOS",
+      "via": ""
+    },
+    {
+      "ts": 1797947500763,
+      "msg": "Fiche enregistrée",
       "via": ""
     }
   ],
