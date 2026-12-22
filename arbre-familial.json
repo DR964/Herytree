@@ -458,7 +458,7 @@
       "surname": "",
       "sex": "F",
       "birt": {
-        "date": "011949",
+        "date": "01/1949",
         "place": ""
       },
       "deat": {
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797257508911,
-      "msg": "Détails d’acte de Anastasie Honorine CAILLET",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797257589543,
       "msg": "Modification acte de Anastasie Honorine CAILLET",
       "via": "",
@@ -17647,10 +17641,15 @@
       "via": ""
     },
     {
-      "ts": 1797945228594,
+      "ts": 1797945229668,
       "msg": "Modification birt.date de Maria dos Anjos",
       "via": "",
-      "n": 4
+      "n": 5
+    },
+    {
+      "ts": 1797945230401,
+      "msg": "Fiche enregistrée",
+      "via": ""
     }
   ],
   "ageMargin": 1,
