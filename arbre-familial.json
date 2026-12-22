@@ -2309,7 +2309,7 @@
       "deat": {
         "status": true,
         "date": "",
-        "place": "Bordeaux",
+        "place": "Vers Bordeaux",
         "cause": ""
       },
       "occu": "",
@@ -17641,9 +17641,10 @@
       "via": ""
     },
     {
-      "ts": 1797944460453,
+      "ts": 1797944466777,
       "msg": "Modification deat.place de José Carlos COSTA",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
