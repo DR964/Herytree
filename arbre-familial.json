@@ -1889,7 +1889,7 @@
     "I500077": {
       "id": "I500077",
       "given": "Carine",
-      "surname": "Alves Da Cunha",
+      "surname": "Alves",
       "sex": "F",
       "birt": {
         "date": "30/04/1997",
@@ -15614,11 +15614,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797328080099,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797328097830,
       "msg": "Modification acte de Henry CAILLET",
       "via": ""
@@ -17700,6 +17695,11 @@
     {
       "ts": 1797948183554,
       "msg": "Modification given de Louis ENGENHEIRO",
+      "via": ""
+    },
+    {
+      "ts": 1797948193039,
+      "msg": "Modification surname de Carine ALVES",
       "via": ""
     }
   ],
