@@ -7017,7 +7017,7 @@
         "cause": ""
       },
       "occu": "",
-      "note": "",
+      "note": "https://www.facebook.com/share/1JFFyLrLxH/",
       "photo": "",
       "documents": [],
       "events": [],
@@ -15614,11 +15614,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330253927,
-      "msg": "Détails d’acte de Joséphine Catherine Adeline BAGARY",
-      "via": ""
-    },
-    {
       "ts": 1797330254573,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17697,6 +17692,11 @@
     {
       "ts": 1797948639539,
       "msg": "Suppression acte sur Arthur BECHEVAT",
+      "via": ""
+    },
+    {
+      "ts": 1797948646807,
+      "msg": "Modification note de Arthur BECHEVAT",
       "via": ""
     }
   ],
