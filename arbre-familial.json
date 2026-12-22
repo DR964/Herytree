@@ -1912,7 +1912,7 @@
     "I500078": {
       "id": "I500078",
       "given": "Sandrine",
-      "surname": "Alves M",
+      "surname": "Alves ",
       "sex": "F",
       "birt": {
         "date": "1999",
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797260811201,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797260847401,
       "msg": "Détails d’acte de Ernest Théophile CAILLET",
       "via": "",
@@ -17637,6 +17632,11 @@
     {
       "ts": 1797948063215,
       "msg": "Modification surname de Sandrine ALVES M",
+      "via": ""
+    },
+    {
+      "ts": 1797948064390,
+      "msg": "Modification surname de Sandrine ALVES",
       "via": ""
     }
   ],
