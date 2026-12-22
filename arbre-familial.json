@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797260167236,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797260180107,
       "msg": "Détails d’acte de Lucienne Louise CAILLET",
       "via": "",
@@ -17640,6 +17635,11 @@
     {
       "ts": 1797947915566,
       "msg": "Modification birt.date de Pedro Tiago MARQUES",
+      "via": ""
+    },
+    {
+      "ts": 1797947916363,
+      "msg": "Mise à jour de l’arbre familial",
       "via": ""
     }
   ],
