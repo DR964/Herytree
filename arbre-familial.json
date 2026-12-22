@@ -6044,7 +6044,7 @@
       "surname": "Branco",
       "sex": "M",
       "birt": {
-        "date": "entre 1982 et 1986",
+        "date": "",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797260007987,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797260063143,
       "msg": "Détails d’acte de Lucienne Louise CAILLET",
       "via": "",
@@ -17641,6 +17636,11 @@
     {
       "ts": 1797947501573,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797947541590,
+      "msg": "Modification birt.date de Vitor BRANCO",
       "via": ""
     }
   ],
