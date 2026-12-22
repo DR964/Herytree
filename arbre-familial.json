@@ -4323,7 +4323,7 @@
       "surname": "Cordeiro",
       "sex": "M",
       "birt": {
-        "date": "entre 1982 et 2002",
+        "date": "Vers 1970",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797258758302,
-      "msg": "Détails d’acte de Jean Baptiste Albert JONOT",
-      "via": ""
-    },
-    {
       "ts": 1797258761556,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17648,6 +17643,11 @@
     {
       "ts": 1797945821266,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797945920618,
+      "msg": "Modification birt.date de Victor CORDEIRO",
       "via": ""
     }
   ],
