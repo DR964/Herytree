@@ -3524,7 +3524,7 @@
       "surname": "",
       "sex": "M",
       "birt": {
-        "date": "vers 202",
+        "date": "vers 2025",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797256512909,
-      "msg": "Enregistrement manuel",
-      "via": ""
-    },
-    {
       "ts": 1797256514138,
       "msg": "Fiche enregistrée",
       "via": ""
@@ -17646,6 +17641,11 @@
       "msg": "Modification birt.date de San Tiago",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797935794118,
+      "msg": "Fiche enregistrée",
+      "via": ""
     }
   ],
   "ageMargin": 1,
