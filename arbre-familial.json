@@ -2233,7 +2233,7 @@
       },
       "deat": {
         "status": true,
-        "date": "",
+        "date": "2011",
         "place": "",
         "cause": ""
       },
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797257605077,
-      "msg": "Détails d’acte de Anastasie Honorine CAILLET",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797257606103,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17650,6 +17644,11 @@
       "msg": "Modification birt.date de Carlos ALVES DA CUNHA",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797945268237,
+      "msg": "Modification deat.date de Antonio HERNIQUES FERNANDES",
+      "via": ""
     }
   ],
   "ageMargin": 1,
