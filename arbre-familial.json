@@ -284,7 +284,7 @@
       "sex": "F",
       "birt": {
         "date": "15 MAR 1972",
-        "place": ""
+        "place": "Montmirail"
       },
       "deat": {
         "status": false,
@@ -15614,11 +15614,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797328789058,
-      "msg": "Modification acte de Jules Germain BAGARY",
-      "via": ""
-    },
-    {
       "ts": 1797328790878,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17698,6 +17693,11 @@
     {
       "ts": 1797948297235,
       "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797948406929,
+      "msg": "Modification birt.place de Marie Isabel PEREIRA DE ALMEIDA",
       "via": ""
     }
   ],
