@@ -12741,7 +12741,7 @@
     "I323": {
       "id": "I323",
       "given": "Johnny",
-      "surname": "",
+      "surname": "Enge",
       "sex": "M",
       "birt": {
         "date": "",
@@ -15589,12 +15589,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797261318777,
-      "msg": "Fiche enregistrée",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797261319095,
       "msg": "Mise à jour",
       "via": ""
@@ -17676,6 +17670,11 @@
     {
       "ts": 1797948122247,
       "msg": "Modification given de Johnny",
+      "via": ""
+    },
+    {
+      "ts": 1797948133783,
+      "msg": "Modification surname de Johnny ENGE",
       "via": ""
     }
   ],
