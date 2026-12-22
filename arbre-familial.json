@@ -654,7 +654,7 @@
       "surname": "Alves Da Cunha",
       "sex": "F",
       "birt": {
-        "date": "entre 1934 et 1969",
+        "date": "",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797257181079,
-      "msg": "Enregistrement manuel",
-      "via": ""
-    },
-    {
       "ts": 1797257194426,
       "msg": "Détails d’acte de Henry CAILLET",
       "via": "",
@@ -17649,6 +17644,11 @@
     {
       "ts": 1797945094413,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797945111036,
+      "msg": "Modification birt.date de Maria De Lourdes ALVES DA CUNHA",
       "via": ""
     }
   ],
