@@ -3595,7 +3595,7 @@
       "surname": "Cosset",
       "sex": "M",
       "birt": {
-        "date": "11/07/",
+        "date": "11/07/1996",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797259440355,
-      "msg": "Modification acte de Marie Félicie Joséphine CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797259441341,
       "msg": "Fiche enregistrée",
       "via": ""
@@ -17644,6 +17639,11 @@
     {
       "ts": 1797947015246,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797947021691,
+      "msg": "Fiche enregistrée",
       "via": ""
     }
   ],
