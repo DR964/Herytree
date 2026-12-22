@@ -628,7 +628,7 @@
       "surname": "Alves Da Cunha",
       "sex": "M",
       "birt": {
-        "date": "Verd 1959",
+        "date": "Vers mars 1959",
         "place": ""
       },
       "deat": {
@@ -17647,9 +17647,10 @@
       "n": 2
     },
     {
-      "ts": 1797945128406,
+      "ts": 1797945130281,
       "msg": "Modification birt.date de Carlos ALVES DA CUNHA",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
