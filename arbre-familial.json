@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797259375226,
-      "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
-      "via": "",
-      "n": 5
-    },
-    {
       "ts": 1797259378372,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17645,6 +17639,11 @@
     {
       "ts": 1797946938225,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797946940603,
+      "msg": "Modification birt.date de Marisa Alexandra HENRIQUES",
       "via": ""
     }
   ],
