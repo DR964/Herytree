@@ -2592,7 +2592,7 @@
     "I500108": {
       "id": "I500108",
       "given": "Pedro Tiago",
-      "surname": "",
+      "surname": "Marques",
       "sex": "M",
       "birt": {
         "date": "15/02/1977",
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797260151052,
-      "msg": "Ajout témoin sur Lucienne Louise CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797260163246,
       "msg": "Détails d’acte de Lucienne Louise CAILLET",
       "via": ""
@@ -17640,6 +17635,11 @@
     {
       "ts": 1797947862223,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797947867442,
+      "msg": "Modification surname de Pedro Tiago MARQUES",
       "via": ""
     }
   ],
