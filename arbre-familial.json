@@ -15614,17 +15614,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797328449953,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
-      "ts": 1797328472346,
-      "msg": "Détails d’acte de Henry CAILLET",
-      "via": "",
-      "n": 7
-    },
-    {
       "ts": 1797328507121,
       "msg": "Ajout témoin sur Henry CAILLET",
       "via": ""
@@ -17699,6 +17688,16 @@
     {
       "ts": 1797948206274,
       "msg": "Modification birt.place de Louis ENGENHEIRO",
+      "via": ""
+    },
+    {
+      "ts": 1797948207354,
+      "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797948207896,
+      "msg": "Mise à jour",
       "via": ""
     }
   ],
