@@ -2284,7 +2284,7 @@
       "deat": {
         "status": true,
         "date": "",
-        "place": "Vale Di Barco",
+        "place": "Vale Do Barco",
         "cause": "Suicide"
       },
       "occu": "",
@@ -17641,9 +17641,10 @@
       "via": ""
     },
     {
-      "ts": 1797944535026,
+      "ts": 1797944537236,
       "msg": "Modification deat.place de José DE OLIVEIRA COSTA",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
