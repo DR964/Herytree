@@ -6142,7 +6142,7 @@
       "surname": "",
       "sex": "M",
       "birt": {
-        "date": "Vers 2010",
+        "date": "Vers 2020",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797258312021,
-      "msg": "Mise à jour",
-      "via": ""
-    },
-    {
       "ts": 1797258385552,
       "msg": "Ajout d'un acte sur la fiche de Clément Toussaint CAILLET",
       "via": ""
@@ -17650,6 +17645,11 @@
     {
       "ts": 1797945602848,
       "msg": "Modification birt.date de Mathilda",
+      "via": ""
+    },
+    {
+      "ts": 1797945612761,
+      "msg": "Modification birt.date de Valentin",
       "via": ""
     }
   ],
