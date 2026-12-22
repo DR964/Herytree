@@ -1912,7 +1912,7 @@
     "I500078": {
       "id": "I500078",
       "given": "Sandrine",
-      "surname": "Alves Da Cunha",
+      "surname": "Alves M",
       "sex": "F",
       "birt": {
         "date": "1999",
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797260810040,
-      "msg": "Détails d’acte de Ernest Théophile CAILLET",
-      "via": "",
-      "n": 5
-    },
-    {
       "ts": 1797260811201,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17638,6 +17632,11 @@
     {
       "ts": 1797948054800,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797948063215,
+      "msg": "Modification surname de Sandrine ALVES M",
       "via": ""
     }
   ],
