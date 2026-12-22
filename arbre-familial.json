@@ -3524,7 +3524,7 @@
       "surname": "",
       "sex": "M",
       "birt": {
-        "date": "vers 2069",
+        "date": "vers 20",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797256494307,
-      "msg": "Enregistrement manuel",
-      "via": ""
-    },
-    {
       "ts": 1797256496027,
       "msg": "Fiche enregistrée",
       "via": ""
@@ -17643,6 +17638,11 @@
     {
       "ts": 1797869779683,
       "msg": "Lieux géolocalisés",
+      "via": ""
+    },
+    {
+      "ts": 1797935775812,
+      "msg": "Modification birt.date de San Tiago",
       "via": ""
     }
   ],
