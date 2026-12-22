@@ -654,7 +654,7 @@
       "surname": "Alves Da Cunha",
       "sex": "F",
       "birt": {
-        "date": "Vers 1957",
+        "date": "Vers 19",
         "place": ""
       },
       "deat": {
@@ -17646,9 +17646,10 @@
       "via": ""
     },
     {
-      "ts": 1797945532046,
+      "ts": 1797945534522,
       "msg": "Modification birt.date de Maria De Lourdes ALVES DA CUNHA",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
