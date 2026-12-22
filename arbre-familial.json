@@ -12770,7 +12770,7 @@
       "sex": "M",
       "birt": {
         "date": "",
-        "place": ""
+        "place": "Luxembourg"
       },
       "deat": {
         "status": false,
@@ -15614,12 +15614,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797328449122,
-      "msg": "Détails d’acte de Henry CAILLET",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797328449953,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17700,6 +17694,11 @@
     {
       "ts": 1797948202759,
       "msg": "Modification sex de Louis ENGENHEIRO",
+      "via": ""
+    },
+    {
+      "ts": 1797948206274,
+      "msg": "Modification birt.place de Louis ENGENHEIRO",
       "via": ""
     }
   ],
