@@ -2278,7 +2278,7 @@
       "surname": "De Oliveira Costa",
       "sex": "M",
       "birt": {
-        "date": "Vers 19",
+        "date": "Vers 1957",
         "place": "Lufreu ? Ou Cruz Du Soito"
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797256893534,
-      "msg": "Ajout témoin sur Aimé Louis Léon CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797256926165,
       "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
       "via": "",
@@ -17643,8 +17638,14 @@
       "n": 2
     },
     {
-      "ts": 1797944771483,
+      "ts": 1797944772667,
       "msg": "Modification birt.date de José DE OLIVEIRA COSTA",
+      "via": "",
+      "n": 2
+    },
+    {
+      "ts": 1797944773460,
+      "msg": "Fiche enregistrée",
       "via": ""
     }
   ],
