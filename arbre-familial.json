@@ -2569,7 +2569,7 @@
     "I500107": {
       "id": "I500107",
       "given": "Marisa Alexandra",
-      "surname": "",
+      "surname": "Henriques",
       "sex": "F",
       "birt": {
         "date": "entre 1984 et 2004",
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797259302637,
-      "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
-      "via": "",
-      "n": 4
-    },
-    {
       "ts": 1797259303798,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17646,6 +17640,11 @@
     {
       "ts": 1797946742157,
       "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797946928609,
+      "msg": "Modification surname de Marisa Alexandra HENRIQUES",
       "via": ""
     }
   ],
