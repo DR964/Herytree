@@ -2229,7 +2229,7 @@
       "sex": "M",
       "birt": {
         "date": "19/12/1947",
-        "place": ""
+        "place": "Travanca"
       },
       "deat": {
         "status": true,
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797258050577,
-      "msg": "Détails d’acte de Robert Clément CAILLET",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797258104355,
       "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
       "via": "",
@@ -17647,6 +17641,11 @@
     {
       "ts": 1797945389506,
       "msg": "Modification birt.date de Antonio HERNIQUES FERNANDES",
+      "via": ""
+    },
+    {
+      "ts": 1797945392390,
+      "msg": "Modification birt.place de Antonio HERNIQUES FERNANDES",
       "via": ""
     }
   ],
