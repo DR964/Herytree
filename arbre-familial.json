@@ -2283,7 +2283,7 @@
       },
       "deat": {
         "status": true,
-        "date": "Septembre ",
+        "date": "Septembre vers ",
         "place": "Vale Do Barco, Coïmbre, Portugal",
         "cause": "Suicide / pendaison"
       },
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797256926165,
-      "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
-      "via": "",
-      "n": 4
-    },
-    {
       "ts": 1797256927172,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17646,6 +17640,11 @@
     {
       "ts": 1797944773460,
       "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797944782456,
+      "msg": "Modification deat.date de José DE OLIVEIRA COSTA",
       "via": ""
     }
   ],
