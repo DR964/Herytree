@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797259395936,
-      "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
-      "via": "",
-      "n": 4
-    },
-    {
       "ts": 1797259440355,
       "msg": "Modification acte de Marie Félicie Joséphine CAILLET",
       "via": ""
@@ -17646,6 +17640,11 @@
       "msg": "Modification birt.date de Dylan COSSET",
       "via": "",
       "n": 3
+    },
+    {
+      "ts": 1797947015246,
+      "msg": "Mise à jour de l’arbre familial",
+      "via": ""
     }
   ],
   "ageMargin": 1,
