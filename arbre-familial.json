@@ -12767,7 +12767,7 @@
       "id": "I324",
       "given": "Louis",
       "surname": "Engenheiro",
-      "sex": "U",
+      "sex": "M",
       "birt": {
         "date": "",
         "place": ""
@@ -15614,11 +15614,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797328123789,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797328449122,
       "msg": "Détails d’acte de Henry CAILLET",
       "via": "",
@@ -17700,6 +17695,11 @@
     {
       "ts": 1797948195217,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797948202759,
+      "msg": "Modification sex de Louis ENGENHEIRO",
       "via": ""
     }
   ],
