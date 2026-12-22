@@ -6069,7 +6069,7 @@
       "surname": "",
       "sex": "F",
       "birt": {
-        "date": "entre 20",
+        "date": "",
         "place": ""
       },
       "deat": {
@@ -17649,9 +17649,10 @@
       "n": 3
     },
     {
-      "ts": 1797945649334,
+      "ts": 1797945651461,
       "msg": "Modification birt.date de Inès",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
