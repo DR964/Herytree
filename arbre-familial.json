@@ -6142,7 +6142,7 @@
       "surname": "",
       "sex": "M",
       "birt": {
-        "date": "Vers 2020",
+        "date": "Vers decembre 2020",
         "place": ""
       },
       "deat": {
@@ -17648,9 +17648,10 @@
       "via": ""
     },
     {
-      "ts": 1797945612761,
+      "ts": 1797945621418,
       "msg": "Modification birt.date de Valentin",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
