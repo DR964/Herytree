@@ -2229,7 +2229,7 @@
       "sex": "M",
       "birt": {
         "date": "19/12/1947",
-        "place": "Travanca, Bragance, Portugal"
+        "place": "Travancae, Portugal"
       },
       "deat": {
         "status": true,
@@ -17644,10 +17644,10 @@
       "via": ""
     },
     {
-      "ts": 1797945394631,
+      "ts": 1797945398474,
       "msg": "Modification birt.place de Antonio HERNIQUES FERNANDES",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1,
