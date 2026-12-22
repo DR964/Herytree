@@ -12744,7 +12744,7 @@
       "surname": "Engenheiro",
       "sex": "M",
       "birt": {
-        "date": "",
+        "date": "21/01/1994",
         "place": ""
       },
       "deat": {
@@ -15589,11 +15589,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797328026576,
-      "msg": "Ajout d'un acte sur la fiche de Henry CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797328065896,
       "msg": "Modification acte de Henry CAILLET",
       "via": ""
@@ -17675,6 +17670,11 @@
     {
       "ts": 1797948138651,
       "msg": "Modification surname de Johnny ENGENHEIRO",
+      "via": ""
+    },
+    {
+      "ts": 1797948149277,
+      "msg": "Modification birt.date de Johnny ENGENHEIRO",
       "via": ""
     }
   ],
