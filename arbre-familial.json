@@ -3595,7 +3595,7 @@
       "surname": "Cosset",
       "sex": "M",
       "birt": {
-        "date": "",
+        "date": "11/",
         "place": ""
       },
       "deat": {
@@ -17642,9 +17642,10 @@
       "via": ""
     },
     {
-      "ts": 1797947007199,
+      "ts": 1797947010497,
       "msg": "Modification birt.date de Dylan COSSET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
