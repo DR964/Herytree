@@ -12762,6 +12762,29 @@
       "fams": [
         "F126"
       ]
+    },
+    "I324": {
+      "id": "I324",
+      "given": "Nouvel enfant",
+      "surname": "Engenheiro",
+      "sex": "U",
+      "birt": {
+        "date": "",
+        "place": ""
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "F126",
+      "fams": []
     }
   },
   "families": {
@@ -14920,7 +14943,9 @@
       "id": "F126",
       "husb": "I323",
       "wife": "I500077",
-      "children": [],
+      "children": [
+        "I324"
+      ],
       "unionType": "marriage",
       "marr": {
         "date": "",
@@ -15588,11 +15613,6 @@
     "rue des boucheries, faubourg saint-jacques, corbeil (corbeil essonne)": null
   },
   "changeLog": [
-    {
-      "ts": 1797328067439,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
     {
       "ts": 1797328076765,
       "msg": "Modification acte de Henry CAILLET",
@@ -17675,6 +17695,11 @@
     {
       "ts": 1797948151833,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1797948174897,
+      "msg": "Ajout d'un proche (child) à Carine ALVES DA CUNHA",
       "via": ""
     }
   ],
