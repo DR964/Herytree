@@ -15614,16 +15614,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797328097830,
-      "msg": "Modification acte de Henry CAILLET",
-      "via": ""
-    },
-    {
-      "ts": 1797328121637,
-      "msg": "Détails d’acte de Henry CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797328123789,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17700,6 +17690,16 @@
     {
       "ts": 1797948193039,
       "msg": "Modification surname de Carine ALVES",
+      "via": ""
+    },
+    {
+      "ts": 1797948194630,
+      "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1797948195217,
+      "msg": "Mise à jour",
       "via": ""
     }
   ],
