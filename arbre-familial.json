@@ -2592,7 +2592,7 @@
     "I500108": {
       "id": "I500108",
       "given": "Pedro ",
-      "surname": "Henrique",
+      "surname": "Henriques",
       "sex": "M",
       "birt": {
         "date": "1984",
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797260703531,
-      "msg": "Modification acte de Ernest Théophile CAILLET",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797260707807,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17639,6 +17633,11 @@
     {
       "ts": 1797947933711,
       "msg": "Modification surname de Pedro HENRIQUE",
+      "via": ""
+    },
+    {
+      "ts": 1797947936662,
+      "msg": "Modification surname de Pedro HENRIQUES",
       "via": ""
     }
   ],
