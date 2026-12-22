@@ -3524,7 +3524,7 @@
       "surname": "",
       "sex": "M",
       "birt": {
-        "date": "vers 2025",
+        "date": "vers 20",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797257122380,
-      "msg": "Ajout témoin sur Henry CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797257144890,
       "msg": "Détails d’acte de Henry CAILLET",
       "via": "",
@@ -17650,6 +17645,11 @@
       "msg": "Modification birt.date de José Carlos COSTA",
       "via": "",
       "n": 3
+    },
+    {
+      "ts": 1797944951603,
+      "msg": "Modification birt.date de San Tiago",
+      "via": ""
     }
   ],
   "ageMargin": 1,
