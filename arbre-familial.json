@@ -15614,12 +15614,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797328558451,
-      "msg": "Détails d’acte de Henry CAILLET",
-      "via": "",
-      "n": 4
-    },
-    {
       "ts": 1797328789058,
       "msg": "Modification acte de Jules Germain BAGARY",
       "via": ""
@@ -17700,6 +17694,11 @@
       "msg": "Modification birt.date de Nuno Miguel",
       "via": "",
       "n": 5
+    },
+    {
+      "ts": 1797948297235,
+      "msg": "Fiche enregistrée",
+      "via": ""
     }
   ],
   "ageMargin": 1,
