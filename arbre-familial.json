@@ -454,7 +454,7 @@
     },
     "I500019": {
       "id": "I500019",
-      "given": "Maria das Anjos",
+      "given": "Maria dos Anjos",
       "surname": "",
       "sex": "F",
       "birt": {
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797257471976,
-      "msg": "Détails d’acte de Anastasie Honorine CAILLET",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797257472603,
       "msg": "Fiche enregistrée",
       "via": ""
@@ -17650,6 +17644,11 @@
     {
       "ts": 1797945150810,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797945203957,
+      "msg": "Modification given de Maria dos Anjos",
       "via": ""
     }
   ],
