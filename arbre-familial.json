@@ -6094,7 +6094,7 @@
       "surname": "",
       "sex": "M",
       "birt": {
-        "date": "entre 2001 et 2052",
+        "date": "Avant 1996",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797258454869,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797258479449,
       "msg": "Détails d’acte de Clément Toussaint CAILLET",
       "via": "",
@@ -17650,6 +17645,11 @@
     {
       "ts": 1797945668986,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1797945684745,
+      "msg": "Modification birt.date de Hugo",
       "via": ""
     }
   ],
