@@ -6142,7 +6142,7 @@
       "surname": "Ramos",
       "sex": "M",
       "birt": {
-        "date": "Vers decembre 2021",
+        "date": "12/2021",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797259903671,
-      "msg": "Ajout témoin sur Robert Emile CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797259928955,
       "msg": "Détails d’acte de Robert Emile CAILLET",
       "via": "",
@@ -17643,6 +17638,11 @@
     {
       "ts": 1797947416323,
       "msg": "Modification surname de Valentin RAMOS",
+      "via": ""
+    },
+    {
+      "ts": 1797947421519,
+      "msg": "Fiche enregistrée",
       "via": ""
     }
   ],
