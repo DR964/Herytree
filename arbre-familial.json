@@ -15589,11 +15589,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797261284579,
-      "msg": "Lieux géolocalisés",
-      "via": ""
-    },
-    {
       "ts": 1797261317472,
       "msg": "Détails d’acte de Clément Toussaint CAILLET",
       "via": ""
@@ -17676,6 +17671,11 @@
     {
       "ts": 1797948116608,
       "msg": "Modification given de Jon",
+      "via": ""
+    },
+    {
+      "ts": 1797948116928,
+      "msg": "Mise à jour de l’arbre familial",
       "via": ""
     }
   ],
