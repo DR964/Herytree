@@ -2279,7 +2279,7 @@
       "sex": "M",
       "birt": {
         "date": "entre 1934 et 1969",
-        "place": ""
+        "place": "Luf"
       },
       "deat": {
         "status": true,
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797256800006,
-      "msg": "Enregistrement manuel",
-      "via": ""
-    },
-    {
       "ts": 1797256846331,
       "msg": "Ajout témoin sur Aimé Louis Léon CAILLET",
       "via": ""
@@ -17645,6 +17640,11 @@
       "msg": "Modification deat.place de José DE OLIVEIRA COSTA",
       "via": "",
       "n": 3
+    },
+    {
+      "ts": 1797944555846,
+      "msg": "Modification birt.place de José DE OLIVEIRA COSTA",
+      "via": ""
     }
   ],
   "ageMargin": 1,
