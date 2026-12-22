@@ -2229,7 +2229,7 @@
       "sex": "M",
       "birt": {
         "date": "19/12/1947",
-        "place": "Travanca Do Mondego, Penacova"
+        "place": "Travanca Do Mondego, Penacova, Coïmbre, Portugal"
       },
       "deat": {
         "status": true,
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797258104355,
-      "msg": "Détails d’acte de Aimé Louis Léon CAILLET",
-      "via": "",
-      "n": 3
-    },
-    {
       "ts": 1797258106513,
       "msg": "Fiche enregistrée",
       "via": ""
@@ -17648,6 +17642,11 @@
       "msg": "Modification birt.place de Antonio HERNIQUES FERNANDES",
       "via": "",
       "n": 9
+    },
+    {
+      "ts": 1797945425526,
+      "msg": "Fiche enregistrée",
+      "via": ""
     }
   ],
   "ageMargin": 1,
