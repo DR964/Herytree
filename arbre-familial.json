@@ -2308,7 +2308,7 @@
       },
       "deat": {
         "status": true,
-        "date": "",
+        "date": "Vers 20 ans",
         "place": "Vers Bordeaux",
         "cause": "Accident de voiture"
       },
@@ -15547,12 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797257095847,
-      "msg": "Détails d’acte de Henry CAILLET",
-      "via": "",
-      "n": 11
-    },
-    {
       "ts": 1797257104763,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17649,6 +17643,11 @@
       "msg": "Modification birt.date de José Carlos COSTA",
       "via": "",
       "n": 4
+    },
+    {
+      "ts": 1797944891851,
+      "msg": "Modification deat.date de José Carlos COSTA",
+      "via": ""
     }
   ],
   "ageMargin": 1,
