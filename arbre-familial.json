@@ -6119,7 +6119,7 @@
       "surname": "",
       "sex": "F",
       "birt": {
-        "date": "entre 2067 et 2071",
+        "date": "Vers 2015",
         "place": ""
       },
       "deat": {
@@ -15547,11 +15547,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797258311036,
-      "msg": "Fiche enregistrée",
-      "via": ""
-    },
-    {
       "ts": 1797258312021,
       "msg": "Mise à jour",
       "via": ""
@@ -17651,6 +17646,11 @@
       "msg": "Modification birt.date de Valentin",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1797945602848,
+      "msg": "Modification birt.date de Mathilda",
+      "via": ""
     }
   ],
   "ageMargin": 1,
