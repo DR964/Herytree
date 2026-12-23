@@ -2227,7 +2227,7 @@
     "I500091": {
       "id": "I500091",
       "given": "Antonio",
-      "surname": "Herniques Fernandes",
+      "surname": "Henriques Fernandes",
       "sex": "M",
       "birt": {
         "date": "19/12/1947",
@@ -2235,8 +2235,8 @@
       },
       "deat": {
         "status": true,
-        "date": "21/04/2011",
-        "place": "Tremblay En France, Seine-Saint-Denis, France",
+        "date": "21/04/2012",
+        "place": "Tremblay-en-France",
         "cause": "Cancer"
       },
       "occu": "",
@@ -15770,12 +15770,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330365422,
-      "msg": "Détails d’acte de Joséphine Catherine Adeline BAGARY",
-      "via": "",
-      "n": 4
-    },
-    {
       "ts": 1797330367801,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -17854,6 +17848,11 @@
       "msg": "Suggestion acceptée : famille de Muse",
       "via": "Muse",
       "n": 2
+    },
+    {
+      "ts": 1798029061645,
+      "msg": "Suggestion acceptée : fiche de Antonio HENRIQUES FERNANDES",
+      "via": "Muse"
     }
   ],
   "ageMargin": 1,
