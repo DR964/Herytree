@@ -5616,6 +5616,46 @@
             "birthDate": "1er mai 1920",
             "time": "12h30"
           }
+        },
+        {
+          "id": "DOC_1798029119391_nh70",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "01/05/1920",
+          "place": "Braine",
+          "url": "https://archives.aisne.fr/ark:/63271/1589062.1589063/daogrp/0/14",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "I500240",
+              "name": "Léon Henri RENAUD",
+              "role": "Père",
+              "age": "25 ans",
+              "occupation": "employer aux chemins de fer",
+              "residence": "Braine"
+            },
+            {
+              "personId": "I500241",
+              "name": "Louise Alfredine ROUSSEL",
+              "role": "Mère",
+              "age": "24 ans",
+              "occupation": "SP",
+              "residence": "Braine"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "Braine",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "31"
+          }
         }
       ],
       "events": [],
@@ -16085,11 +16125,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330696418,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797330703440,
       "msg": "Détails d’acte de Simone Marie Ernestine CAILLET",
       "via": ""
@@ -18165,6 +18200,11 @@
     {
       "ts": 1798029116063,
       "msg": "Suggestion acceptée : acte de Suzanne Emilie HERBLIN",
+      "via": "Muse"
+    },
+    {
+      "ts": 1798029119392,
+      "msg": "Suggestion acceptée : acte de Henri Georges RENAUD",
       "via": "Muse"
     }
   ],
