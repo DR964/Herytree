@@ -702,7 +702,7 @@
       "surname": "Alves Cunha",
       "sex": "F",
       "birt": {
-        "date": "15/",
+        "date": "15/03/19",
         "place": ""
       },
       "deat": {
@@ -18544,10 +18544,10 @@
       "via": ""
     },
     {
-      "ts": 1798044917731,
+      "ts": 1798044925366,
       "msg": "Modification birt.date de Maria Etelvina ALVES CUNHA",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1,
