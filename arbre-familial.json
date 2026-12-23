@@ -6559,7 +6559,46 @@
       "occu": "SP",
       "note": "",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1798029116062_ncn5",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "19/02/1892",
+          "place": "Cerseuil",
+          "url": "https://archives.aisne.fr/cgi-bin/iipsrv.fcgi?FIF=%2Fdata%2Ffiles%2Fad02.diffusion%2Fimages%2FFRAD002_EC%2FFRAD002_5Mi0860%2FFRAD002_5Mi0860_0668.jpg&HEI=1400&QLT=85&CVT=JPG",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Alcide Justinien Herblin",
+              "role": "Père",
+              "occupation": "maçon",
+              "externalId": "EXT_1798029116062_ksw8"
+            },
+            {
+              "personId": "",
+              "name": "Émilie Ermine Vaillant",
+              "role": "Mère",
+              "externalId": "EXT_1798029116062_7v80"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "7",
+            "birthDate": "19/02/1892, Cerseuil"
+          }
+        }
+      ],
       "events": [],
       "famc": "",
       "fams": [
@@ -15773,6 +15812,14 @@
     {
       "id": "EXT_1798029108377_cdhp",
       "name": "Hélène Suzanne LEVEQUE"
+    },
+    {
+      "id": "EXT_1798029116062_ksw8",
+      "name": "Alcide Justinien Herblin"
+    },
+    {
+      "id": "EXT_1798029116062_7v80",
+      "name": "Émilie Ermine Vaillant"
     }
   ],
   "geoCache": {
@@ -16037,12 +16084,6 @@
     "rue des boucheries, faubourg saint-jacques, corbeil (corbeil essonne)": null
   },
   "changeLog": [
-    {
-      "ts": 1797330695948,
-      "msg": "Détails d’acte de Simone Marie Ernestine CAILLET",
-      "via": "",
-      "n": 7
-    },
     {
       "ts": 1797330696418,
       "msg": "Mise à jour de l’arbre familial",
@@ -18119,6 +18160,11 @@
     {
       "ts": 1798029110881,
       "msg": "Suggestion acceptée : acte de Hélène Suzanne LEVEQUE",
+      "via": "Muse"
+    },
+    {
+      "ts": 1798029116063,
+      "msg": "Suggestion acceptée : acte de Suzanne Emilie HERBLIN",
       "via": "Muse"
     }
   ],
