@@ -637,7 +637,7 @@
           "title": "",
           "category": "Acte de baptême",
           "customCategory": "",
-          "date": "",
+          "date": "23/04/2",
           "place": "Moulins, Aisne, France",
           "url": "",
           "spouseId": "",
@@ -16468,12 +16468,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797332259332,
-      "msg": "Détails d’acte de Toussaint \"Jean Marie\" Antoine CAILLET",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797332261482,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -18555,6 +18549,11 @@
     {
       "ts": 1798066672975,
       "msg": "Ajout d'un acte sur la fiche de Pauline FOLLEREAU",
+      "via": ""
+    },
+    {
+      "ts": 1798066682441,
+      "msg": "Modification acte de Pauline FOLLEREAU",
       "via": ""
     }
   ],
