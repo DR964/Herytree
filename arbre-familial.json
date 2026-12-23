@@ -11921,14 +11921,13 @@
           "spouseId": "",
           "witnesses": [
             {
-              "personId": "",
-              "name": "Edouard Alexandre Bagary",
+              "personId": "I293",
+              "name": "Edouard Alexandre BAGARY",
               "role": "Père",
               "age": "31 ans",
               "occupation": "chandelier",
               "relation": "père",
-              "birth": "né en 1835",
-              "externalId": "EXT_1797422206771_np0e"
+              "birth": "né en 1835"
             },
             {
               "personId": "",
@@ -16434,11 +16433,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331229569,
-      "msg": "Personnes citées complétées",
-      "via": ""
-    },
-    {
       "ts": 1797331278589,
       "msg": "Détails d’acte de Victor Alexandre CAILLET",
       "via": "",
@@ -18520,6 +18514,11 @@
       "msg": "Personnes citées complétées",
       "via": "",
       "n": 4
+    },
+    {
+      "ts": 1798045634666,
+      "msg": "Détails d’acte de Louise Emilie BAGARY",
+      "via": ""
     }
   ],
   "ageMargin": 1,
