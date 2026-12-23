@@ -10099,15 +10099,14 @@
           "spouseId": "",
           "witnesses": [
             {
-              "personId": "",
-              "name": "Séverin Louis Émile Marache",
+              "personId": "I30",
+              "name": "Séverin Louis Emile MANACHE",
               "role": "Conjoint",
               "age": "29 ans",
               "occupation": "cordonnier",
               "residence": "Hermonville (51)",
               "relation": "futur époux",
-              "notes": "Nom dans les données : Marache. L'arbre affiche « Séverin Louis Emile MANACHE ».",
-              "externalId": "EXT_1797422036967_hjiw"
+              "notes": "Nom dans les données : Marache. L'arbre affiche « Séverin Louis Emile MANACHE »."
             },
             {
               "personId": "",
@@ -16437,12 +16436,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331179009,
-      "msg": "Détails d’acte de Victor Alexandre CAILLET",
-      "via": "",
-      "n": 12
-    },
-    {
       "ts": 1797331180245,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -18522,6 +18515,11 @@
     {
       "ts": 1798045447815,
       "msg": "Personnes citées complétées",
+      "via": ""
+    },
+    {
+      "ts": 1798045494097,
+      "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
       "via": ""
     }
   ],
