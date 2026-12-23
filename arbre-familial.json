@@ -4605,7 +4605,21 @@
       "note": "",
       "photo": "",
       "documents": [],
-      "events": [],
+      "events": [
+        {
+          "type": "event",
+          "label": "Ajouter le frère Sebastião José Antunes, né 24/11/1880",
+          "date": "24/11/1880",
+          "place": "",
+          "with": [
+            {
+              "id": "",
+              "name": "Sebastião José Antunes (frère de Sebastião)"
+            }
+          ],
+          "source": "Fiche militaire GERMIL (date simple, sans justificatif de naissance)"
+        }
+      ],
       "famc": "",
       "fams": [
         "F500081"
@@ -16404,11 +16418,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330758289,
-      "msg": "Ajout témoin sur Simone Marie Ernestine CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797330769392,
       "msg": "Détails d’acte de Simone Marie Ernestine CAILLET",
       "via": ""
@@ -18485,6 +18494,11 @@
     {
       "ts": 1798029133913,
       "msg": "Suggestion acceptée : événement de Guilhermina DA CONCEIÇAO PEREIRA",
+      "via": "Muse"
+    },
+    {
+      "ts": 1798029137566,
+      "msg": "Suggestion acceptée : événement de Sebastiao ANTUNES",
       "via": "Muse"
     }
   ],
