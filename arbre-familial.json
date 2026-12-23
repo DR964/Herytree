@@ -2832,10 +2832,10 @@
           "spouseId": "I500116",
           "witnesses": [
             {
-              "personId": "",
-              "name": "Cécile Réjane France Bagary",
+              "personId": "I500116",
+              "name": "Cécile Réjane France BAGARY",
               "role": "Conjoint(e)",
-              "externalId": "EXT_1797779341122_xdiq"
+              "age": "23 ans"
             }
           ],
           "subjectOccupation": "",
@@ -2922,10 +2922,10 @@
           "spouseId": "I500115",
           "witnesses": [
             {
-              "personId": "",
-              "name": "Cécile Réjane France Bagary",
+              "personId": "I500116",
+              "name": "Cécile Réjane France BAGARY",
               "role": "Conjoint(e)",
-              "externalId": "EXT_1797779341122_xdiq"
+              "age": "23 ans"
             }
           ],
           "subjectOccupation": "",
@@ -18515,9 +18515,10 @@
       "via": ""
     },
     {
-      "ts": 1798045678070,
+      "ts": 1798045729420,
       "msg": "Personnes citées complétées",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
