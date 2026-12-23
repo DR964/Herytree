@@ -16462,11 +16462,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331015634,
-      "msg": "Personnes citées complétées",
-      "via": ""
-    },
-    {
       "ts": 1797331021175,
       "msg": "Détails d’acte de Pierre Albert CAILLET",
       "via": ""
@@ -18547,6 +18542,11 @@
     {
       "ts": 1798044811837,
       "msg": "Modification surname de Carlos Fernandes DE ASSUNÇAO",
+      "via": ""
+    },
+    {
+      "ts": 1798044812430,
+      "msg": "Fiche enregistrée",
       "via": ""
     }
   ],
