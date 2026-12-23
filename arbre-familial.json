@@ -11041,14 +11041,14 @@
               "age": "45 ans"
             },
             {
-              "personId": "",
-              "name": "Jean Pierre Oscar Charlogne",
+              "personId": "I307",
+              "name": "Jean Pierre Oscar CHARTOGNE",
               "role": "Beau-père",
               "occupation": "jardinier",
               "residence": "Merfy (51)",
               "relation": "beau-père",
               "notes": "Nom dans les données : Charlogne. L'arbre affiche « Jean Pierre Oscar CHARTOGNE ».",
-              "externalId": "EXT_1797422059093_9jht"
+              "age": "68 ans"
             },
             {
               "personId": "",
@@ -18516,10 +18516,10 @@
       "via": ""
     },
     {
-      "ts": 1798045605651,
+      "ts": 1798045611067,
       "msg": "Personnes citées complétées",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1,
