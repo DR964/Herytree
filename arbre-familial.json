@@ -727,7 +727,7 @@
       "surname": "Pais Cunha",
       "sex": "F",
       "birt": {
-        "date": "26/08/",
+        "date": "26/08/1959",
         "place": ""
       },
       "deat": {
@@ -18544,9 +18544,10 @@
       "via": ""
     },
     {
-      "ts": 1798044748843,
+      "ts": 1798044753049,
       "msg": "Modification birt.date de Isaura PAIS CUNHA",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
