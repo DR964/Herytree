@@ -2328,7 +2328,7 @@
       "surname": "Costa",
       "sex": "F",
       "birt": {
-        "date": "09/1982",
+        "date": "09/198",
         "place": ""
       },
       "deat": {
@@ -16462,12 +16462,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330892890,
-      "msg": "Modification acte de Pierre Albert CAILLET",
-      "via": "",
-      "n": 5
-    },
-    {
       "ts": 1797330899534,
       "msg": "Détails d’acte de Pierre Albert CAILLET",
       "via": "",
@@ -18545,6 +18539,11 @@
     {
       "ts": 1798044481592,
       "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1798044513290,
+      "msg": "Modification birt.date de Maria Arminda COSTA",
       "via": ""
     }
   ],
