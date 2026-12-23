@@ -16462,11 +16462,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331006008,
-      "msg": "Détails d’acte de Pierre Albert CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797331014744,
       "msg": "Ajout témoin sur Pierre Albert CAILLET",
       "via": ""
@@ -18547,6 +18542,11 @@
     {
       "ts": 1798044799065,
       "msg": "Modification birt.date de Carlos Fernandes DE ASUNÇAO",
+      "via": ""
+    },
+    {
+      "ts": 1798044799958,
+      "msg": "Mise à jour de l’arbre familial",
       "via": ""
     }
   ],
