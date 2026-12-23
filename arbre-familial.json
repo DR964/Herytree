@@ -5866,7 +5866,8 @@
               "role": "Conjoint(e)",
               "age": "23 ans",
               "occupation": "SP",
-              "residence": "Braine (02)"
+              "residence": "Braine (02)",
+              "relation": "épouse"
             }
           ],
           "subjectOccupation": "",
@@ -5963,7 +5964,8 @@
               "role": "Conjoint(e)",
               "age": "23 ans",
               "occupation": "SP",
-              "residence": "Braine (02)"
+              "residence": "Braine (02)",
+              "relation": "épouse"
             }
           ],
           "subjectOccupation": "",
@@ -16437,11 +16439,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331439273,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797331457015,
       "msg": "Détails d’acte de Victor Alexandre CAILLET",
       "via": "",
@@ -18524,6 +18521,11 @@
       "msg": "Personnes citées complétées",
       "via": "",
       "n": 3
+    },
+    {
+      "ts": 1798045792545,
+      "msg": "Détails d’acte de Léon Henri RENAUD",
+      "via": ""
     }
   ],
   "ageMargin": 1,
