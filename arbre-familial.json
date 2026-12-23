@@ -2882,7 +2882,8 @@
           "det": {
             "s": {},
             "c": {},
-            "mil": {}
+            "mil": {},
+            "transcr": "Le "
           }
         }
       ],
@@ -16466,11 +16467,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331934204,
-      "msg": "Détails d’acte de Victor Alexandre CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797331936162,
       "msg": "Fiche enregistrée",
       "via": ""
@@ -18551,6 +18547,11 @@
     {
       "ts": 1798045810801,
       "msg": "Fiche minimale créée : Alfred Alphonse ROUSSEL",
+      "via": ""
+    },
+    {
+      "ts": 1798045971114,
+      "msg": "Détails d’acte de Robert Clément CAILLET",
       "via": ""
     }
   ],
