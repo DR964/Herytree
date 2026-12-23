@@ -12551,14 +12551,14 @@
               "age": "60 ans"
             },
             {
-              "personId": "",
-              "name": "Marguerite Mélanie Juiart",
+              "personId": "I310",
+              "name": "Marguerite Mélanie JUIART VUIART",
               "role": "Belle-mère",
               "occupation": "vigneronne",
               "residence": "Thil (51)",
               "relation": "belle-mère",
               "notes": "Nom dans les données : Marguerite Mélanie Juiart. L'arbre affiche « Marguerite Mélanie JUIART VUIART ».",
-              "externalId": "EXT_1797422047347_bnsw"
+              "age": "58 ans"
             }
           ],
           "subjectOccupation": "vigneronne",
@@ -18516,10 +18516,10 @@
       "via": ""
     },
     {
-      "ts": 1798045565140,
+      "ts": 1798045571645,
       "msg": "Personnes citées complétées",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1,
