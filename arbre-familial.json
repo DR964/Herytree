@@ -631,7 +631,36 @@
       "occu": "",
       "note": "",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1798066672938_d7gl",
+          "title": "",
+          "category": "Acte de baptême",
+          "customCategory": "",
+          "date": "",
+          "place": "Moulins, Aisne, France",
+          "url": "",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "I500020",
+              "name": "Pascal FOLLEREAU",
+              "role": "Père"
+            },
+            {
+              "personId": "I500012",
+              "name": "Marie Isabel PEREIRA DE ALMEIDA",
+              "role": "Mère"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "",
+          "mediaType": "url",
+          "dataUrl": ""
+        }
+      ],
       "events": [],
       "famc": "F500006",
       "fams": []
@@ -16439,11 +16468,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797332241657,
-      "msg": "Personnes citées complétées",
-      "via": ""
-    },
-    {
       "ts": 1797332259332,
       "msg": "Détails d’acte de Toussaint \"Jean Marie\" Antoine CAILLET",
       "via": "",
@@ -18526,6 +18550,11 @@
     {
       "ts": 1798066666046,
       "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1798066672975,
+      "msg": "Ajout d'un acte sur la fiche de Pauline FOLLEREAU",
       "via": ""
     }
   ],
