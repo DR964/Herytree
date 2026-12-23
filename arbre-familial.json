@@ -16462,11 +16462,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330915877,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797330945066,
       "msg": "Détails d’acte de Pierre Albert CAILLET",
       "via": ""
@@ -18547,6 +18542,11 @@
       "msg": "Modification birt.date de Isaura PAIS CUNHA",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1798044704991,
+      "msg": "Fiche enregistrée",
+      "via": ""
     }
   ],
   "ageMargin": 1,
