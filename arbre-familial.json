@@ -60,38 +60,6 @@
           "note": "",
           "mediaType": "url",
           "dataUrl": ""
-        },
-        {
-          "id": "DOC_1798066762269_pygn",
-          "title": "",
-          "category": "Acte de naissance",
-          "customCategory": "",
-          "date": "09/06/2004",
-          "place": "Epernay",
-          "url": "",
-          "spouseId": "",
-          "witnesses": [
-            {
-              "personId": "I500003",
-              "name": "Guillaume RENAUD",
-              "role": "Père",
-              "age": "34 ans",
-              "relation": "père"
-            },
-            {
-              "personId": "I500002",
-              "name": "Marie-Louise PEREIRA DE ALMEIDA",
-              "role": "Mère",
-              "age": "30 ans",
-              "relation": "mère"
-            }
-          ],
-          "subjectOccupation": "",
-          "spouseOccupation": "",
-          "householdAddress": "",
-          "note": "",
-          "mediaType": "url",
-          "dataUrl": ""
         }
       ],
       "events": [],
@@ -16500,11 +16468,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797332401718,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797332429204,
       "msg": "Modification deat.date de Toussaint \"Jean Marie\" Antoine CAILLET",
       "via": "",
@@ -18588,6 +18551,11 @@
       "msg": "Détails d’acte de David RENAUD",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1798066783519,
+      "msg": "Suppression acte sur David RENAUD",
+      "via": ""
     }
   ],
   "ageMargin": 1,
