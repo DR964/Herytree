@@ -7143,7 +7143,21 @@
           }
         }
       ],
-      "events": [],
+      "events": [
+        {
+          "type": "marriage",
+          "label": "Mariage Thérèse Henriette Caillet × Gaston Camille René Camus",
+          "date": "27/02/1937",
+          "place": "Tinqueux",
+          "with": [
+            {
+              "id": "",
+              "name": "Gaston Camille René Camus"
+            }
+          ],
+          "source": "Mention marginale de l'acte de naissance de Thérèse (date simple, sans justificatif, acte de mariage non en ligne)"
+        }
+      ],
       "famc": "F500112",
       "fams": [
         "F1"
@@ -15822,11 +15836,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330537047,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797330568116,
       "msg": "Détails d’acte de Joséphine Catherine Adeline BAGARY",
       "via": "",
@@ -17904,6 +17913,11 @@
     {
       "ts": 1798029086933,
       "msg": "Suggestion acceptée : acte de Thérèse CAILLET",
+      "via": "Muse"
+    },
+    {
+      "ts": 1798029090182,
+      "msg": "Suggestion acceptée : événement de Thérèse CAILLET",
       "via": "Muse"
     }
   ],
