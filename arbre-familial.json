@@ -14070,7 +14070,7 @@
       ],
       "unionType": "marriage",
       "marr": {
-        "date": "",
+        "date": "25",
         "place": ""
       },
       "div": {
@@ -16395,12 +16395,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330820665,
-      "msg": "Détails d’acte de Simone Marie Ernestine CAILLET",
-      "via": "",
-      "n": 4
-    },
-    {
       "ts": 1797330823134,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -18476,6 +18470,11 @@
     {
       "ts": 1798029637118,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1798029661370,
+      "msg": "Mise à jour union F500043",
       "via": ""
     }
   ],
