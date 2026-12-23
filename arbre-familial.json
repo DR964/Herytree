@@ -16462,11 +16462,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330864391,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797330892890,
       "msg": "Modification acte de Pierre Albert CAILLET",
       "via": "",
@@ -18546,6 +18541,11 @@
       "msg": "Modification birt.date de Maria Arminda COSTA",
       "via": "",
       "n": 8
+    },
+    {
+      "ts": 1798044481592,
+      "msg": "Fiche enregistrée",
+      "via": ""
     }
   ],
   "ageMargin": 1,
