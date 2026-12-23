@@ -4692,7 +4692,21 @@
           }
         }
       ],
-      "events": [],
+      "events": [
+        {
+          "type": "marriage",
+          "label": "Mariage des parents de Guilhermina : José António Pereira × Maria da Conceição Figueiredo",
+          "date": "15/04/1893",
+          "place": "São Pedro de Alva",
+          "with": [
+            {
+              "id": "",
+              "name": "José António Pereira et Maria da Conceição Figueiredo"
+            }
+          ],
+          "source": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9XW-HQSR"
+        }
+      ],
       "famc": "",
       "fams": [
         "F500081"
@@ -12367,6 +12381,43 @@
             "mil": {},
             "transcr": "Né le 1er avril 1843 à Gentilly, fils de Louis Jean Baptiste Bagary (né en 1808) et de Marie Joséphine Collet (née vers 1806)."
           }
+        },
+        {
+          "id": "DOC_1798029131496_drj2",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "13/04/1843",
+          "place": "Gentilly",
+          "url": "https://archives.valdemarne.fr/recherches/archives-en-ligne/etat-civil?detail=4895#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_6303325b22a2d/arko_fiche_62e10d3d778ea/arko_default_6303325472bd8/image/2420|0|15",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "I41",
+              "name": "Louis Jean Baptiste BAGARY",
+              "role": "Père"
+            },
+            {
+              "personId": "",
+              "name": "Marie Delphine Collet ou Calot (lecture incertaine)",
+              "role": "Mère",
+              "externalId": "EXT_1798029131496_ud56"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "77",
+            "birthDate": "11/04/1843, Gentilly (acte dressé le 13/04/1843)",
+            "decl": "13/04/1843"
+          }
         }
       ],
       "events": [],
@@ -16084,6 +16135,10 @@
     {
       "id": "EXT_1798029128800_ubto",
       "name": "Guilhermina Pereira"
+    },
+    {
+      "id": "EXT_1798029131496_ud56",
+      "name": "Marie Delphine Collet ou Calot (lecture incertaine)"
     }
   ],
   "geoCache": {
@@ -16348,16 +16403,6 @@
     "rue des boucheries, faubourg saint-jacques, corbeil (corbeil essonne)": null
   },
   "changeLog": [
-    {
-      "ts": 1797330733443,
-      "msg": "Modification acte de Simone Marie Ernestine CAILLET",
-      "via": ""
-    },
-    {
-      "ts": 1797330733724,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
     {
       "ts": 1797330758289,
       "msg": "Ajout témoin sur Simone Marie Ernestine CAILLET",
@@ -18430,6 +18475,16 @@
     {
       "ts": 1798029128801,
       "msg": "Suggestion acceptée : acte de José PEREIRA ANTUNES",
+      "via": "Muse"
+    },
+    {
+      "ts": 1798029131496,
+      "msg": "Suggestion acceptée : acte de Victor Prosper BAGARY",
+      "via": "Muse"
+    },
+    {
+      "ts": 1798029133913,
+      "msg": "Suggestion acceptée : événement de Guilhermina DA CONCEIÇAO PEREIRA",
       "via": "Muse"
     }
   ],
