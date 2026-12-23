@@ -10139,12 +10139,12 @@
               "deceased": false
             },
             {
-              "personId": "",
-              "name": "Elisa Eulalie Noël",
+              "personId": "I32",
+              "name": "Elisa Eulalie NOËL",
               "role": "Belle-mère",
               "residence": "Hermonville (51)",
               "relation": "belle-mère",
-              "externalId": "EXT_1797422036967_748w"
+              "age": "61 ans"
             }
           ],
           "subjectOccupation": "couturière",
@@ -16437,11 +16437,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331120113,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797331179009,
       "msg": "Détails d’acte de Victor Alexandre CAILLET",
       "via": "",
@@ -18523,6 +18518,11 @@
       "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1798045447815,
+      "msg": "Personnes citées complétées",
+      "via": ""
     }
   ],
   "ageMargin": 1,
