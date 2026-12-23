@@ -8010,34 +8010,6 @@
             "cote": "1 R 1264",
             "transcr": "Fiche matricule, classe 1898, matricule 1311, cote 1 R 1264, bureau de Reims. Aimé Louis Léon Caillet, né le 29 mars 1880 à Chenay, fils d'Alexandre Caillet, décédé, et de Joséphine Claire Léonie Herbillon. 161e RI en 1901, 166e RI le 3 août 1914, 364e RI le 1er novembre 1914, 303e RI le 24 août 1915, 8e Génie, télégraphie de la 3e Armée le 8 janvier 1917 ; exercices au 151e RI en 1905 et 1910 ; démobilisé le 22 février 1919 ; décédé le 14 juillet 1927 à Paris."
           }
-        },
-        {
-          "id": "DOC_1797779294082_ccmx",
-          "title": "",
-          "category": "Fiche matricule",
-          "customCategory": "",
-          "date": "1898",
-          "place": "",
-          "url": "",
-          "spouseId": "",
-          "witnesses": [],
-          "subjectOccupation": "",
-          "spouseOccupation": "",
-          "householdAddress": "",
-          "note": "Suggéré par Muse",
-          "mediaType": "url",
-          "dataUrl": "",
-          "det": {
-            "s": {},
-            "c": {},
-            "mil": {
-              "num": "1311",
-              "classe": "1898",
-              "bureau": "Reims",
-              "corps": "161e RI et autres régiments"
-            },
-            "transcr": "Classe 1898, matricule n°1311. 161e RI et autres régiments, campagne 1914-1918."
-          }
         }
       ],
       "events": [],
@@ -16464,11 +16436,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331062907,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797331095628,
       "msg": "Ajout d'un acte sur la fiche de Victor Alexandre CAILLET",
       "via": ""
@@ -18550,6 +18517,11 @@
       "msg": "Personnes citées complétées",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1798045362281,
+      "msg": "Suppression acte sur Aimé Louis Léon CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1,
