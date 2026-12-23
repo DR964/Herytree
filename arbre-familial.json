@@ -2328,7 +2328,7 @@
       "surname": "Costa",
       "sex": "F",
       "birt": {
-        "date": "entre 1984 et 2004",
+        "date": "31",
         "place": ""
       },
       "deat": {
@@ -14079,8 +14079,8 @@
     },
     "F500039": {
       "id": "F500039",
-      "husb": "I500019",
-      "wife": "I500091",
+      "husb": "I500091",
+      "wife": "I500019",
       "children": [],
       "unionType": "marriage",
       "marr": {
@@ -14094,8 +14094,8 @@
     },
     "F500042": {
       "id": "F500042",
-      "husb": "I500030",
-      "wife": "I500095",
+      "husb": "I500095",
+      "wife": "I500030",
       "children": [
         "I500096",
         "I500097"
@@ -14112,8 +14112,8 @@
     },
     "F500043": {
       "id": "F500043",
-      "husb": "I500097",
-      "wife": "I500098",
+      "husb": "I500098",
+      "wife": "I500097",
       "children": [
         "I500099",
         "I500100"
@@ -14130,8 +14130,8 @@
     },
     "F500044": {
       "id": "F500044",
-      "husb": "I500034",
-      "wife": "I500101",
+      "husb": "I500101",
+      "wife": "I500034",
       "children": [
         "I500102",
         "I500103"
@@ -14165,8 +14165,8 @@
     },
     "F500046": {
       "id": "F500046",
-      "husb": "I500033",
-      "wife": "I500106",
+      "husb": "I500106",
+      "wife": "I500033",
       "children": [
         "I500107",
         "I500108"
@@ -14183,8 +14183,8 @@
     },
     "F500047": {
       "id": "F500047",
-      "husb": "I500079",
-      "wife": "I500109",
+      "husb": "I500109",
+      "wife": "I500079",
       "children": [
         "I500110",
         "I500111"
@@ -14201,8 +14201,8 @@
     },
     "F500048": {
       "id": "F500048",
-      "husb": "I500093",
-      "wife": "I500112",
+      "husb": "I500112",
+      "wife": "I500093",
       "children": [
         "I500149"
       ],
@@ -14297,8 +14297,8 @@
     },
     "F500056": {
       "id": "F500056",
-      "husb": "I500125",
-      "wife": "I500126",
+      "husb": "I500126",
+      "wife": "I500125",
       "children": [
         "I500232",
         "I500233"
@@ -14417,8 +14417,8 @@
     },
     "F500065": {
       "id": "F500065",
-      "husb": "I500110",
-      "wife": "I500150",
+      "husb": "I500150",
+      "wife": "I500110",
       "children": [
         "I500151"
       ],
@@ -14719,8 +14719,8 @@
     },
     "F500085": {
       "id": "F500085",
-      "husb": "I500202",
-      "wife": "I500209",
+      "husb": "I500209",
+      "wife": "I500202",
       "children": [
         "I500210",
         "I500211"
@@ -14947,8 +14947,8 @@
     },
     "F500107": {
       "id": "F500107",
-      "husb": "I500163",
-      "wife": "I500252",
+      "husb": "I500252",
+      "wife": "I500163",
       "children": [
         "I500253"
       ],
@@ -14964,8 +14964,8 @@
     },
     "F500108": {
       "id": "F500108",
-      "husb": "I500253",
-      "wife": "I500254",
+      "husb": "I500254",
+      "wife": "I500253",
       "children": [
         "I500255",
         "I500256"
@@ -16461,11 +16461,6 @@
     "rue des boucheries, faubourg saint-jacques, corbeil (corbeil essonne)": null
   },
   "changeLog": [
-    {
-      "ts": 1797330864117,
-      "msg": "Modification acte de Pierre Albert CAILLET",
-      "via": ""
-    },
     {
       "ts": 1797330864391,
       "msg": "Mise à jour de l’arbre familial",
@@ -18545,6 +18540,11 @@
       "ts": 1798031031656,
       "msg": "Suggestion acceptée : famille de Muse",
       "via": "Muse"
+    },
+    {
+      "ts": 1798044374229,
+      "msg": "Modification birt.date de Maria Arminda COSTA",
+      "via": ""
     }
   ],
   "ageMargin": 1,
