@@ -2426,7 +2426,7 @@
       "surname": "De asunçao",
       "sex": "M",
       "birt": {
-        "date": "10/0",
+        "date": "10/04/1947",
         "place": ""
       },
       "deat": {
@@ -16462,11 +16462,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330992527,
-      "msg": "Personnes citées complétées",
-      "via": ""
-    },
-    {
       "ts": 1797331006008,
       "msg": "Détails d’acte de Pierre Albert CAILLET",
       "via": ""
@@ -18547,6 +18542,11 @@
     {
       "ts": 1798044792866,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1798044799065,
+      "msg": "Modification birt.date de Carlos Fernandes DE ASUNÇAO",
       "via": ""
     }
   ],
