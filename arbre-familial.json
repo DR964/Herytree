@@ -4741,7 +4741,45 @@
       "occu": "",
       "note": "",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1798029128800_7zna",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "23/10/1912",
+          "place": "Sobral",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSV4-Y99C-T",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Sebastião Antunes",
+              "role": "Père",
+              "externalId": "EXT_1798029128800_crnj"
+            },
+            {
+              "personId": "",
+              "name": "Guilhermina Pereira",
+              "role": "Mère",
+              "externalId": "EXT_1798029128800_ubto"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "birth": "23/10/1912, Sobral"
+            },
+            "c": {},
+            "mil": {}
+          }
+        }
+      ],
       "events": [],
       "famc": "F500081",
       "fams": []
@@ -16038,6 +16076,14 @@
     {
       "id": "EXT_1798029125805_1brq",
       "name": "Maria Nogueira"
+    },
+    {
+      "id": "EXT_1798029128800_crnj",
+      "name": "Sebastião Antunes"
+    },
+    {
+      "id": "EXT_1798029128800_ubto",
+      "name": "Guilhermina Pereira"
     }
   ],
   "geoCache": {
@@ -16302,11 +16348,6 @@
     "rue des boucheries, faubourg saint-jacques, corbeil (corbeil essonne)": null
   },
   "changeLog": [
-    {
-      "ts": 1797330724297,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
     {
       "ts": 1797330733443,
       "msg": "Modification acte de Simone Marie Ernestine CAILLET",
@@ -18384,6 +18425,11 @@
     {
       "ts": 1798029125806,
       "msg": "Suggestion acceptée : acte de Guilhermina DA CONCEIÇAO PEREIRA",
+      "via": "Muse"
+    },
+    {
+      "ts": 1798029128801,
+      "msg": "Suggestion acceptée : acte de José PEREIRA ANTUNES",
       "via": "Muse"
     }
   ],
