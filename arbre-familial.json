@@ -16395,17 +16395,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330801094,
-      "msg": "Détails d’acte de Simone Marie Ernestine CAILLET",
-      "via": "",
-      "n": 3
-    },
-    {
-      "ts": 1797330801520,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797330820665,
       "msg": "Détails d’acte de Simone Marie Ernestine CAILLET",
       "via": "",
@@ -18477,6 +18466,16 @@
     {
       "ts": 1798029634146,
       "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1798029634796,
+      "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1798029637118,
+      "msg": "Mise à jour de l’arbre familial",
       "via": ""
     }
   ],
