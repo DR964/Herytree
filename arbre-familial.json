@@ -7236,6 +7236,44 @@
             "head": "Henri Caillet",
             "transcr": "Recensement de Tinqueux 1946, cote 122 M 423, maison 28, ménage 37, route de Champigny. Gaston Camus (prénom écrit Gaston au recensement), gendre du chef de ménage Henri Caillet (né en 1881, bûcheron), né en 1910, manoeuvre ; Thérèse Caillet, née en 1916, sans profession."
           }
+        },
+        {
+          "id": "DOC_1798029093400_u2xk",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "18/07/1910",
+          "place": "Chenay",
+          "url": "https://archives.marne.fr/ark:/86869/021rcvwhzq4j/d977e3b5-93d8-4a39-923e-1e7514270c2b",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Camille René Camus",
+              "role": "Père",
+              "occupation": "vigneron",
+              "externalId": "EXT_1798029093400_73wt"
+            },
+            {
+              "personId": "",
+              "name": "Jeanne Anne Françoise Foret",
+              "role": "Mère",
+              "externalId": "EXT_1798029093400_cmc7"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "Chenay",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "4",
+            "birthDate": "18/07/1910, Chenay"
+          }
         }
       ],
       "events": [],
@@ -15571,6 +15609,14 @@
     {
       "id": "EXT_1798029086933_dhoq",
       "name": "Marthe Elisa Deligat"
+    },
+    {
+      "id": "EXT_1798029093400_73wt",
+      "name": "Camille René Camus"
+    },
+    {
+      "id": "EXT_1798029093400_cmc7",
+      "name": "Jeanne Anne Françoise Foret"
     }
   ],
   "geoCache": {
@@ -15835,12 +15881,6 @@
     "rue des boucheries, faubourg saint-jacques, corbeil (corbeil essonne)": null
   },
   "changeLog": [
-    {
-      "ts": 1797330568116,
-      "msg": "Détails d’acte de Joséphine Catherine Adeline BAGARY",
-      "via": "",
-      "n": 5
-    },
     {
       "ts": 1797330568742,
       "msg": "Fiche enregistrée",
@@ -17918,6 +17958,11 @@
     {
       "ts": 1798029090182,
       "msg": "Suggestion acceptée : événement de Thérèse CAILLET",
+      "via": "Muse"
+    },
+    {
+      "ts": 1798029093400,
+      "msg": "Suggestion acceptée : acte de Gastien CAMUS",
       "via": "Muse"
     }
   ],
