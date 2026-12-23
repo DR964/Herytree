@@ -5871,6 +5871,40 @@
             "num": "65",
             "birthDate": "07/12/1901, Braine"
           }
+        },
+        {
+          "id": "DOC_1798029108377_f3no",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "31/05/1924",
+          "place": "Braine",
+          "url": "https://archives.aisne.fr/ark:/63271/1589070.1589071/daogrp/0/12",
+          "spouseId": "I500243",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Hélène Suzanne LEVEQUE",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1798029108377_cdhp"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "birth": "07/12/1901, Braine"
+            },
+            "c": {
+              "birth": "19/06/1902, Pernant"
+            },
+            "mil": {},
+            "num": "37"
+          }
         }
       ],
       "events": [],
@@ -5897,7 +5931,43 @@
       "occu": "",
       "note": "",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1798029108377_f3no",
+          "title": "",
+          "category": "Acte de mariage",
+          "customCategory": "",
+          "date": "31/05/1924",
+          "place": "Braine",
+          "url": "https://archives.aisne.fr/ark:/63271/1589070.1589071/daogrp/0/12",
+          "spouseId": "I500242",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Hélène Suzanne LEVEQUE",
+              "role": "Conjoint(e)",
+              "externalId": "EXT_1798029108377_cdhp"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "birth": "07/12/1901, Braine"
+            },
+            "c": {
+              "birth": "19/06/1902, Pernant"
+            },
+            "mil": {},
+            "num": "37"
+          },
+          "_mirrorOfPersonId": "I500242"
+        }
+      ],
       "events": [],
       "famc": "F500102",
       "fams": [
@@ -15664,6 +15734,10 @@
     {
       "id": "EXT_1798029102195_jb14",
       "name": "Marie Berthe Duch (lecture incertaine)"
+    },
+    {
+      "id": "EXT_1798029108377_cdhp",
+      "name": "Hélène Suzanne LEVEQUE"
     }
   ],
   "geoCache": {
@@ -15928,11 +16002,6 @@
     "rue des boucheries, faubourg saint-jacques, corbeil (corbeil essonne)": null
   },
   "changeLog": [
-    {
-      "ts": 1797330644258,
-      "msg": "Modification acte de Simone Marie Ernestine CAILLET",
-      "via": ""
-    },
     {
       "ts": 1797330646548,
       "msg": "Mise à jour de l’arbre familial",
@@ -18010,6 +18079,11 @@
     {
       "ts": 1798029105380,
       "msg": "Suggestion acceptée : fiche de Georges Marcel BROCARD",
+      "via": "Muse"
+    },
+    {
+      "ts": 1798029108378,
+      "msg": "Suggestion acceptée : acte de Georges Marcel BROCARD",
       "via": "Muse"
     }
   ],
