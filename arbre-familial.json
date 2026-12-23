@@ -727,7 +727,7 @@
       "surname": "Pais Cunha",
       "sex": "F",
       "birt": {
-        "date": "Vers 1959",
+        "date": "",
         "place": ""
       },
       "deat": {
@@ -16462,11 +16462,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330945066,
-      "msg": "Détails d’acte de Pierre Albert CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797330946913,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -18546,6 +18541,11 @@
     {
       "ts": 1798044704991,
       "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1798044744751,
+      "msg": "Modification birt.date de Isaura PAIS CUNHA",
       "via": ""
     }
   ],
