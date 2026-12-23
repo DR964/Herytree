@@ -11023,13 +11023,13 @@
               "notes": "Nom dans les données : Charlogne. L'arbre affiche « Marie Paul Eugène CHARTOGNE »."
             },
             {
-              "personId": "",
-              "name": "Alexandre Caillet",
+              "personId": "I3",
+              "name": "Alexandre CAILLET",
               "role": "Père",
               "occupation": "charron",
               "residence": "Chenay (51)",
               "relation": "père",
-              "externalId": "EXT_1797422059093_1naj"
+              "age": "48 ans"
             },
             {
               "personId": "",
@@ -16434,11 +16434,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331228657,
-      "msg": "Ajout témoin sur Victor Alexandre CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797331229569,
       "msg": "Personnes citées complétées",
       "via": ""
@@ -18518,6 +18513,11 @@
     {
       "ts": 1798045595128,
       "msg": "Détails d’acte de Anastasie Honorine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1798045599336,
+      "msg": "Personnes citées complétées",
       "via": ""
     }
   ],
