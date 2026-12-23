@@ -2306,7 +2306,7 @@
       "sex": "M",
       "birt": {
         "date": "24/12/1974",
-        "place": "Penacova, Asturies, Espagne"
+        "place": "Penacova"
       },
       "deat": {
         "status": true,
@@ -2315,7 +2315,7 @@
         "cause": "Accident de voiture"
       },
       "occu": "",
-      "note": "",
+      "note": "Fils de Maria de Lourdes Alves da Cunha (mère) et José de Oliveira Costa (père) : les rôles père/mère sont inversés sur la fiche actuelle.",
       "photo": "",
       "documents": [],
       "events": [],
@@ -15770,11 +15770,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330367801,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797330536409,
       "msg": "Détails d’acte de Joséphine Catherine Adeline BAGARY",
       "via": "",
@@ -17854,6 +17849,11 @@
       "msg": "Suggestion acceptée : fiche de Antonio HENRIQUES FERNANDES",
       "via": "Muse",
       "n": 2
+    },
+    {
+      "ts": 1798029080128,
+      "msg": "Suggestion acceptée : fiche de José Carlos COSTA",
+      "via": "Muse"
     }
   ],
   "ageMargin": 1,
