@@ -4781,10 +4781,10 @@
           "spouseId": "",
           "witnesses": [
             {
-              "personId": "",
-              "name": "Sebastião Antunes",
+              "personId": "I500193",
+              "name": "Sebastiao ANTUNES",
               "role": "Père",
-              "externalId": "EXT_1798029128800_crnj"
+              "age": "32 ans"
             },
             {
               "personId": "",
@@ -16433,12 +16433,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331423687,
-      "msg": "Détails d’acte de Victor Alexandre CAILLET",
-      "via": "",
-      "n": 7
-    },
-    {
       "ts": 1797331424413,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -18518,6 +18512,11 @@
     {
       "ts": 1798045730564,
       "msg": "Mise à jour",
+      "via": ""
+    },
+    {
+      "ts": 1798045745166,
+      "msg": "Personnes citées complétées",
       "via": ""
     }
   ],
