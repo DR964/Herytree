@@ -7979,11 +7979,13 @@
               "occupation": "Charron"
             },
             {
-              "personId": "",
-              "name": "Joséphine Claire Léonie Herbillon",
+              "personId": "I4",
+              "name": "Joséphine Claire Léonie HERBILLON",
               "role": "Mère",
               "relation": "mère",
-              "externalId": "EXT_1797421970979_95by"
+              "age": "56 ans",
+              "occupation": "SP",
+              "residence": "Chenay (51)"
             }
           ],
           "subjectOccupation": "",
@@ -18544,9 +18546,10 @@
       "via": ""
     },
     {
-      "ts": 1798045325299,
+      "ts": 1798045338042,
       "msg": "Personnes citées complétées",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
