@@ -10136,7 +10136,7 @@
               "relation": "beau-père",
               "notes": "Nom dans les données : Pacifique Firmin Marache. L'arbre affiche « Pacifique Isidore MANACHE ».",
               "externalId": "EXT_1797422036967_xol7",
-              "deceased": true
+              "deceased": false
             },
             {
               "personId": "",
@@ -18519,9 +18519,10 @@
       "via": ""
     },
     {
-      "ts": 1798045436018,
+      "ts": 1798045437085,
       "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
