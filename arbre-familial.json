@@ -638,7 +638,7 @@
           "category": "Acte de baptême",
           "customCategory": "",
           "date": "23/04/2005",
-          "place": ", France",
+          "place": "Congy, France",
           "url": "",
           "spouseId": "",
           "witnesses": [
@@ -18552,10 +18552,10 @@
       "via": ""
     },
     {
-      "ts": 1798066692446,
+      "ts": 1798066694955,
       "msg": "Modification acte de Pauline FOLLEREAU",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1,
