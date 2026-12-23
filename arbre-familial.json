@@ -7970,13 +7970,13 @@
           "spouseId": "",
           "witnesses": [
             {
-              "personId": "",
-              "name": "Alexandre Caillet",
+              "personId": "I3",
+              "name": "Alexandre CAILLET",
               "role": "Père",
               "relation": "père",
               "notes": "Décédé avant l'acte.",
               "deceased": true,
-              "externalId": "EXT_1797421970979_uiuq"
+              "occupation": "Charron"
             },
             {
               "personId": "",
@@ -16462,12 +16462,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331060932,
-      "msg": "Détails d’acte de Pierre Albert CAILLET",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797331062907,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -18547,6 +18541,11 @@
     {
       "ts": 1798044926754,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1798045325299,
+      "msg": "Personnes citées complétées",
       "via": ""
     }
   ],
