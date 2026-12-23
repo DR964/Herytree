@@ -12524,13 +12524,13 @@
               "relation": "futur époux"
             },
             {
-              "personId": "",
-              "name": "Alexandre Caillet",
+              "personId": "I3",
+              "name": "Alexandre CAILLET",
               "role": "Père",
               "occupation": "charron",
               "residence": "Chenay (51)",
               "relation": "père",
-              "externalId": "EXT_1797422047347_6ow0"
+              "age": "50 ans"
             },
             {
               "personId": "",
@@ -16435,11 +16435,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331222937,
-      "msg": "Ajout témoin sur Victor Alexandre CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797331223841,
       "msg": "Personnes citées complétées",
       "via": ""
@@ -18518,6 +18513,11 @@
     {
       "ts": 1798045543698,
       "msg": "Détails d’acte de Marie Alphonsine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1798045547878,
+      "msg": "Personnes citées complétées",
       "via": ""
     }
   ],
