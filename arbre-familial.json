@@ -776,10 +776,10 @@
           "spouseId": "I500036",
           "witnesses": [
             {
-              "personId": "",
+              "personId": "I500036",
               "name": "Virgínia CORDEIRO",
               "role": "Conjoint(e)",
-              "externalId": "EXT_1797869241841_4p6y"
+              "age": "29 ans"
             }
           ],
           "subjectOccupation": "",
@@ -860,10 +860,10 @@
           "spouseId": "I500035",
           "witnesses": [
             {
-              "personId": "",
+              "personId": "I500036",
               "name": "Virgínia CORDEIRO",
               "role": "Conjoint(e)",
-              "externalId": "EXT_1797869241841_4p6y"
+              "age": "29 ans"
             }
           ],
           "subjectOccupation": "",
@@ -16433,12 +16433,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331278589,
-      "msg": "Détails d’acte de Victor Alexandre CAILLET",
-      "via": "",
-      "n": 10
-    },
-    {
       "ts": 1797331279326,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -18518,6 +18512,11 @@
     {
       "ts": 1798045634666,
       "msg": "Détails d’acte de Louise Emilie BAGARY",
+      "via": ""
+    },
+    {
+      "ts": 1798045678070,
+      "msg": "Personnes citées complétées",
       "via": ""
     }
   ],
