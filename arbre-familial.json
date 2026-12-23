@@ -702,7 +702,7 @@
       "surname": "Alves Cunha",
       "sex": "F",
       "birt": {
-        "date": "15/03/19",
+        "date": "15/03/1956",
         "place": ""
       },
       "deat": {
@@ -16462,11 +16462,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331045004,
-      "msg": "Personnes citées complétées",
-      "via": ""
-    },
-    {
       "ts": 1797331060932,
       "msg": "Détails d’acte de Pierre Albert CAILLET",
       "via": "",
@@ -18544,10 +18539,15 @@
       "via": ""
     },
     {
-      "ts": 1798044925366,
+      "ts": 1798044926469,
       "msg": "Modification birt.date de Maria Etelvina ALVES CUNHA",
       "via": "",
-      "n": 3
+      "n": 4
+    },
+    {
+      "ts": 1798044926754,
+      "msg": "Mise à jour de l’arbre familial",
+      "via": ""
     }
   ],
   "ageMargin": 1,
