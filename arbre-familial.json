@@ -7097,6 +7097,50 @@
             "head": "Henri Caillet",
             "transcr": "Recensement de Tinqueux 1946, cote 122 M 423, maison 28, ménage 37, route de Champigny. Thérèse Caillet, fille du chef de ménage Henri Caillet (né en 1881, bûcheron), née en 1916 d'après le recensement, sans profession ; Gaston Camus, gendre, né en 1910, manoeuvre."
           }
+        },
+        {
+          "id": "DOC_1798029086933_xpj6",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "20/07/1910",
+          "place": "Chenay",
+          "url": "https://archives.marne.fr/ark:/86869/021rcvwhzq4j/d977e3b5-93d8-4a39-923e-1e7514270c2b",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Henri Caillet",
+              "role": "Père",
+              "age": "29 ans",
+              "occupation": "charron",
+              "residence": "Chenay",
+              "externalId": "EXT_1798029086933_dzbg"
+            },
+            {
+              "personId": "",
+              "name": "Marthe Elisa Deligat",
+              "role": "Mère",
+              "age": "27 ans",
+              "externalId": "EXT_1798029086933_dhoq"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "Chenay",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "birth": "20/07/1910 à 14 h, Chenay"
+            },
+            "c": {},
+            "mil": {},
+            "num": "5",
+            "time": "14 h",
+            "birthDate": "20/07/1910 à 14 h, Chenay"
+          }
         }
       ],
       "events": [],
@@ -15505,6 +15549,14 @@
     {
       "id": "EXT_1797869295961_5ad1",
       "name": "Marthe Elisa DELIGAT"
+    },
+    {
+      "id": "EXT_1798029086933_dzbg",
+      "name": "Henri Caillet"
+    },
+    {
+      "id": "EXT_1798029086933_dhoq",
+      "name": "Marthe Elisa Deligat"
     }
   ],
   "geoCache": {
@@ -15769,12 +15821,6 @@
     "rue des boucheries, faubourg saint-jacques, corbeil (corbeil essonne)": null
   },
   "changeLog": [
-    {
-      "ts": 1797330536409,
-      "msg": "Détails d’acte de Joséphine Catherine Adeline BAGARY",
-      "via": "",
-      "n": 5
-    },
     {
       "ts": 1797330537047,
       "msg": "Mise à jour de l’arbre familial",
@@ -17853,6 +17899,11 @@
     {
       "ts": 1798029080128,
       "msg": "Suggestion acceptée : fiche de José Carlos COSTA",
+      "via": "Muse"
+    },
+    {
+      "ts": 1798029086933,
+      "msg": "Suggestion acceptée : acte de Thérèse CAILLET",
       "via": "Muse"
     }
   ],
