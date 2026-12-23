@@ -2858,7 +2858,7 @@
           "category": "Acte de naissance",
           "customCategory": "",
           "date": "19 septembre 1908",
-          "place": "Chenay",
+          "place": "Chenay, Marne, France",
           "url": "https://archives.marne.fr/ark:/86869/021rcvwhzq4j/78213d08-eae4-4e83-86ad-8a21f5a3033a",
           "spouseId": "",
           "witnesses": [
@@ -16467,11 +16467,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331936162,
-      "msg": "Fiche enregistrée",
-      "via": ""
-    },
-    {
       "ts": 1797331976511,
       "msg": "Ajout témoin sur Victor Alexandre CAILLET",
       "via": ""
@@ -18554,6 +18549,11 @@
       "msg": "Détails d’acte de Robert Clément CAILLET",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1798046004757,
+      "msg": "Modification acte de Robert Clément CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1,
