@@ -5821,13 +5821,13 @@
       "surname": "Brocard",
       "sex": "M",
       "birt": {
-        "date": "1901",
-        "place": ""
+        "date": "07/12/1901",
+        "place": "Braine"
       },
       "deat": {
         "status": true,
-        "date": "1956",
-        "place": "",
+        "date": "20/08/1956",
+        "place": "Soissons",
         "cause": ""
       },
       "occu": "",
@@ -15929,11 +15929,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330627622,
-      "msg": "Ajout d'un acte sur la fiche de Simone Marie Ernestine CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797330644258,
       "msg": "Modification acte de Simone Marie Ernestine CAILLET",
       "via": ""
@@ -18010,6 +18005,11 @@
     {
       "ts": 1798029102196,
       "msg": "Suggestion acceptée : acte de Georges Marcel BROCARD",
+      "via": "Muse"
+    },
+    {
+      "ts": 1798029105380,
+      "msg": "Suggestion acceptée : fiche de Georges Marcel BROCARD",
       "via": "Muse"
     }
   ],
