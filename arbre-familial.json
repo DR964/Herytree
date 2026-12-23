@@ -2883,7 +2883,7 @@
             "s": {},
             "c": {},
             "mil": {},
-            "transcr": "Le "
+            "transcr": ""
           }
         }
       ],
@@ -18550,9 +18550,10 @@
       "via": ""
     },
     {
-      "ts": 1798045971114,
+      "ts": 1798045975324,
       "msg": "Détails d’acte de Robert Clément CAILLET",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
