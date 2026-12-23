@@ -458,7 +458,7 @@
       "surname": "Cunha",
       "sex": "F",
       "birt": {
-        "date": "01/1949",
+        "date": "07/01/1949",
         "place": ""
       },
       "deat": {
@@ -16462,12 +16462,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331032614,
-      "msg": "Détails d’acte de Pierre Albert CAILLET",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797331044109,
       "msg": "Ajout témoin sur Pierre Albert CAILLET",
       "via": ""
@@ -18547,6 +18541,11 @@
     {
       "ts": 1798044887977,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1798044893875,
+      "msg": "Modification birt.date de Maria dos Anjos CUNHA",
       "via": ""
     }
   ],
