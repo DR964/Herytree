@@ -5966,6 +5966,41 @@
             "num": "37"
           },
           "_mirrorOfPersonId": "I500242"
+        },
+        {
+          "id": "DOC_1798029110880_n482",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "19/06/1902",
+          "place": "Pernant",
+          "url": "https://archives.aisne.fr/ark:/63271/1589630.1589631/daogrp/0/267",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "I500246",
+              "name": "Théophile Ernest LEVEQUE",
+              "role": "Père"
+            },
+            {
+              "personId": "I500247",
+              "name": "Marie-Blanche Eugénie LACOURT",
+              "role": "Mère"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "9",
+            "birthDate": "19/06/1902, Pernant"
+          }
         }
       ],
       "events": [],
@@ -16003,11 +16038,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330646548,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797330695948,
       "msg": "Détails d’acte de Simone Marie Ernestine CAILLET",
       "via": "",
@@ -18084,6 +18114,11 @@
     {
       "ts": 1798029108378,
       "msg": "Suggestion acceptée : acte de Georges Marcel BROCARD",
+      "via": "Muse"
+    },
+    {
+      "ts": 1798029110881,
+      "msg": "Suggestion acceptée : acte de Hélène Suzanne LEVEQUE",
       "via": "Muse"
     }
   ],
