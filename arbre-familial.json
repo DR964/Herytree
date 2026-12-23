@@ -10119,13 +10119,13 @@
               "externalId": "EXT_1797422036967_51gd"
             },
             {
-              "personId": "",
-              "name": "Joséphine Claire Léonie Herbillon",
+              "personId": "I4",
+              "name": "Joséphine Claire Léonie HERBILLON",
               "role": "Mère",
               "occupation": "sans profession",
               "residence": "Chenay (51)",
               "relation": "mère",
-              "externalId": "EXT_1797422036967_8b3o"
+              "age": "47 ans"
             },
             {
               "personId": "",
@@ -16436,11 +16436,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331095628,
-      "msg": "Ajout d'un acte sur la fiche de Victor Alexandre CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797331119734,
       "msg": "Détails d’acte de Victor Alexandre CAILLET",
       "via": "",
@@ -18521,6 +18516,11 @@
     {
       "ts": 1798045362281,
       "msg": "Suppression acte sur Aimé Louis Léon CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1798045421242,
+      "msg": "Personnes citées complétées",
       "via": ""
     }
   ],
