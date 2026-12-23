@@ -5833,7 +5833,46 @@
       "occu": "",
       "note": "",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1798029102195_gntt",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "07/12/1901",
+          "place": "Braine",
+          "url": "https://archives.aisne.fr/ark:/63271/1589024.1589025/daogrp/0/27",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "Adolphe Jean-Baptiste Brocard",
+              "role": "Père",
+              "occupation": "garde-moulin",
+              "externalId": "EXT_1798029102195_ems4"
+            },
+            {
+              "personId": "",
+              "name": "Marie Berthe Duch (lecture incertaine)",
+              "role": "Mère",
+              "externalId": "EXT_1798029102195_jb14"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {},
+            "c": {},
+            "mil": {},
+            "num": "65",
+            "birthDate": "07/12/1901, Braine"
+          }
+        }
+      ],
       "events": [],
       "famc": "F500100",
       "fams": [
@@ -15617,6 +15656,14 @@
     {
       "id": "EXT_1798029093400_cmc7",
       "name": "Jeanne Anne Françoise Foret"
+    },
+    {
+      "id": "EXT_1798029102195_ems4",
+      "name": "Adolphe Jean-Baptiste Brocard"
+    },
+    {
+      "id": "EXT_1798029102195_jb14",
+      "name": "Marie Berthe Duch (lecture incertaine)"
     }
   ],
   "geoCache": {
@@ -15881,11 +15928,6 @@
     "rue des boucheries, faubourg saint-jacques, corbeil (corbeil essonne)": null
   },
   "changeLog": [
-    {
-      "ts": 1797330569603,
-      "msg": "Mise à jour",
-      "via": ""
-    },
     {
       "ts": 1797330627622,
       "msg": "Ajout d'un acte sur la fiche de Simone Marie Ernestine CAILLET",
@@ -17963,6 +18005,11 @@
     {
       "ts": 1798029098492,
       "msg": "Suggestion acceptée : fiche de Aimé Louis Léon CAILLET",
+      "via": "Muse"
+    },
+    {
+      "ts": 1798029102196,
+      "msg": "Suggestion acceptée : acte de Georges Marcel BROCARD",
       "via": "Muse"
     }
   ],
