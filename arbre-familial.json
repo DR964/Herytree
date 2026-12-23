@@ -638,7 +638,7 @@
           "category": "Acte de baptême",
           "customCategory": "",
           "date": "23/04/2005",
-          "place": "Moulins, Aisne, France",
+          "place": ", France",
           "url": "",
           "spouseId": "",
           "witnesses": [
@@ -18552,10 +18552,10 @@
       "via": ""
     },
     {
-      "ts": 1798066683993,
+      "ts": 1798066692446,
       "msg": "Modification acte de Pauline FOLLEREAU",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1,
