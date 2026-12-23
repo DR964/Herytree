@@ -727,7 +727,7 @@
       "surname": "Pais Cunha",
       "sex": "F",
       "birt": {
-        "date": "entre 1934 et 1969",
+        "date": "",
         "place": ""
       },
       "deat": {
@@ -16462,12 +16462,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330915638,
-      "msg": "Détails d’acte de Pierre Albert CAILLET",
-      "via": "",
-      "n": 5
-    },
-    {
       "ts": 1797330915877,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -18547,6 +18541,11 @@
       "msg": "Modification birt.date de Carla Sophia ASUNÇAO",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1798044700901,
+      "msg": "Modification birt.date de Isaura PAIS CUNHA",
+      "via": ""
     }
   ],
   "ageMargin": 1,
