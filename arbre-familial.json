@@ -11013,15 +11013,14 @@
           "spouseId": "",
           "witnesses": [
             {
-              "personId": "",
-              "name": "Marie Paul Eugène Charlogne",
+              "personId": "I38",
+              "name": "Marie Paul Eugène CHARTOGNE",
               "role": "Conjoint",
               "age": "26 ans",
               "occupation": "jardinier",
               "residence": "Merfy (51)",
               "relation": "futur époux",
-              "notes": "Nom dans les données : Charlogne. L'arbre affiche « Marie Paul Eugène CHARTOGNE ».",
-              "externalId": "EXT_1797422059093_e4oe"
+              "notes": "Nom dans les données : Charlogne. L'arbre affiche « Marie Paul Eugène CHARTOGNE »."
             },
             {
               "personId": "",
@@ -16435,11 +16434,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331223841,
-      "msg": "Personnes citées complétées",
-      "via": ""
-    },
-    {
       "ts": 1797331228657,
       "msg": "Ajout témoin sur Victor Alexandre CAILLET",
       "via": ""
@@ -18520,6 +18514,11 @@
       "msg": "Personnes citées complétées",
       "via": "",
       "n": 4
+    },
+    {
+      "ts": 1798045595128,
+      "msg": "Détails d’acte de Anastasie Honorine CAILLET",
+      "via": ""
     }
   ],
   "ageMargin": 1,
