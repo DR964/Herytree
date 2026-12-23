@@ -702,7 +702,7 @@
       "surname": "Alves Cunha",
       "sex": "F",
       "birt": {
-        "date": "Vers 1956",
+        "date": "",
         "place": ""
       },
       "deat": {
@@ -16462,11 +16462,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331044109,
-      "msg": "Ajout témoin sur Pierre Albert CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797331045004,
       "msg": "Personnes citées complétées",
       "via": ""
@@ -18546,6 +18541,11 @@
     {
       "ts": 1798044893875,
       "msg": "Modification birt.date de Maria dos Anjos CUNHA",
+      "via": ""
+    },
+    {
+      "ts": 1798044915144,
+      "msg": "Modification birt.date de Maria Etelvina ALVES CUNHA",
       "via": ""
     }
   ],
