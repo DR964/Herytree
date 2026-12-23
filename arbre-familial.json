@@ -2734,71 +2734,6 @@
       "photo": "",
       "documents": [
         {
-          "id": "DOC_1797254833406_hb5i",
-          "title": "",
-          "category": "Acte de naissance",
-          "customCategory": "",
-          "date": "19/09/1908",
-          "place": "Chenay (51)",
-          "url": "",
-          "spouseId": "",
-          "witnesses": [
-            {
-              "personId": "I500257",
-              "name": "Henry CAILLET",
-              "role": "Père",
-              "age": "27 ans",
-              "occupation": "Charron",
-              "residence": "Chenay (51)",
-              "relation": "père",
-              "status": "marié(e)",
-              "sign": "sait signer"
-            },
-            {
-              "personId": "I500261",
-              "name": "Marthe Elisa DELIGAT",
-              "role": "Mère",
-              "age": "25 ans",
-              "occupation": "SP",
-              "relation": "mère",
-              "residence": "Chenay (51)",
-              "livesWith": "son époux",
-              "birth": "Chenay (51)",
-              "status": "marié(e)",
-              "sign": "sait signer"
-            },
-            {
-              "personId": "I6",
-              "name": "Rose Ernest CAILLET",
-              "role": "Témoin / Présent",
-              "age": "33 ans",
-              "occupation": "Charpentier",
-              "residence": "Chenay (51)",
-              "relation": "",
-              "sign": "sait signer"
-            },
-            {
-              "personId": "I5",
-              "name": "Aimé Louis Léon CAILLET",
-              "role": "Témoin",
-              "occupation": "Charpentier",
-              "age": "28 ans",
-              "residence": "Chenay (51)",
-              "sign": "sait signer"
-            }
-          ],
-          "subjectOccupation": "",
-          "spouseOccupation": "",
-          "householdAddress": "Chenay (51)",
-          "note": "",
-          "mediaType": "url",
-          "dataUrl": "",
-          "det": {
-            "num": "1",
-            "cote": "registre 2 E 163/13"
-          }
-        },
-        {
           "id": "DOC_1797779337423_tm67",
           "title": "",
           "category": "Acte de décès",
@@ -16467,11 +16402,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331976511,
-      "msg": "Ajout témoin sur Victor Alexandre CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797331977416,
       "msg": "Personnes citées complétées",
       "via": ""
@@ -18553,6 +18483,11 @@
     {
       "ts": 1798046004757,
       "msg": "Modification acte de Robert Clément CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1798046007501,
+      "msg": "Suppression acte sur Robert Clément CAILLET",
       "via": ""
     }
   ],
