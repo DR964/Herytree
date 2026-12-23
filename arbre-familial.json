@@ -81,7 +81,8 @@
               "personId": "I500002",
               "name": "Marie-Louise PEREIRA DE ALMEIDA",
               "role": "Mère",
-              "age": "30 ans"
+              "age": "30 ans",
+              "relation": "mère"
             }
           ],
           "subjectOccupation": "",
@@ -16498,12 +16499,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797332401178,
-      "msg": "Détails d’acte de Toussaint \"Jean Marie\" Antoine CAILLET",
-      "via": "",
-      "n": 10
-    },
-    {
       "ts": 1797332401718,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -18585,6 +18580,11 @@
     {
       "ts": 1798066762354,
       "msg": "Ajout d'un acte sur la fiche de David RENAUD",
+      "via": ""
+    },
+    {
+      "ts": 1798066768521,
+      "msg": "Détails d’acte de David RENAUD",
       "via": ""
     }
   ],
