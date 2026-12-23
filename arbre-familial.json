@@ -44,6 +44,11 @@
               "personId": "I500002",
               "name": "Marie-Louise PEREIRA DE ALMEIDA",
               "role": "Mère"
+            },
+            {
+              "personId": "I500024",
+              "name": "Pauline FOLLEREAU",
+              "role": "Témoin / Présent"
             }
           ],
           "subjectOccupation": "",
@@ -16431,11 +16436,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797332211580,
-      "msg": "Ajout témoin sur Toussaint \"Jean Marie\" Antoine CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797332212504,
       "msg": "Personnes citées complétées",
       "via": ""
@@ -18519,6 +18519,11 @@
       "msg": "Modification acte de David RENAUD",
       "via": "",
       "n": 4
+    },
+    {
+      "ts": 1798066664471,
+      "msg": "Ajout témoin sur David RENAUD",
+      "via": ""
     }
   ],
   "ageMargin": 1,
