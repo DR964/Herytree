@@ -2423,7 +2423,7 @@
     "I500101": {
       "id": "I500101",
       "given": "Carlos Fernandes",
-      "surname": "De asunçao",
+      "surname": "De assunçao",
       "sex": "M",
       "birt": {
         "date": "10/04/1947",
@@ -16462,11 +16462,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331014744,
-      "msg": "Ajout témoin sur Pierre Albert CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797331015634,
       "msg": "Personnes citées complétées",
       "via": ""
@@ -18547,6 +18542,11 @@
     {
       "ts": 1798044799958,
       "msg": "Mise à jour de l’arbre familial",
+      "via": ""
+    },
+    {
+      "ts": 1798044811837,
+      "msg": "Modification surname de Carlos Fernandes DE ASSUNÇAO",
       "via": ""
     }
   ],
