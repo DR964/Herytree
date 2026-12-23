@@ -12515,14 +12515,13 @@
           "spouseId": "",
           "witnesses": [
             {
-              "personId": "",
-              "name": "Jean Baptiste Albert Jonot",
+              "personId": "I306",
+              "name": "Jean Baptiste Albert JONOT",
               "role": "Conjoint",
               "age": "28 ans",
               "occupation": "vigneron",
               "residence": "Thil (51)",
-              "relation": "futur époux",
-              "externalId": "EXT_1797422047347_hi4g"
+              "relation": "futur époux"
             },
             {
               "personId": "",
@@ -16436,12 +16435,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331200576,
-      "msg": "Modification acte de Victor Alexandre CAILLET",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797331222937,
       "msg": "Ajout témoin sur Victor Alexandre CAILLET",
       "via": ""
@@ -18520,6 +18513,11 @@
     {
       "ts": 1798045500062,
       "msg": "Personnes citées complétées",
+      "via": ""
+    },
+    {
+      "ts": 1798045543698,
+      "msg": "Détails d’acte de Marie Alphonsine CAILLET",
       "via": ""
     }
   ],
