@@ -5822,10 +5822,10 @@
           "spouseId": "",
           "witnesses": [
             {
-              "personId": "",
-              "name": "Jean Claude RENAUD",
+              "personId": "I500248",
+              "name": "\"Jean-Claude\" Jean-Baptiste RENAUD",
               "role": "Père",
-              "externalId": "EXT_1797867957289_63ms"
+              "age": "28 ans"
             },
             {
               "personId": "",
@@ -16433,11 +16433,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331437755,
-      "msg": "Détails d’acte de Victor Alexandre CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797331439273,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -18518,6 +18513,11 @@
     {
       "ts": 1798045756077,
       "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1798045774952,
+      "msg": "Personnes citées complétées",
       "via": ""
     }
   ],
