@@ -13413,33 +13413,10 @@
       "documents": [],
       "events": [],
       "famc": "F127",
-      "fams": [],
-      "id": "I327",
-      "given": "Alain Pierre Simon",
-      "surname": "Follereau",
-      "sex": "M"
-    },
-    "I328": {
-      "birt": {
-        "date": "11/04/1933",
-        "place": "Reims"
-      },
-      "deat": {
-        "status": true,
-        "date": "05/11/2016",
-        "place": "Reims",
-        "cause": ""
-      },
-      "occu": "",
-      "note": "",
-      "photo": "",
-      "documents": [],
-      "events": [],
-      "famc": "",
       "fams": [
         "F128"
       ],
-      "id": "I328",
+      "id": "I327",
       "given": "Alain Pierre Simon",
       "surname": "Follereau",
       "sex": "M"
@@ -15656,7 +15633,7 @@
     },
     "F128": {
       "id": "F128",
-      "husb": "I328",
+      "husb": "I327",
       "wife": "",
       "children": [
         "I500020",
@@ -16417,11 +16394,6 @@
     "rue des boucheries, faubourg saint-jacques, corbeil (corbeil essonne)": null
   },
   "changeLog": [
-    {
-      "ts": 1797330769392,
-      "msg": "Détails d’acte de Simone Marie Ernestine CAILLET",
-      "via": ""
-    },
     {
       "ts": 1797330769904,
       "msg": "Mise à jour de l’arbre familial",
@@ -18500,6 +18472,11 @@
       "ts": 1798029137566,
       "msg": "Suggestion acceptée : événement de Sebastiao ANTUNES",
       "via": "Muse"
+    },
+    {
+      "ts": 1798029197574,
+      "msg": "Fusion de Alain Pierre Simon FOLLEREAU",
+      "via": ""
     }
   ],
   "ageMargin": 1,
