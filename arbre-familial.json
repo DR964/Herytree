@@ -31,7 +31,7 @@
           "category": "Acte de baptême",
           "customCategory": "",
           "date": "23/04/2005",
-          "place": "Congy",
+          "place": "Congy, Marne, France",
           "url": "",
           "spouseId": "",
           "witnesses": [
@@ -18515,10 +18515,10 @@
       "via": ""
     },
     {
-      "ts": 1798066655568,
+      "ts": 1798066660310,
       "msg": "Modification acte de David RENAUD",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1,
