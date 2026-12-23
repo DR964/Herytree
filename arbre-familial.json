@@ -14070,7 +14070,7 @@
       ],
       "unionType": "marriage",
       "marr": {
-        "date": "25",
+        "date": "25/03/2000",
         "place": ""
       },
       "div": {
@@ -18473,9 +18473,10 @@
       "via": ""
     },
     {
-      "ts": 1798029661370,
+      "ts": 1798029665072,
       "msg": "Mise à jour union F500043",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
