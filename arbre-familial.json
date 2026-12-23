@@ -16462,11 +16462,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331022587,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797331032614,
       "msg": "Détails d’acte de Pierre Albert CAILLET",
       "via": "",
@@ -18547,6 +18542,11 @@
     {
       "ts": 1798044886815,
       "msg": "Modification surname de Maria dos Anjos CUNHA",
+      "via": ""
+    },
+    {
+      "ts": 1798044887977,
+      "msg": "Mise à jour de l’arbre familial",
       "via": ""
     }
   ],
