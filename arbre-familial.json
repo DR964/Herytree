@@ -2378,7 +2378,7 @@
       "surname": "Almeida",
       "sex": "F",
       "birt": {
-        "date": "30/07/2000",
+        "date": "29/07/2000",
         "place": ""
       },
       "deat": {
@@ -16395,11 +16395,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330789191,
-      "msg": "Ajout témoin sur Simone Marie Ernestine CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797330801094,
       "msg": "Détails d’acte de Simone Marie Ernestine CAILLET",
       "via": "",
@@ -18478,6 +18473,11 @@
       "msg": "Modification birt.date de Ricardo ALMEIDA",
       "via": "",
       "n": 4
+    },
+    {
+      "ts": 1798029634146,
+      "msg": "Fiche enregistrée",
+      "via": ""
     }
   ],
   "ageMargin": 1,
