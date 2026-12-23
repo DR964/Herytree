@@ -1914,7 +1914,7 @@
     "I500078": {
       "id": "I500078",
       "given": "Sandrine",
-      "surname": "Alves ",
+      "surname": "Alves",
       "sex": "F",
       "birt": {
         "date": "1999",
@@ -2593,7 +2593,7 @@
     },
     "I500108": {
       "id": "I500108",
-      "given": "Pedro ",
+      "given": "Pedro",
       "surname": "Henriques",
       "sex": "M",
       "birt": {
@@ -12785,6 +12785,79 @@
       "events": [],
       "famc": "F126",
       "fams": []
+    },
+    "I325": {
+      "birt": {
+        "date": "03/12/1900",
+        "place": "Saint-Léger-des-Vignes"
+      },
+      "deat": {
+        "status": true,
+        "date": "1990",
+        "place": "Reims",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "Famille proposée par Muse — lien avec l’arbre : Alain Pierre Simon Follereau est le père de Pascal Follereau (déjà dans l'arbre) et d'Olivier Follereau.",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "",
+      "fams": [
+        "F127"
+      ],
+      "id": "I325",
+      "given": "Marcel",
+      "surname": "Follereau",
+      "sex": "M"
+    },
+    "I326": {
+      "birt": {
+        "date": "28/12/1895",
+        "place": "Reims"
+      },
+      "deat": {
+        "status": true,
+        "date": "03/08/1973",
+        "place": "Reims",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "",
+      "fams": [
+        "F127"
+      ],
+      "id": "I326",
+      "given": "Marie Antoinette",
+      "surname": "Kieffer",
+      "sex": "F"
+    },
+    "I327": {
+      "birt": {
+        "date": "11/04/1933",
+        "place": "Reims"
+      },
+      "deat": {
+        "status": true,
+        "date": "05/11/2016",
+        "place": "Reims",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "F127",
+      "fams": [],
+      "id": "I327",
+      "given": "Alain Pierre Simon",
+      "surname": "Follereau",
+      "sex": "M"
     }
   },
   "families": {
@@ -14955,6 +15028,23 @@
         "date": "",
         "place": ""
       }
+    },
+    "F127": {
+      "id": "F127",
+      "husb": "I325",
+      "wife": "I326",
+      "children": [
+        "I327"
+      ],
+      "unionType": "marriage",
+      "marr": {
+        "date": "24/04/1926",
+        "place": "Reims"
+      },
+      "div": {
+        "date": "",
+        "place": ""
+      }
     }
   },
   "externalWitnesses": [
@@ -15613,11 +15703,6 @@
     "rue des boucheries, faubourg saint-jacques, corbeil (corbeil essonne)": null
   },
   "changeLog": [
-    {
-      "ts": 1797330303771,
-      "msg": "Fiche enregistrée",
-      "via": ""
-    },
     {
       "ts": 1797330365422,
       "msg": "Détails d’acte de Joséphine Catherine Adeline BAGARY",
@@ -17697,6 +17782,11 @@
       "ts": 1797948794157,
       "msg": "Mise à jour",
       "via": ""
+    },
+    {
+      "ts": 1798029036225,
+      "msg": "Suggestion acceptée : famille de Muse",
+      "via": "Muse"
     }
   ],
   "ageMargin": 1,
