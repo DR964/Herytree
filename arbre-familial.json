@@ -30,7 +30,7 @@
           "title": "",
           "category": "Acte de baptême",
           "customCategory": "",
-          "date": "",
+          "date": "23/04/",
           "place": "Epernay",
           "url": "",
           "spouseId": "",
@@ -16431,11 +16431,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797332172785,
-      "msg": "Ajout d'un acte sur la fiche de Toussaint \"Jean Marie\" Antoine CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797332211580,
       "msg": "Ajout témoin sur Toussaint \"Jean Marie\" Antoine CAILLET",
       "via": ""
@@ -18517,6 +18512,11 @@
     {
       "ts": 1798066624919,
       "msg": "Ajout d'un acte sur la fiche de David RENAUD",
+      "via": ""
+    },
+    {
+      "ts": 1798066646649,
+      "msg": "Modification acte de David RENAUD",
       "via": ""
     }
   ],
