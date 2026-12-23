@@ -2328,7 +2328,7 @@
       "surname": "Costa",
       "sex": "F",
       "birt": {
-        "date": "",
+        "date": "09/",
         "place": ""
       },
       "deat": {
@@ -18542,10 +18542,10 @@
       "via": "Muse"
     },
     {
-      "ts": 1798044379932,
+      "ts": 1798044404979,
       "msg": "Modification birt.date de Maria Arminda COSTA",
       "via": "",
-      "n": 3
+      "n": 4
     }
   ],
   "ageMargin": 1,
