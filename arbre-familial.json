@@ -10135,7 +10135,8 @@
               "residence": "Hermonville (51)",
               "relation": "beau-père",
               "notes": "Nom dans les données : Pacifique Firmin Marache. L'arbre affiche « Pacifique Isidore MANACHE ».",
-              "externalId": "EXT_1797422036967_xol7"
+              "externalId": "EXT_1797422036967_xol7",
+              "deceased": true
             },
             {
               "personId": "",
@@ -16436,12 +16437,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331119734,
-      "msg": "Détails d’acte de Victor Alexandre CAILLET",
-      "via": "",
-      "n": 2
-    },
-    {
       "ts": 1797331120113,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -18521,6 +18516,11 @@
     {
       "ts": 1798045421242,
       "msg": "Personnes citées complétées",
+      "via": ""
+    },
+    {
+      "ts": 1798045436018,
+      "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
       "via": ""
     }
   ],
