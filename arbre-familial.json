@@ -2353,7 +2353,7 @@
       "surname": "Almeida",
       "sex": "M",
       "birt": {
-        "date": "entre 1984 et 2004",
+        "date": "1",
         "place": ""
       },
       "deat": {
@@ -16395,11 +16395,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330769904,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797330789191,
       "msg": "Ajout témoin sur Simone Marie Ernestine CAILLET",
       "via": ""
@@ -18476,6 +18471,11 @@
     {
       "ts": 1798029197574,
       "msg": "Fusion de Alain Pierre Simon FOLLEREAU",
+      "via": ""
+    },
+    {
+      "ts": 1798029517414,
+      "msg": "Modification birt.date de Ricardo ALMEIDA",
       "via": ""
     }
   ],
