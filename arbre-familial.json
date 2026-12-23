@@ -38,17 +38,20 @@
             {
               "personId": "I500003",
               "name": "Guillaume RENAUD",
-              "role": "Père"
+              "role": "Père",
+              "age": "35 ans"
             },
             {
               "personId": "I500002",
               "name": "Marie-Louise PEREIRA DE ALMEIDA",
-              "role": "Mère"
+              "role": "Mère",
+              "age": "31 ans"
             },
             {
               "personId": "I500024",
               "name": "Pauline FOLLEREAU",
-              "role": "Témoin / Présent"
+              "role": "Témoin / Présent",
+              "age": "moins d’1 an"
             }
           ],
           "subjectOccupation": "",
@@ -16436,16 +16439,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797332212504,
-      "msg": "Personnes citées complétées",
-      "via": ""
-    },
-    {
-      "ts": 1797332240755,
-      "msg": "Ajout témoin sur Toussaint \"Jean Marie\" Antoine CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797332241657,
       "msg": "Personnes citées complétées",
       "via": ""
@@ -18523,6 +18516,16 @@
     {
       "ts": 1798066664471,
       "msg": "Ajout témoin sur David RENAUD",
+      "via": ""
+    },
+    {
+      "ts": 1798066665376,
+      "msg": "Personnes citées complétées",
+      "via": ""
+    },
+    {
+      "ts": 1798066666046,
+      "msg": "Fiche enregistrée",
       "via": ""
     }
   ],
