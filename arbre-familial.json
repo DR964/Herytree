@@ -4629,7 +4629,69 @@
       "occu": "",
       "note": "",
       "photo": "",
-      "documents": [],
+      "documents": [
+        {
+          "id": "DOC_1798029125805_t2hu",
+          "title": "",
+          "category": "Acte de naissance",
+          "customCategory": "",
+          "date": "22/02/1894",
+          "place": "Sobral, São Pedro de Alva",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89XW-H7YS?groupId=M9CT-PP8",
+          "spouseId": "",
+          "witnesses": [
+            {
+              "personId": "",
+              "name": "José António Pereira",
+              "role": "Père",
+              "externalId": "EXT_1798029125805_90l6"
+            },
+            {
+              "personId": "",
+              "name": "Maria da Conceição Figueiredo",
+              "role": "Mère",
+              "externalId": "EXT_1798029125805_6eep"
+            },
+            {
+              "personId": "",
+              "name": "João Pereira",
+              "role": "Grand-père paternel",
+              "externalId": "EXT_1798029125805_ugyh"
+            },
+            {
+              "personId": "",
+              "name": "Maria Rita",
+              "role": "Grand-mère paternelle",
+              "externalId": "EXT_1798029125805_5fel"
+            },
+            {
+              "personId": "",
+              "name": "Justo Figueiredo",
+              "role": "Grand-père maternel",
+              "externalId": "EXT_1798029125805_yigp"
+            },
+            {
+              "personId": "",
+              "name": "Maria Nogueira",
+              "role": "Grand-mère maternelle",
+              "externalId": "EXT_1798029125805_1brq"
+            }
+          ],
+          "subjectOccupation": "",
+          "spouseOccupation": "",
+          "householdAddress": "",
+          "note": "Suggéré par Muse",
+          "mediaType": "url",
+          "dataUrl": "",
+          "det": {
+            "s": {
+              "birth": "22/02/1894, Sobral, São Pedro de Alva"
+            },
+            "c": {},
+            "mil": {}
+          }
+        }
+      ],
       "events": [],
       "famc": "",
       "fams": [
@@ -15952,6 +16014,30 @@
     {
       "id": "EXT_1798029123848_063y",
       "name": "Marie Joséphine Collet"
+    },
+    {
+      "id": "EXT_1798029125805_90l6",
+      "name": "José António Pereira"
+    },
+    {
+      "id": "EXT_1798029125805_6eep",
+      "name": "Maria da Conceição Figueiredo"
+    },
+    {
+      "id": "EXT_1798029125805_ugyh",
+      "name": "João Pereira"
+    },
+    {
+      "id": "EXT_1798029125805_5fel",
+      "name": "Maria Rita"
+    },
+    {
+      "id": "EXT_1798029125805_yigp",
+      "name": "Justo Figueiredo"
+    },
+    {
+      "id": "EXT_1798029125805_1brq",
+      "name": "Maria Nogueira"
     }
   ],
   "geoCache": {
@@ -16216,11 +16302,6 @@
     "rue des boucheries, faubourg saint-jacques, corbeil (corbeil essonne)": null
   },
   "changeLog": [
-    {
-      "ts": 1797330723654,
-      "msg": "Modification acte de Simone Marie Ernestine CAILLET",
-      "via": ""
-    },
     {
       "ts": 1797330724297,
       "msg": "Mise à jour de l’arbre familial",
@@ -18299,6 +18380,11 @@
       "msg": "Suggestion acceptée : acte de Louis Eugène BAGARY",
       "via": "Muse",
       "n": 2
+    },
+    {
+      "ts": 1798029125806,
+      "msg": "Suggestion acceptée : acte de Guilhermina DA CONCEIÇAO PEREIRA",
+      "via": "Muse"
     }
   ],
   "ageMargin": 1,
