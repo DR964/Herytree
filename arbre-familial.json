@@ -10109,13 +10109,13 @@
               "notes": "Nom dans les données : Marache. L'arbre affiche « Séverin Louis Emile MANACHE »."
             },
             {
-              "personId": "",
-              "name": "Alexandre Caillet",
+              "personId": "I3",
+              "name": "Alexandre CAILLET",
               "role": "Père",
               "occupation": "charron",
               "residence": "Chenay (51)",
               "relation": "père",
-              "externalId": "EXT_1797422036967_51gd"
+              "age": "50 ans"
             },
             {
               "personId": "I4",
@@ -16436,11 +16436,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331180245,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797331200576,
       "msg": "Modification acte de Victor Alexandre CAILLET",
       "via": "",
@@ -18520,6 +18515,11 @@
     {
       "ts": 1798045494097,
       "msg": "Détails d’acte de Marie Félicie Joséphine CAILLET",
+      "via": ""
+    },
+    {
+      "ts": 1798045500062,
+      "msg": "Personnes citées complétées",
       "via": ""
     }
   ],
