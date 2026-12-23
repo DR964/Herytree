@@ -2451,7 +2451,7 @@
       "surname": "Asunçao",
       "sex": "F",
       "birt": {
-        "date": "vers entre 1982",
+        "date": "vers 1982",
         "place": ""
       },
       "deat": {
@@ -18543,9 +18543,10 @@
       "n": 2
     },
     {
-      "ts": 1798044640803,
+      "ts": 1798044643864,
       "msg": "Modification birt.date de Carla Sophia ASUNÇAO",
-      "via": ""
+      "via": "",
+      "n": 2
     }
   ],
   "ageMargin": 1,
