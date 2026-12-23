@@ -5920,10 +5920,9 @@
           "spouseId": "",
           "witnesses": [
             {
-              "personId": "",
+              "personId": "I331",
               "name": "Alfred Alphonse ROUSSEL",
-              "role": "Père",
-              "externalId": "EXT_1797867963536_do5x"
+              "role": "Père"
             },
             {
               "personId": "",
@@ -13470,6 +13469,34 @@
       "given": "Anne",
       "surname": "Prieur",
       "sex": "F"
+    },
+    "I331": {
+      "id": "I331",
+      "given": "Alfred Alphonse",
+      "surname": "ROUSSEL",
+      "sex": "M",
+      "birt": {
+        "date": "",
+        "place": ""
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "",
+      "fams": [],
+      "minimal": true,
+      "proof": {
+        "level": "mention",
+        "src": ""
+      }
     }
   },
   "families": {
@@ -16439,12 +16466,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331457015,
-      "msg": "Détails d’acte de Victor Alexandre CAILLET",
-      "via": "",
-      "n": 5
-    },
-    {
       "ts": 1797331934204,
       "msg": "Détails d’acte de Victor Alexandre CAILLET",
       "via": ""
@@ -18525,6 +18546,11 @@
     {
       "ts": 1798045792545,
       "msg": "Détails d’acte de Léon Henri RENAUD",
+      "via": ""
+    },
+    {
+      "ts": 1798045810801,
+      "msg": "Fiche minimale créée : Alfred Alphonse ROUSSEL",
       "via": ""
     }
   ],
