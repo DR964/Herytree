@@ -16433,11 +16433,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331424413,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797331437755,
       "msg": "Détails d’acte de Victor Alexandre CAILLET",
       "via": ""
@@ -18519,6 +18514,11 @@
       "msg": "Personnes citées complétées",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1798045756077,
+      "msg": "Fiche enregistrée",
+      "via": ""
     }
   ],
   "ageMargin": 1,
