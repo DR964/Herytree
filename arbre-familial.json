@@ -13362,7 +13362,7 @@
       "photo": "",
       "documents": [],
       "events": [],
-      "famc": "",
+      "famc": "F129",
       "fams": [
         "F127"
       ],
@@ -13443,6 +13443,56 @@
       "given": "Olivier",
       "surname": "Follereau",
       "sex": "M"
+    },
+    "I328": {
+      "birt": {
+        "date": "11/12/1863",
+        "place": "Decize"
+      },
+      "deat": {
+        "status": false,
+        "date": "",
+        "place": "",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "",
+      "fams": [
+        "F129"
+      ],
+      "id": "I328",
+      "given": "Pierre",
+      "surname": "Follereau",
+      "sex": "M"
+    },
+    "I330": {
+      "birt": {
+        "date": "10/03/1868",
+        "place": "Saint-Léger-des-Vignes"
+      },
+      "deat": {
+        "status": true,
+        "date": "20/02/1949",
+        "place": "Reims",
+        "cause": ""
+      },
+      "occu": "",
+      "note": "",
+      "photo": "",
+      "documents": [],
+      "events": [],
+      "famc": "",
+      "fams": [
+        "F129"
+      ],
+      "id": "I330",
+      "given": "Anne",
+      "surname": "Prieur",
+      "sex": "F"
     }
   },
   "families": {
@@ -15648,6 +15698,23 @@
         "date": "",
         "place": ""
       }
+    },
+    "F129": {
+      "id": "F129",
+      "husb": "I328",
+      "wife": "I330",
+      "children": [
+        "I325"
+      ],
+      "unionType": "marriage",
+      "marr": {
+        "date": "",
+        "place": ""
+      },
+      "div": {
+        "date": "",
+        "place": ""
+      }
     }
   },
   "externalWitnesses": [
@@ -16394,11 +16461,6 @@
     "rue des boucheries, faubourg saint-jacques, corbeil (corbeil essonne)": null
   },
   "changeLog": [
-    {
-      "ts": 1797330848275,
-      "msg": "Ajout d'un acte sur la fiche de Pierre Albert CAILLET",
-      "via": ""
-    },
     {
       "ts": 1797330864117,
       "msg": "Modification acte de Pierre Albert CAILLET",
@@ -18478,6 +18540,11 @@
       "msg": "Modification birt.date de Ricardo ALMEIDA",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1798031031656,
+      "msg": "Suggestion acceptée : famille de Muse",
+      "via": "Muse"
     }
   ],
   "ageMargin": 1,
