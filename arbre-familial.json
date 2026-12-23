@@ -455,7 +455,7 @@
     "I500019": {
       "id": "I500019",
       "given": "Maria dos Anjos",
-      "surname": "",
+      "surname": "Cunha",
       "sex": "F",
       "birt": {
         "date": "01/1949",
@@ -16462,11 +16462,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797331021175,
-      "msg": "Détails d’acte de Pierre Albert CAILLET",
-      "via": ""
-    },
-    {
       "ts": 1797331022587,
       "msg": "Mise à jour de l’arbre familial",
       "via": ""
@@ -18547,6 +18542,11 @@
     {
       "ts": 1798044812430,
       "msg": "Fiche enregistrée",
+      "via": ""
+    },
+    {
+      "ts": 1798044886815,
+      "msg": "Modification surname de Maria dos Anjos CUNHA",
       "via": ""
     }
   ],
