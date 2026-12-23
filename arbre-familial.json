@@ -5861,10 +5861,12 @@
           "spouseId": "I500241",
           "witnesses": [
             {
-              "personId": "",
+              "personId": "I500241",
               "name": "Louise Alfredine ROUSSEL",
               "role": "Conjoint(e)",
-              "externalId": "EXT_1797867969120_g85t"
+              "age": "23 ans",
+              "occupation": "SP",
+              "residence": "Braine (02)"
             }
           ],
           "subjectOccupation": "",
@@ -5956,10 +5958,12 @@
           "spouseId": "I500240",
           "witnesses": [
             {
-              "personId": "",
+              "personId": "I500241",
               "name": "Louise Alfredine ROUSSEL",
               "role": "Conjoint(e)",
-              "externalId": "EXT_1797867969120_g85t"
+              "age": "23 ans",
+              "occupation": "SP",
+              "residence": "Braine (02)"
             }
           ],
           "subjectOccupation": "",
@@ -18516,10 +18520,10 @@
       "via": ""
     },
     {
-      "ts": 1798045781804,
+      "ts": 1798045790139,
       "msg": "Personnes citées complétées",
       "via": "",
-      "n": 2
+      "n": 3
     }
   ],
   "ageMargin": 1,
