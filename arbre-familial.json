@@ -2426,7 +2426,7 @@
       "surname": "De asunçao",
       "sex": "M",
       "birt": {
-        "date": "entre 1921 et 1969",
+        "date": "10/",
         "place": ""
       },
       "deat": {
@@ -16462,11 +16462,6 @@
   },
   "changeLog": [
     {
-      "ts": 1797330959961,
-      "msg": "Mise à jour de l’arbre familial",
-      "via": ""
-    },
-    {
       "ts": 1797330991629,
       "msg": "Ajout témoin sur Pierre Albert CAILLET",
       "via": ""
@@ -18548,6 +18543,11 @@
       "msg": "Modification birt.date de Isaura PAIS CUNHA",
       "via": "",
       "n": 2
+    },
+    {
+      "ts": 1798044792488,
+      "msg": "Modification birt.date de Carlos Fernandes DE ASUNÇAO",
+      "via": ""
     }
   ],
   "ageMargin": 1,
